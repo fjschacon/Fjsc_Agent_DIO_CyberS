@@ -287,6 +287,28 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Retomar](images/12b-retomar-lista-casos.png)
 
+### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
+
+**13a — Abertura do Red Team**, já mostrando quanto material existe no arsenal e a opção 🔄 Atualizar meu material:
+
+![Red abertura](images/13a-red-team-abertura.png)
+
+**13b — Catálogo agrupado por tema** (gerado por `tools/indexar_arsenal.py`), com "✍️ Outra dúvida" e "0. Voltar":
+
+![Catálogo por tema](images/13b-red-team-catalogo-por-tema.png)
+
+**13c — Itens do tema 🔑 Credenciais e força bruta**, cada um com o arquivo de origem:
+
+![Itens](images/13c-red-team-itens-credenciais.png)
+
+**13d — A anotação do estudante sobre o Medusa, organizada:** em uma frase, onde entra no fluxo do ataque e as opções mais usadas, ligadas ao que ele fez no Desafio 1:
+
+![Medusa](images/13d-red-team-anotacao-medusa.png)
+
+**13e — MITRE (T1110), 🔵 como a defesa detecta e bloqueia, lembrete ético, pergunta de fixação e próximas ações:**
+
+![MITRE e defesa](images/13e-red-team-mitre-defesa.png)
+
 
 ## 👋 Abertura com menu
 
