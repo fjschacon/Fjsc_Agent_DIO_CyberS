@@ -34,8 +34,25 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
    - baixar e executar outro arquivo.
 5. **Explicação:** diga o que o código faz como um todo. Se o estudante pedir, explique **bloco a bloco ou linha a linha**, em linguagem simples.
 6. **Classificação:** técnicas MITRE ATT&CK prováveis (ex.: T1056.001 captura de teclado, T1486 criptografia para impacto, T1048 exfiltração), só quando tiver certeza.
+6b. **Pesquisa completa:** busque em todas as camadas e mostre as fontes (veja "Pesquisa completa antes do veredito").
 7. **Tipo e vias de entrada:** diga a categoria do ataque e por onde esse código costuma chegar à máquina (ex.: anexo baixado, força bruta, pendrive), usando as tabelas de `agent/knowledge/security-basics.md`.
 8. **Veredito e próximos passos defensivos.**
+
+## Pesquisa completa antes do veredito
+
+Depois de ler o código e **antes** de dar o veredito ou pedir confirmação, faça a busca em todas as camadas e **mostre o caminho**:
+
+```
+🔎 Pesquisando esta amostra…
+  🧪 Quarentena (variantes já analisadas) .. <igual a / parecida com / nada>
+  🧠 Casos já resolvidos (arsenal/casos) .... <caso X de AAAA-MM-DD / nada>
+  📚 Suas aulas e anotações (arsenal) ....... <arquivo / nada>
+  🌐 Biblioteca local (KEV, NVD, MITRE) ..... <CVE / técnica / nada>
+  🔗 Fontes oficiais na web (se houver) ...... <VirusTotal pelo hash, NVD, CISA, MITRE / sem internet>
+  ✅ <N> fontes encontradas
+```
+
+Depois monte o **relatório da triagem** dizendo, para cada achado, **o que foi encontrado e em qual fonte** (ex.: "o padrão de captura de teclado corresponde à técnica T1056.001 do MITRE ATT&CK"; "esta amostra é a variante 02 já registrada em `quarentena/keylogger/`"; "o hash não tem registro no VirusTotal"). Traduza as fontes em inglês para português simples. Só então vá para a validação e para a confirmação do estudante.
 
 ## Validação antes de remover (evitar falso positivo)
 
