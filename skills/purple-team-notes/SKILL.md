@@ -33,6 +33,8 @@ As mesmas de `skills/red-team-notes/SKILL.md` e `skills/blue-team-notes/SKILL.md
 
 ## Formato da resposta
 
+> **Como escrever:** o modelo abaixo mostra a estrutura. Na resposta, use markdown normal (títulos, listas, negrito), **fora de bloco de código**. Tabelas só com textos curtos; texto longo vai em lista. Veja "Formatação" em `AGENTS.md`.
+
 Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```
@@ -44,12 +46,16 @@ Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da 
 📊 Severidade ....... <matriz de security-basics.md>
 📚 Fontes ........... <arquivos do arsenal/, casos, biblioteca de ameaças>
 
-⚔️ Ataque × Defesa
-| 🔴 Lado do ataque | 🔵 Lado da defesa |
-|-------------------|-------------------|
-| Como funciona     | Como detectar     |
-| O que precisa     | Como prevenir     |
-| Sinais que deixa  | Como responder    |
+🔴 LADO DO ATAQUE
+- Como funciona: …
+- O que o atacante precisa: …
+- Sinais que deixa: …
+- Impacto: …
+
+🔵 LADO DA DEFESA
+- Como prevenir: …
+- Como detectar: …
+- Como responder: …
 
 🛠️ Melhorias prioritárias
 1. …

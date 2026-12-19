@@ -71,6 +71,8 @@ O log pode vir colado na conversa ou estar em `arsenal/logs/`.
 
 ## Formato da resposta
 
+> **Como escrever:** o modelo abaixo mostra a estrutura. Na resposta, use markdown normal (títulos, listas, negrito), **fora de bloco de código**. Tabelas só com textos curtos; texto longo vai em lista. Veja "Formatação" em `AGENTS.md`.
+
 Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```

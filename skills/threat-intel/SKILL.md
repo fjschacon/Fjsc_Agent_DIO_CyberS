@@ -41,6 +41,8 @@ Traduza a descrição original (em inglês) para o português simples. Mostre a 
 
 ## Formato da resposta
 
+> **Como escrever:** o modelo abaixo mostra a estrutura. Na resposta, use markdown normal (títulos, listas, negrito), **fora de bloco de código**. Tabelas só com textos curtos; texto longo vai em lista. Veja "Formatação" em `AGENTS.md`.
+
 Comece com **"Em palavras simples:"** e o caminho da busca 🔎. Depois:
 
 ```
