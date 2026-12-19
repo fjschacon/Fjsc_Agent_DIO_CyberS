@@ -80,6 +80,7 @@ Skill: `skills/red-team-notes/SKILL.md`
 2. 🗺️ Montar um plano de teste de segurança
 3. 🏁 Modo competição (CTF autorizado)
 4. 🔁 Testar se um caso antigo se repete em outro ambiente
+6. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---
@@ -117,6 +118,7 @@ Skill: `skills/blue-team-notes/SKILL.md`
 3. 🧱 Reforçar a defesa contra uma técnica
 4. 📝 Escrever um resumo para o time/cliente
 5. 📚 Consultar minhas defesas por tema (malware, credenciais, web, rede…)
+7. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---
@@ -149,6 +151,7 @@ Skill: `skills/purple-team-notes/SKILL.md`
 1. ⚔️ Ver uma técnica dos dois lados
 2. 🔍 Descobrir de onde vem um alerta
 3. 🧪 Montar um exercício de laboratório
+5. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---
@@ -184,6 +187,7 @@ Skill: `skills/code-triage/SKILL.md`
 2. 📄 Analisar um arquivo específico
 3. 📋 Colar um trecho de código aqui
 4. 🔁 Comparar com uma amostra que já analisamos
+7. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---
@@ -218,6 +222,7 @@ Skills: `skills/study-plan/SKILL.md`, `skills/explain-concept/SKILL.md` e `skill
 2. 💡 Tirar uma dúvida de conceito
 3. 🆕 Aula sobre um ataque ou CVE recente
 4. 📒 Revisar minhas anotações de aula (lista numerada)
+5. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---
