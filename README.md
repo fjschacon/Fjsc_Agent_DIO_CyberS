@@ -31,6 +31,8 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/red-team-notes/SKILL.md`](skills/red-team-notes/SKILL.md) | **Criado** | Modo Red Team: consulta e organiza as anotações de ataque. |
 | [`skills/blue-team-notes/SKILL.md`](skills/blue-team-notes/SKILL.md) | **Criado** | Modo Blue Team: triagem, severidade e plano de resposta a incidentes. |
 | [`skills/purple-team-notes/SKILL.md`](skills/purple-team-notes/SKILL.md) | **Criado** | Modo Purple Team: ataque e defesa lado a lado, com melhorias. |
+| [`skills/code-triage/SKILL.md`](skills/code-triage/SKILL.md) | **Criado** | Triagem de código suspeito: diz se é malicioso e explica como funciona, sem executar nem alterar. |
+| [`quarentena/`](quarentena/) | **Criado** | Pasta de varredura para códigos suspeitos (privada). |
 | [`arsenal/`](arsenal/) | **Criado** | Biblioteca única de materiais (aulas, red, blue, purple, logs), privada por padrão. |
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
@@ -125,6 +127,8 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 🔐 Cuidados de segurança
 
+- **O agente sugere antes de alterar:** mostra o código corrigido e pergunta se pode aplicar. Nada é editado sem um "sim".
+- **Triagem de código suspeito é só leitura:** o agente nunca executa nem altera o que está na `quarentena/`.
 - O `examples/app.py` é vulnerável **de propósito**, só para estudo. Não use em sistema real.
 - Todos os testes usam **código e ambiente próprios**, de laboratório.
 - O banco de testes tem apenas dados fictícios e não vai para o repositório (`.gitignore`).

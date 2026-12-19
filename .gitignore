@@ -27,3 +27,9 @@ arsenal/**
 !arsenal/README.md
 !arsenal/*/
 !arsenal/*/.gitkeep
+
+# Quarentena: amostras suspeitas nunca vao para o GitHub
+quarentena/**
+!quarentena/
+!quarentena/README.md
+!quarentena/.gitkeep

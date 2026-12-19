@@ -50,6 +50,14 @@ Guia rápido de frases para usar no Hermes (ou em outro harness). Não precisa d
 | Exercício de laboratório | `modo purple: monte um exercício para testar minha defesa contra força bruta.` |
 | Ver o painel do modo | `mostra o painel` |
 
+## 🧪 Triagem de código suspeito (só leitura)
+
+| Quero... | Peça assim |
+|---|---|
+| Varrer uma pasta | `analise a pasta quarentena/ e me diga se tem algo malicioso` |
+| Entender um arquivo | `o arquivo quarentena/suspeito.py.txt é malicioso? para que serve?` |
+| Linha a linha | `explique linha a linha o que esse código faz` |
+
 ## Onde ficam os materiais
 
 Tudo o que o agente consulta fica em `arsenal/` (veja `arsenal/README.md`). Para ele usar um arquivo específico, cite o nome: `modo blue: use o arquivo arsenal/aulas/aula-03-wireshark.md`.
