@@ -14,6 +14,17 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 - O estudante diz "modo red", está em uma competição (CTF) autorizada ou em um laboratório próprio e quer achar rápido uma técnica, um comando ou um passo que já estudou.
 - O estudante quer organizar o material de ataque por fase.
 
+## Como o estudante pode pedir (exemplos)
+
+- "Modo red: com base nas minhas anotações, quais as melhores formas de testar o login de uma aplicação web do meu laboratório?"
+- "Modo red: monte um plano de teste de segurança para a minha VM Windows 7 de laboratório."
+- "Modo red: o que eu já anotei sobre força bruta em SSH?"
+
+## Dois tipos de pedido
+
+- **Consulta:** o estudante quer uma técnica, um comando ou um passo específico → siga o *Processo* e o *Formato da resposta*.
+- **Plano de teste de segurança:** o estudante quer saber se um sistema **dele** está seguro → siga o *Plano de teste* abaixo. O objetivo é achar falhas para corrigir, então todo item do plano termina com a correção.
+
 ## Regras (valem sempre)
 
 1. **Confirme o escopo uma vez por conversa:** "O alvo é seu laboratório ou faz parte de uma competição/teste autorizado?" Sem autorização, pare e explique o motivo.
@@ -29,6 +40,22 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 3. **Busque:** liste os arquivos de `agent/knowledge/red-team/` e leia os que combinam com o pedido (nome do arquivo, ferramenta, técnica).
 4. **Organize** no formato abaixo.
 5. **Sugira o próximo passo** da metodologia e o que anotar depois do teste.
+
+## Plano de teste de segurança
+
+1. Confirme o escopo: qual sistema, que é do estudante (ou autorizado), e o que **não** pode ser tocado.
+2. Pergunte o que se sabe do alvo (sistema operacional, serviços, aplicação web, rede).
+3. Monte a lista de testes **por fase**, usando as anotações da pasta `agent/knowledge/red-team/` (diga de qual arquivo saiu cada item).
+4. Para cada teste: o que verificar, o que seria um resultado "vulnerável", e a correção sugerida.
+5. Feche lembrando de registrar evidências (prints, logs) para o relatório.
+
+```
+## Plano de teste — <sistema>
+
+**Escopo:** <o que entra e o que não entra>
+| Fase | O que testar | Fonte (anotação) | Se estiver vulnerável | Como corrigir |
+|------|--------------|------------------|-----------------------|---------------|
+```
 
 ## Formato da resposta
 

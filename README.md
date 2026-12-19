@@ -58,6 +58,14 @@ Além da análise de vulnerabilidades, o agente ganhou **duas personalidades de 
 | O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
 | Fonte | `agent/knowledge/red-team/` | `agent/knowledge/blue-team/` |
 
+**Como pedir (exemplos):**
+- `modo red: com base nas minhas anotações, quais as melhores formas de testar o login da minha aplicação de laboratório?`
+- `modo red: monte um plano de teste de segurança para a minha VM de laboratório.`
+- `modo blue: qual a melhor forma de defesa contra keylogger?`
+- `modo blue: leia o log logs/auth.log e me diga o que está acontecendo.`
+
+No modo Red, o **plano de teste** sempre termina em "como corrigir": o objetivo é descobrir se o sistema está seguro e melhorá-lo.
+
 As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, basta dizer "modo red" ou "modo blue".
 
 ## ▶️ Como rodar
