@@ -182,9 +182,9 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 **Teste 5 (extra) — demais opções do menu**: Red, Blue, Purple, Triagem, Estudos, Não sei, Retomar e Atualizar. O passo a passo está em [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md), e o resultado de cada um, na seção Evidências.
 
-## 📸 Evidências (testes no Claude Code)
+## 📸 Evidências
 
-Todos os testes foram feitos no **Claude Code** (aplicativo do Claude), com a pasta do projeto aberta. O `CLAUDE.md` aponta para o `AGENTS.md`, então o agente é o mesmo em qualquer harness compatível (também funciona no Hermes).
+As **telas iniciais** e a maior parte dos testes foram feitas no **Claude Code**. Os testes da opção 1 (Analisar) e da opção 3 (Blue Team) foram feitos no **Hermes**, no terminal e no aplicativo desktop, para mostrar que é **o mesmo agente em harnesses diferentes**: todos leem o mesmo `AGENTS.md`. Cada passo indica onde foi feito.
 
 Cada opção do menu aparece abaixo na ordem: **tela inicial do modo** e depois o **passo a passo** do teste.
 
@@ -209,6 +209,8 @@ Revisa código e configuração como um profissional de AppSec: **pergunta o con
 ![Analisar](images/modos/01-analisar.png)
 
 **Passo a passo:**
+
+> Passos 1 a 4 no **Hermes (terminal)**; passos 5 a 7 no **Hermes Desktop**.
 
 1. Pergunta de contexto antes de analisar o `examples/app.py`:
 
@@ -278,6 +280,8 @@ Ajuda a entender o que está acontecendo, classificar a gravidade e montar o pla
 ![Blue Team](images/modos/03-blue-team.png)
 
 **Passo a passo:**
+
+> Feito no **Hermes Desktop**.
 
 1. Defesa contra keylogger: busca nos casos e no arsenal do estudante, tipo de ataque, vias de entrada e MITRE **T1056.001**:
 
