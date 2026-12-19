@@ -211,7 +211,10 @@ def main():
             houve_erro = True
             print(f"⚠️  MITRE ATT&CK: {erro}")
 
-    estado["ultima_atualizacao"] = datetime.now().isoformat(timespec="seconds")
+    if houve_erro:
+        print("⚠️  Alguma fonte falhou: confira sua internet e tente de novo. A data da última atualização não foi alterada.")
+    else:
+        estado["ultima_atualizacao"] = datetime.now().isoformat(timespec="seconds")
     salvar_estado(estado)
     (PASTA / "novidades.md").write_text("\n".join(resumo) + "\n", encoding="utf-8")
     print(f"📂 Arquivos em: {PASTA}")
