@@ -15,3 +15,7 @@ Thumbs.db
 .env
 *.env
 *.key
+
+# Banco de testes do laboratorio
+*.db
+__pycache__/

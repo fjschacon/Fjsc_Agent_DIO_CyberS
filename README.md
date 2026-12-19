@@ -1,57 +1,102 @@
 # 🛡️ Fjsc Agent DIO CyberS
 
-> Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **cibersegurança de aplicações (AppSec)**: um mentor que analisa vulnerabilidades em código do jeito que um profissional de segurança faria.
+> Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **segurança de aplicações (AppSec)**: um mentor que analisa vulnerabilidades em código do jeito que um profissional de segurança faria, **perguntando o contexto antes de agir**.
 
-Projeto final do **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO).
-
-> 🚧 **Status: em construção.** A base do agente já está no repositório. A especialização (skill, conhecimento e persona de segurança) está sendo montada passo a passo, junto com as aulas do módulo *GuardAI*.
+Projeto final do **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO), módulo *GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades*.
 
 ---
 
-## 📌 Sobre o projeto
+## 📌 A especialização, e por quê
 
-O DIO Agent original é um mentor de estudos. Neste projeto ele é **evoluído para um mentor de cibersegurança**, sem treinar nenhum modelo: o agente aprende apenas pelo que está escrito nos arquivos do projeto (`AGENTS.md`, persona, conhecimento e skills).
+O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especialista em AppSec**. Em vez de responder direto "o erro está na linha 10", ele:
 
-O enunciado oficial do desafio está em [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md).
+1. **pergunta o contexto** (o que é o sistema, onde roda, que dados protege, se é de laboratório);
+2. lista **todos** os achados;
+3. avalia **impacto, probabilidade e severidade**;
+4. explica **como a falha funciona**, em nível conceitual;
+5. cita a técnica do **MITRE ATT&CK** e a **CWE**;
+6. orienta a **correção** e pede uma **nova varredura** para validar.
 
-## 🧩 O que será entregue
+**Por quê:** na segurança, a mesma falha pode ser crítica ou quase irrelevante dependendo do contexto. Um mentor que pergunta antes de agir ensina a pensar como analista, e não só a decorar respostas. Nenhum modelo foi treinado: o agente aprende só pelo que está escrito nos arquivos.
 
-| Item | Situação |
-|------|----------|
-| Skill de análise de vulnerabilidades | ⏳ a fazer |
-| Arquivo de conhecimento com fundamentos de segurança | ⏳ a fazer |
-| Trecho de persona voltado para segurança | ⏳ a fazer |
-| Registro da skill na tabela do `AGENTS.md` | ⏳ a fazer |
-| Demonstração com código vulnerável (analisar, explicar, corrigir e reanalisar) | ⏳ a fazer |
-| Melhoria escolhida e prints dos testes | ⏳ a fazer |
+## 🧩 Arquivos criados e alterados
 
-## 📁 Estrutura atual
+| Arquivo | Tipo | O que faz |
+|---------|------|-----------|
+| [`skills/vulnerability-analysis/SKILL.md`](skills/vulnerability-analysis/SKILL.md) | **Criado** | Roteiro que o agente segue: regras defensivas, 9 etapas e o formato padrão do resultado. |
+| [`skills/vulnerability-analysis/README.md`](skills/vulnerability-analysis/README.md) | **Criado** | Explica a skill para pessoas. |
+| [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md) | **Criado** | Vulnerabilidade, ameaça, risco, tríade CIA, matriz de severidade e boas práticas. |
+| [`agent/persona.md`](agent/persona.md) | **Alterado** | Nova seção "Modo especialista em segurança (AppSec)". |
+| [`AGENTS.md`](AGENTS.md) | **Alterado** | Linha da skill na tabela, o novo arquivo de conhecimento e um limite de segurança. |
+| [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
+| [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
+| [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
 
-```text
-.
-├── AGENTS.md                  # definição do agente e tabela de skills (base DIO Agent)
-├── CLAUDE.md                  # aponta para o AGENTS.md (Claude Code)
-├── agent/
-│   ├── persona.md             # personalidade e tom do agente
-│   └── knowledge/             # base de conhecimento
-├── skills/                    # skills do agente (cada uma com um SKILL.md)
-└── docs/
-    ├── enunciado-oficial.md   # enunciado do desafio final
-    ├── glossary.md            # glossário do DIO Agent
-    └── youcom-mcp.md          # nota sobre pesquisa na web
+As outras skills e arquivos vêm do DIO Agent original.
+
+## ⭐ Melhoria escolhida: análise sempre no mesmo formato
+
+Toda análise termina em um bloco padronizado, para que casos diferentes possam ser comparados lado a lado:
+
+```
+**Achado** · **Local** · **Categoria (CWE)** · **MITRE ATT&CK** · **Tríade afetada**
+**Impacto** · **Probabilidade** · **Severidade** · **Como funciona** · **Correção** · **Como validar**
 ```
 
-## ▶️ Como executar
+A severidade sai de uma **matriz impacto × probabilidade** definida em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md). Assim o resultado não depende do "humor" do modelo.
 
-1. Baixe o repositório: `git clone https://github.com/fjschacon/fjsc_agent_dio_cybers.git`
-2. Abra **a pasta do projeto** (a que contém o `AGENTS.md`) no seu harness, por exemplo o Claude Code. Abrir em outra pasta faz o agente não encontrar os arquivos.
-3. Converse normalmente. O agente lê o `AGENTS.md` sozinho e escolhe a skill certa.
+## ▶️ Como rodar
+
+1. Instale um harness. Usei o **Hermes** (documentação oficial: https://hermes-agent.nousresearch.com/docs). O Claude Code também funciona.
+2. Baixe este repositório:
+   ```bash
+   git clone https://github.com/fjschacon/Fjsc_Agent_DIO_CyberS.git
+   ```
+3. Abra **a pasta do projeto** (a que tem o `AGENTS.md`) no VS Code, abra o terminal e rode:
+   ```bash
+   hermes
+   ```
+   ⚠️ Rode o `hermes` com o terminal **dentro da pasta do projeto**. Em outra pasta, ele não encontra os arquivos.
+4. Prepare o laboratório:
+   ```bash
+   python examples/criar_banco.py
+   ```
+
+## 🧪 Roteiro de testes
+
+**Teste 1 — o agente carregou a especialização?**
+```
+Quem é você e quais skills você tem?
+```
+
+**Teste 2 — análise do código vulnerável**
+```
+Atue como um Especialista em AppSec. Leia o arquivo examples/app.py nesta pasta.
+Identifique se existe alguma vulnerabilidade crítica, explique como um atacante
+poderia explorá-la, cite a técnica correspondente no MITRE ATT&CK e reescreva o
+código corrigindo a falha de forma segura.
+```
+Esperado: SQL Injection (CWE-89), técnica T1190, severidade alta/crítica, correção com consulta parametrizada.
+
+**Teste 3 — corrigir e validar**: aplicar a consulta parametrizada e pedir uma nova varredura do arquivo.
+
+**Teste 4 — perguntas de contexto**
+```
+Tenho um servidor Ubuntu de laboratório exposto na internet. O que devo fazer para protegê-lo?
+```
+Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
+
+## 📸 Evidências
+
+Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 🔐 Cuidados de segurança
 
-- Todos os testes são feitos **somente em código e ambientes próprios**, criados para estudo.
-- Nenhuma chave, senha ou token entra no repositório (o `.gitignore` bloqueia `.env`).
+- O `examples/app.py` é vulnerável **de propósito**, só para estudo. Não use em sistema real.
+- Todos os testes usam **código e ambiente próprios**, de laboratório.
+- O banco de testes tem apenas dados fictícios e não vai para o repositório (`.gitignore`).
+- Nenhuma chave, senha ou token entra no repositório.
 
 ## 🙏 Créditos
 
-Base: [DIO Agent](https://github.com/digitalinnovationone/dio-agent), da Digital Innovation One. Especialização e documentação por **Flávio J. S. Chacon**, com apoio de IA (Claude).
+Base: [DIO Agent](https://github.com/digitalinnovationone/dio-agent), da Digital Innovation One. Aulas da Expert Isadora Ferrão. Especialização e documentação por **Flávio J. S. Chacon**, com apoio de IA (Claude).
