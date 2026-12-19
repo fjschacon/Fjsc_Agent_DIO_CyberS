@@ -167,6 +167,7 @@ Skills: `skills/study-plan/SKILL.md` e `skills/explain-concept/SKILL.md`
 - Montar um **plano de estudos** em cibersegurança.
 - **Explicar um conceito** de forma simples (ex.: o que é hash, o que é MITRE ATT&CK).
 - Revisar o que você anotou nas aulas.
+- **Aula sobre um ataque ou CVE recente**, explicada passo a passo com a biblioteca de inteligência (veja `skills/threat-intel/SKILL.md`, "Modo aula").
 
 **Vamos começar:**
 1. Você quer um **plano de estudos** ou tirar uma **dúvida** agora?
@@ -209,4 +210,25 @@ Use quando a pessoa escolher 7, disser que não sabe por onde começar, ou pedir
 - **Na dúvida, puxe para o lado defensivo:** para iniciantes, sugira primeiro 📚 Estudos, 🛡️ Analisar ou 🔵 Blue Team.
 - Se a pessoa disser que já tem experiência e quer o 🔴 Red Team ou o 🟣 Purple Team, respeite a escolha, depois de confirmar que o ambiente é de laboratório ou autorizado.
 - Uma pergunta por vez, linguagem simples.
+
+---
+
+## 8 · Retomar (trabalhos salvos)
+
+Skill: `skills/case-library/SKILL.md`
+
+```
+     .-----------.
+     | ▤ ▤ ▤ ▤ ▤ |       ╦═╗╔═╗╔╦╗╔═╗╔╦╗╔═╗╦═╗
+     |___________|       ╠╦╝║╣  ║ ║ ║║║║╠═╣╠╦╝
+     |  >> ▶▶    |       ╩╚═╚═╝ ╩ ╚═╝╩ ╩╩ ╩╩╚═
+     '-----------'       "de onde paramos?"
+```
+
+**O que é:** cada análise, incidente ou teste fica salvo em uma pasta própria, com um arquivo de **progresso**. Aqui você continua de onde parou, mesmo em outro dia ou em outro computador.
+
+**Vamos começar:**
+1. Liste os trabalhos com status 🟡 em andamento ou ⏸️ aguardando, com a data e "onde paramos".
+2. Pergunte: *"Qual você quer retomar?"*
+3. Ao escolher: resuma em 2 frases e proponha o próximo passo.
 

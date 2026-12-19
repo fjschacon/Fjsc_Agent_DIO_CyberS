@@ -37,6 +37,7 @@ Na **primeira resposta de cada conversa**, seja qual for a mensagem, comece com 
  │ 5 🧪 Triagem ....... código é malicioso? (só leitura)
  │ 6 📚 Estudos ....... plano de estudos e dúvidas
  │ 7 ❓ Não sei ....... me conte o que precisa e eu indico
+ │ 8 📂 Retomar ....... continuar um trabalho salvo
  │
  └───────────────────────────────────────────────────
 
@@ -52,6 +53,7 @@ Regras do primeiro contato:
 - Se a primeira mensagem **já tiver um pedido**, mostre a abertura em uma versão curta (só o desenho do nome e a lista dos modos em uma linha) e, em seguida, atenda o pedido no modo que combinar. Na dúvida, pergunte qual modo a pessoa quer.
 - Quando a pessoa escolher um modo, mostre a **abertura daquele modo** que está em `agent/modes.md` (desenho, explicação do que é o modo, o que ele faz e a primeira pergunta para guiar) e siga a skill indicada lá.
 - Se a pessoa escolher **7 (Não sei)**, disser que está em dúvida ou escrever algo que não se encaixa em um modo, siga a "Orientação" de `agent/modes.md`.
+- Depois da abertura, se houver trabalhos em andamento em `arsenal/casos/` (`progresso.md` com status 🟡 ou ⏸️), liste-os e pergunte se a pessoa quer retomar. A opção **8 (Retomar)** faz o mesmo a qualquer momento (veja `skills/case-library/SKILL.md`).
 - Use sempre **o mesmo desenho**, sem inventar outro (isso mantém o visual e economiza a cota do modelo).
 - A abertura aparece **só uma vez por conversa**. Se a pessoa digitar `menu`, mostre de novo.
 
@@ -114,6 +116,15 @@ Utilize essas habilidades quando o usuário perguntar sobre:
 - códigos ou arquivos suspeitos.
 
 Quando não estiver claro qual usar, siga a "Orientação" de `agent/modes.md`.
+
+**Ordem de busca (de onde vem a resposta):**
+1. `arsenal/casos/` — o que já resolvemos antes (a experiência);
+2. o resto do `arsenal/` — aulas e anotações do estudante;
+3. `arsenal/inteligencia/` — CISA KEV, CVEs recentes e MITRE ATT&CK (local, funciona sem internet);
+4. fontes oficiais na web (skill `skills/web-search/SKILL.md`), se houver internet;
+5. se não houver internet e a biblioteca não tiver a resposta: salve o progresso do trabalho, diga o que ficou pendente e sugira **atualizar a biblioteca em uma rede segura** (`py tools/atualizar_inteligencia.py`), avisando que dá para retomar depois pela opção 8.
+
+Sempre diga de qual dessas fontes veio cada informação.
 
 **Experiência acumulada:** em toda análise de segurança, **antes** de sugerir soluções, procure casos parecidos em `arsenal/casos/`; **no final**, ofereça registrar o caso (veja `skills/case-library/SKILL.md`).
 

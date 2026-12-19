@@ -28,7 +28,7 @@ O agente não aprende sozinho entre conversas: ele **lembra pelo que está escri
 
 ## Como BUSCAR casos parecidos
 
-1. Liste os arquivos de `arsenal/casos/`.
+1. Liste as pastas de `arsenal/casos/` e leia os `relatorio.md`.
 2. Procure por palavras-chave do caso atual: tipo de ataque, técnica MITRE, serviço afetado (SSH, Apache, login web), indicadores (nome de arquivo, padrão de log).
 3. Se achar algo parecido, mostre assim:
 
@@ -37,16 +37,58 @@ O agente não aprende sozinho entre conversas: ele **lembra pelo que está escri
 
 | Caso | Data | Semelhança | O que resolveu |
 |------|------|------------|----------------|
-| arsenal/casos/<arquivo> | <data> | <o que bate> | <solução usada> |
+| arsenal/casos/<pasta> | <data> | <o que bate> | <solução usada> |
 
 Sugestão: <aplicar ou testar a mesma solução, adaptada ao ambiente atual>
 ```
 
 4. Deixe claro que é **uma pista, não uma certeza**: o ambiente novo pode ser diferente. Proponha confirmar com uma verificação antes de aplicar.
 
-## Como REGISTRAR um caso
+## Cada trabalho é uma pasta
 
-Nome do arquivo: `AAAA-MM-DD-<tipo>-<resumo>.md` (ex.: `2026-12-19-forca-bruta-ssh-servidor-web.md`).
+Todo trabalho (análise, incidente, teste) ganha **uma pasta própria**, criada no início do trabalho (com o "sim" do estudante):
+
+```
+arsenal/casos/AAAA-MM-DD-<tipo>-<resumo>/
+├── progresso.md      ← onde paramos e o que falta (atualizado a cada etapa)
+├── relatorio.md      ← relatório interno completo (modelo abaixo)
+└── relatorio-cliente.md   ← opcional, sem código
+quarentena/casos/AAAA-MM-DD-<tipo>-<resumo>/   ← amostras preservadas (.txt)
+```
+
+Ao abrir a pasta do trabalho, o estudante autoriza o agente a **atualizar o `progresso.md` daquele trabalho** ao fim de cada etapa, sem perguntar toda vez. Qualquer outro arquivo continua seguindo a regra "sugira antes de alterar".
+
+### Modelo do `progresso.md`
+
+```
+# Progresso — <título do trabalho>
+
+- **Status:** 🟡 em andamento | ⏸️ aguardando (ex.: atualização da biblioteca) | ✅ concluído
+- **Modo:** <Analisar | Red | Blue | Purple | Triagem>
+- **Aberto em:** AAAA-MM-DD · **Última atualização:** AAAA-MM-DD HH:MM
+
+## Onde paramos
+<1 a 3 frases>
+
+## Já feito
+- [x] <etapa>
+
+## Próximos passos
+- [ ] <etapa>
+
+## Pendências / bloqueios
+- <ex.: biblioteca de inteligência desatualizada — atualizar em rede segura>
+```
+
+## Retomar um trabalho
+
+- No **primeiro contato** de cada conversa, procure `progresso.md` com status 🟡 ou ⏸️ em `arsenal/casos/`. Se houver, depois da abertura, pergunte: *"Você tem trabalho(s) em andamento: <lista>. Quer retomar algum ou começar outro?"*
+- Ao retomar: leia o `progresso.md` e o `relatorio.md`, resuma "onde paramos" em 2 frases e proponha o próximo passo.
+- Ao concluir: marque ✅ e ofereça gerar o `relatorio-cliente.md`.
+
+## Como REGISTRAR o relatório
+
+Arquivo: `relatorio.md` dentro da pasta do trabalho.
 
 Modelo:
 
@@ -75,7 +117,7 @@ Modelo:
 
 ## Evidências
 - **Arquivo encontrado:** <caminho original, ex.: pasta de inicialização do usuário> — <nome do arquivo>
-- **Cópia preservada em:** quarentena/casos/<id-do-caso>/<arquivo>.txt
+- **Cópia preservada em:** quarentena/casos/<pasta-do-trabalho>/<arquivo>.txt
 - **SHA-256:** <hash>
 - **Trechos que mostram o comportamento:** <poucas linhas, cada uma com explicação>
 
@@ -115,7 +157,7 @@ Modelo:
 
 ## Relatório para o cliente (opcional)
 
-Se o estudante pedir, gere uma versão **para o cliente**, **sem código e sem a amostra**: em palavras simples, o que aconteceu, o risco, o que foi feito, o que o cliente deve fazer agora e recomendações. Salve como `arsenal/casos/<mesmo-nome>-cliente.md`.
+Se o estudante pedir, gere uma versão **para o cliente**, **sem código e sem a amostra**: em palavras simples, o que aconteceu, o risco, o que foi feito, o que o cliente deve fazer agora e recomendações. Salve como `relatorio-cliente.md` na pasta do trabalho.
 
 ## Como usar um caso antigo numa situação nova
 

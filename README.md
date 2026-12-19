@@ -132,7 +132,7 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos` e `7 Não sei`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei` e `8 Retomar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧠 Experiência acumulada (biblioteca de casos)
 
@@ -150,10 +150,26 @@ O agente tem uma biblioteca local, em `arsenal/inteligencia/`, com fontes oficia
 
 Para atualizar (só baixa dados públicos, sem chave):
 ```bash
-python tools/atualizar_inteligencia.py            # KEV + CVEs dos últimos 7 dias
-python tools/atualizar_inteligencia.py --mitre    # inclui o MITRE ATT&CK
+py tools/atualizar_inteligencia.py            # KEV + CVEs dos últimos 7 dias
+py tools/atualizar_inteligencia.py --mitre    # inclui o MITRE ATT&CK
 ```
 O programa guarda **só as novidades** desde a última vez em `novidades.md`. O agente avisa quando a biblioteca passa de 7 dias e pergunta antes de rodar a atualização. Por ser grande e mudar sempre, essa pasta fica fora do GitHub.
+
+## 🔎 De onde vem cada resposta (busca em camadas)
+
+Funciona como um **RAG simples, baseado em arquivos** (*RAG = a IA consulta uma biblioteca antes de responder, em vez de depender só da memória do modelo*):
+
+1. 🧠 **Casos já resolvidos** (`arsenal/casos/`) — a experiência acumulada;
+2. 📚 **Aulas e anotações** (`arsenal/`);
+3. 🌐 **Inteligência local** (`arsenal/inteligencia/`: CISA KEV, NVD, MITRE ATT&CK) — funciona offline;
+4. 🔗 **Fontes oficiais na web**, se houver internet;
+5. 📴 **Sem internet e sem resposta:** o agente salva o progresso e pede para atualizar a biblioteca em uma rede segura.
+
+O agente sempre diz de qual fonte veio cada informação.
+
+## 📂 Trabalhos que continuam depois (retomar de onde parou)
+
+Cada análise, incidente ou teste vira **uma pasta** em `arsenal/casos/`, com `progresso.md` (onde paramos, o que falta) e `relatorio.md`. Ao abrir uma conversa, o agente avisa: *"Você tem trabalhos em andamento. Quer retomar?"* Também dá para escolher **8 Retomar** no menu. Ideal para quem começa um atendimento no cliente e termina a análise em casa.
 
 ## 🧭 Tipo de ataque e vias de entrada
 

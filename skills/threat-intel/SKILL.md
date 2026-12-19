@@ -27,7 +27,7 @@ Usa a biblioteca local `arsenal/inteligencia/`, criada pelo programa `tools/atua
 ## Processo
 
 1. **Verifique a data** em `arsenal/inteligencia/estado.json`. Se não existir ou tiver mais de 7 dias, avise:
-   *"Sua biblioteca de inteligência está desatualizada (última: <data>). Quer que eu rode a atualização? O comando é `python tools/atualizar_inteligencia.py`; ele só baixa dados públicos da CISA e do NVD."* Rode **só depois do "sim"**.
+   *"Sua biblioteca de inteligência está desatualizada (última: <data>). Quer que eu rode a atualização? O comando é `py tools/atualizar_inteligencia.py`; ele só baixa dados públicos da CISA e do NVD."* Rode **só depois do "sim"**.
 2. **Busque** no arquivo certo: pelo ID do CVE, pelo nome do fabricante/produto ou pela técnica MITRE.
 3. **Responda** em linguagem simples:
    - o que é a falha e o tipo (CWE);
@@ -37,6 +37,23 @@ Usa a biblioteca local `arsenal/inteligencia/`, criada pelo programa `tools/atua
    - a técnica MITRE relacionada, quando houver.
 4. **Cite a fonte** e a data da biblioteca. Se o CVE não estiver na biblioteca, diga isso e use a skill `skills/web-search/SKILL.md` para buscar na fonte oficial (nvd.nist.gov, cve.org, cisa.gov).
 5. **Ligue com o caso:** se a pergunta veio de uma análise, sugira registrar a referência no relatório do caso (`skills/case-library/SKILL.md`).
+
+## Sem internet
+
+Se o CVE não estiver na biblioteca e não houver internet: registre no `progresso.md` do trabalho (se houver) que ficou pendente, diga o que já se sabe, e sugira: *"Minha biblioteca está limitada para este caso. Quando estiver em uma rede segura, rode a atualização e retome pela opção 8 do menu."*
+
+## Modo aula (quando a pessoa quer aprender sobre um ataque ou CVE)
+
+Se a pergunta for de estudo (ex.: "ouvi falar de um ataque novo que…"), ofereça: *"Quer ir para a área de 📚 Estudos? Lá eu explico como numa aula."* Com o "sim", explique assim:
+
+1. **O que é**, em palavras simples (e o CVE, se houver).
+2. **Onde atua:** tipo de ataque e via de entrada (tabelas de `agent/knowledge/security-basics.md`).
+3. **Como age, passo a passo (conceitual):** o que o atacante consegue em cada etapa, sem código de exploração.
+4. **Quem é afetado** e **se está sendo explorado agora** (KEV).
+5. **Como se proteger** e **como detectar**.
+6. **Para estudar mais:** fontes oficiais (NVD, CISA, MITRE, avisos do fabricante) e laboratórios seguros.
+
+Não entregue código de exploração. Se a pessoa quiser estudar o código, oriente a usar ambientes próprios para isso (laboratórios e plataformas de treino) e explique o comportamento em nível conceitual.
 
 ## Regras
 

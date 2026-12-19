@@ -6,9 +6,9 @@ Fontes oficiais e públicas (somente leitura, sem chave de API):
   - MITRE ATT&CK: lista de técnicas de ataque (opcional, arquivo grande).
 
 Uso (na pasta do projeto):
-  python tools/atualizar_inteligencia.py              # KEV + CVEs dos últimos 7 dias
-  python tools/atualizar_inteligencia.py --dias 30    # CVEs dos últimos 30 dias
-  python tools/atualizar_inteligencia.py --mitre      # também baixa o MITRE ATT&CK
+  py tools/atualizar_inteligencia.py              # KEV + CVEs dos últimos 7 dias
+  py tools/atualizar_inteligencia.py --dias 30    # CVEs dos últimos 30 dias
+  py tools/atualizar_inteligencia.py --mitre      # também baixa o MITRE ATT&CK
 
 Só usa a biblioteca padrão do Python. Os arquivos gerados ficam em
 arsenal/inteligencia/ e NÃO vão para o GitHub (.gitignore).
