@@ -53,6 +53,8 @@ Modelo:
 ```
 # Caso: <título curto>
 
+> 📌 **Relatório interno do arsenal (não enviar ao cliente).** Este registro serve para consulta futura: se uma situação parecida aparecer, aqui está o passo a passo do que foi feito. Também pode ser usado para planejar **testes de segurança autorizados** (modo Red Team) e para **estudo**. A amostra está guardada como texto não executável em `quarentena/casos/`.
+
 - **Data:** AAAA-MM-DD
 - **Ambiente:** <laboratório | Cliente-A (anonimizado) | competição>
 - **Autorização:** <sim, por quem/como — sem nomes reais>
@@ -77,6 +79,11 @@ Modelo:
 - **SHA-256:** <hash>
 - **Trechos que mostram o comportamento:** <poucas linhas, cada uma com explicação>
 
+## Explicação linha a linha da amostra
+| Linha(s) da cópia | O que faz | Por que é malicioso / o que revela |
+|-------------------|-----------|------------------------------------|
+| <ex.: 1–3> | <explicação simples> | <ex.: importa biblioteca de captura de teclado> |
+
 ## Indicadores (para reconhecer de novo)
 - <padrão de log, nome de arquivo, hash SHA-256, porta, comportamento>
 
@@ -89,7 +96,15 @@ Modelo:
 3. Monitoramento: …
 
 ## Como testar se outro ambiente tem o mesmo problema (Red Team, autorizado)
-- <verificações seguras, sem causar dano>
+> Com autorização formal assinada. **Não se executa a amostra capturada no cliente**: testa-se se as mesmas brechas existem.
+- **Via de entrada:** o usuário consegue baixar e executar esse tipo de arquivo (ex.: `.pyw`)?
+- **Detecção:** o antivírus/EDR reconhece o hash ou o padrão desta amostra?
+- **Persistência:** é possível criar algo que inicie com o sistema sem permissão de administrador?
+- **Saída de dados:** a máquina consegue enviar dados para fora (e-mail, HTTP) sem bloqueio?
+- **Resultado:** cada item vira "vulnerável / protegido" com a correção sugerida.
+
+## Para estudo
+- <conceitos que este caso ensina e onde aprofundar>
 
 ## Lições aprendidas
 - <o que fazer diferente da próxima vez>
@@ -97,6 +112,17 @@ Modelo:
 ## Fontes consultadas
 - <links oficiais usados para a solução>
 ```
+
+## Relatório para o cliente (opcional)
+
+Se o estudante pedir, gere uma versão **para o cliente**, **sem código e sem a amostra**: em palavras simples, o que aconteceu, o risco, o que foi feito, o que o cliente deve fazer agora e recomendações. Salve como `arsenal/casos/<mesmo-nome>-cliente.md`.
+
+## Como usar um caso antigo numa situação nova
+
+1. Compare os **indicadores** do caso novo com os dos casos salvos (nome de arquivo, hash SHA-256, padrões de log, comportamento).
+2. Se o hash for igual: é **a mesma amostra**. Mostre o relatório anterior e o que resolveu.
+3. Se o hash for diferente, mas o comportamento parecido: é **uma variante**. Compare as duas amostras lado a lado (só leitura) e aponte o que mudou.
+4. Proponha aplicar a solução anterior, adaptada ao ambiente atual, e registrar o novo caso.
 
 ## Lembre-se
 
