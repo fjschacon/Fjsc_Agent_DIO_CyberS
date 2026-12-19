@@ -62,6 +62,14 @@ Diga `oi` e o agente mostra o menu. Escolha pelo número ou pelo nome: `1 analis
 | Entender um arquivo | `o arquivo quarentena/suspeito.py.txt é malicioso? para que serve?` |
 | Linha a linha | `explique linha a linha o que esse código faz` |
 
+## 📚 Meu material (catálogo)
+
+| Quero... | Peça assim |
+|---|---|
+| Ver tudo o que eu tenho | `mostre o catálogo do meu arsenal` |
+| Atualizar depois de colocar material novo | `atualizar meu material` |
+| Abrir um item | `abra o item 4` |
+
 ## Onde ficam os materiais
 
 Tudo o que o agente consulta fica em `arsenal/` (veja `arsenal/README.md`). Para ele usar um arquivo específico, cite o nome: `modo blue: use o arquivo arsenal/aulas/aula-03-wireshark.md`.

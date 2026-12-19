@@ -50,6 +50,22 @@ Quando o estudante escolher "consultar minhas anotações" (ou pedir para relemb
 4. **Organize** no formato abaixo.
 5. **Sugira o próximo passo** da metodologia e o que anotar depois do teste.
 
+## Modo competição (CTF autorizado)
+
+Para competições de captura de bandeira (CTF) **autorizadas**:
+1. Confirme que é uma competição oficial e qual é o alvo permitido pelas regras.
+2. Pergunte em que ponto a pessoa está (ex.: "já fiz o reconhecimento e achei a porta 22 aberta").
+3. Busque no catálogo as anotações que combinam e sugira **o próximo passo** da metodologia, curto e direto, dizendo de qual arquivo veio.
+4. Nada de resposta longa: em competição, tempo conta. Ao final, lembre de anotar o que funcionou (vira material novo do arsenal).
+
+## Testar se um caso antigo se repete em outro ambiente
+
+Para verificar, **com autorização assinada**, se um ambiente novo tem a mesma brecha de um caso já resolvido:
+1. Liste os casos de `arsenal/casos/` (numerados) e as variantes da `quarentena/`. A pessoa escolhe um.
+2. Leia a seção "Como testar se outro ambiente tem o mesmo problema" do relatório do caso.
+3. Monte um checklist de verificações **seguras**, sem executar a amostra capturada: via de entrada, detecção pelo antivírus/EDR, persistência, saída de dados, backup.
+4. Cada item vira "vulnerável / protegido" com a correção sugerida. No final, ofereça registrar o resultado como um caso novo.
+
 ## Plano de teste de segurança
 
 1. Confirme o escopo: qual sistema, que é do estudante (ou autorizado), e o que **não** pode ser tocado.

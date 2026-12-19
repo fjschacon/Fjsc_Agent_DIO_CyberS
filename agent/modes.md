@@ -309,8 +309,9 @@ Skill: `skills/threat-intel/SKILL.md`
 4. Explico em modo aula qualquer novidade que te chamar atenção.
 
 **Por onde quer começar?**
-1. 🔄 Atualizar agora
-2. 🆕 Ver as novidades da última atualização
-3. 🔍 Procurar um CVE ou produto específico
-4. 📚 Aula sobre uma vulnerabilidade da lista
+1. 🔄 Atualizar agora (CVEs e ataques)
+2. 📚 Atualizar meu material (refaz o catálogo do arsenal)
+3. 🆕 Ver as novidades da última atualização
+4. 🔍 Procurar um CVE ou produto específico
+5. 🎓 Aula sobre uma vulnerabilidade da lista
 0. 🏠 Voltar ao menu inicial
