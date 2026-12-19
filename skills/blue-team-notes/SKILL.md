@@ -62,6 +62,8 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 ## Resposta Blue Team
 
 **O que foi observado:** <fatos>
+**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
+**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
 **Hipótese:** <o que provavelmente está acontecendo> — MITRE ATT&CK <ID, se tiver certeza>
 **Severidade:** <Crítica | Alta | Média | Baixa> (impacto <…> × probabilidade <…>)
 **Fonte:** <arquivo(s) em arsenal/>

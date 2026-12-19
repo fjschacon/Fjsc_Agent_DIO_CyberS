@@ -33,7 +33,8 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
    - baixar e executar outro arquivo.
 5. **Explicação:** diga o que o código faz como um todo. Se o estudante pedir, explique **bloco a bloco ou linha a linha**, em linguagem simples.
 6. **Classificação:** técnicas MITRE ATT&CK prováveis (ex.: T1056.001 captura de teclado, T1486 criptografia para impacto, T1048 exfiltração), só quando tiver certeza.
-7. **Veredito e próximos passos defensivos.**
+7. **Tipo e vias de entrada:** diga a categoria do ataque e por onde esse código costuma chegar à máquina (ex.: anexo baixado, força bruta, pendrive), usando as tabelas de `agent/knowledge/security-basics.md`.
+8. **Veredito e próximos passos defensivos.**
 
 ## Formato da resposta
 
@@ -44,6 +45,8 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 
 **Arquivo(s):** <nomes>
 **Veredito:** 🟢 Provavelmente seguro | 🟡 Suspeito | 🔴 Malicioso
+**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
+**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
 **Confiança:** <alta | média | baixa> — <por quê>
 **O que faz (resumo):** <2 a 4 frases>
 **Indicadores encontrados:**

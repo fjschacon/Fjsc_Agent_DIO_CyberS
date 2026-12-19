@@ -65,6 +65,8 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 ## Consulta Red Team
 
 **Fase:** <fase do ataque>
+**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
+**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
 **Técnica:** <nome> — MITRE ATT&CK <ID, se tiver certeza>
 **Fonte:** <arquivo(s) em arsenal/>
 **Resumo:** <o que a técnica faz, em 2 a 3 frases>

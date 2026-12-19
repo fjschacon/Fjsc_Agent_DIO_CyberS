@@ -38,6 +38,8 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 ## Visão Purple — <técnica ou caso>
 
 **MITRE ATT&CK:** <ID e nome, se tiver certeza>
+**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
+**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
 **Fontes:** <arquivos do arsenal/>
 
 | 🔴 Lado do ataque | 🔵 Lado da defesa |

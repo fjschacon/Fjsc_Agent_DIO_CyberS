@@ -125,6 +125,10 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 Os prints dos testes ficam na pasta [`images/`](images/).
 
+## 🧭 Tipo de ataque e vias de entrada
+
+Em qualquer modo, a análise começa dizendo **que tipo de ataque é** (🌐 web, 🖧 rede, 🔑 credenciais, 🧠 engenharia social, 🦠 malware, 🖥️ configuração, 🚪 físico) e **por onde ele pode entrar** (anexo baixado, força bruta, serviço exposto, pendrive…), com a mais provável primeiro. Assim o resultado já serve de alerta. Tabelas em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md).
+
 ## 🧑‍🎓 Linguagem de iniciante
 
 Todas as respostas vêm em camadas: **uma frase simples → passo a passo → termos técnicos traduzidos (ex.: *hash* = "impressão digital" da senha) → como foi testado → detalhes para quem quer se aprofundar**. Quem já é da área pode pedir "modo técnico".

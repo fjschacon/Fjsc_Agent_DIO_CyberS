@@ -51,6 +51,36 @@ A probabilidade depende do **contexto** (exposto na internet? dados sensíveis? 
 - **Mensagens de erro discretas:** não mostrar detalhes internos ao usuário.
 - **Testar só no que é seu:** laboratório próprio e com autorização.
 
+## Tipos de ataque (categorias)
+
+Toda análise começa dizendo em qual categoria o caso se encaixa (pode ser mais de uma):
+
+| Categoria | O que é | Exemplos |
+|-----------|---------|----------|
+| 🌐 **Web / aplicação** | Falha em site, API ou sistema | SQL Injection, XSS, login sem proteção |
+| 🖧 **Rede** | Ataque pelo tráfego ou por serviços expostos | Varredura de portas, interceptação (MITM), negação de serviço |
+| 🔑 **Credenciais** | Descobrir ou roubar senhas | Força bruta, senhas vazadas, senhas fracas |
+| 🧠 **Engenharia social** | Enganar a pessoa para ela agir | Phishing, anexo falso, ligação fingindo ser do suporte |
+| 🦠 **Malware** | Programa malicioso rodando na máquina | Keylogger, ransomware, trojan |
+| 🖥️ **Configuração / infraestrutura** | Sistema mal configurado ou desatualizado | Porta aberta sem necessidade, senha padrão, sistema sem atualização |
+| 🚪 **Físico** | Acesso direto ao equipamento | Pendrive deixado na mesa, máquina desbloqueada |
+
+## Vias de entrada (como o ataque chega até a vítima)
+
+Para cada caso, liste as vias de entrada **possíveis** e diga qual é a **mais provável**:
+
+| Via de entrada | Como acontece | MITRE (tática Acesso Inicial) |
+|----------------|---------------|-------------------------------|
+| 📧 Phishing / anexo / download | A pessoa abre um anexo, baixa um arquivo ou clica num link | T1566 (Phishing) |
+| 👆 Execução pelo usuário | A pessoa mesma roda o programa achando que é legítimo | T1204 (User Execution) |
+| 🔑 Força bruta / senha roubada | O atacante descobre a senha e entra | T1110 (Brute Force), T1078 (Valid Accounts) |
+| 🌐 Serviço exposto na internet | O atacante explora uma falha em site ou servidor | T1190 (Exploit Public-Facing Application) |
+| 🖥️ Acesso remoto | RDP, SSH ou VPN mal protegidos | T1133 (External Remote Services) |
+| 💾 Mídia removível / físico | Pendrive ou acesso direto à máquina | T1091 (Replication Through Removable Media) |
+| 📦 Programa ou atualização adulterada | Software legítimo que veio "contaminado" | T1195 (Supply Chain Compromise) |
+
+**Exemplo — keylogger:** categoria 🦠 Malware (+ 🧠 Engenharia social). Vias mais prováveis: a pessoa baixa e executa um arquivo disfarçado (phishing / execução pelo usuário). Vias possíveis, mas mais trabalhosas: senha roubada ou força bruta para entrar e instalar, ou acesso físico com pendrive. Defesa principal: não executar arquivos de origem desconhecida, antivírus atualizado, conta sem privilégio de administrador, bloquear envio de dados para fora (filtro de saída).
+
 ## Referências para classificar
 
 - **MITRE ATT&CK:** catálogo de táticas e técnicas de atacantes. Para exploração de uma aplicação exposta, a técnica geralmente citada é a **T1190 (Exploit Public-Facing Application)**. Confira sempre em https://attack.mitre.org.
