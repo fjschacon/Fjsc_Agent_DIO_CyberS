@@ -33,25 +33,38 @@ As mesmas de `skills/red-team-notes/SKILL.md` e `skills/blue-team-notes/SKILL.md
 
 ## Formato da resposta
 
-Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```
-## Visão Purple — <técnica ou caso>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟣 VISÃO PURPLE — <técnica ou caso>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧭 Tipo de ataque ... <categoria> · Via de entrada: <via>
+🎯 MITRE ATT&CK ..... <ID — nome>
+📊 Severidade ....... <matriz de security-basics.md>
+📚 Fontes ........... <arquivos do arsenal/, casos, biblioteca de ameaças>
 
-**MITRE ATT&CK:** <ID e nome, se tiver certeza>
-**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
-**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
-**Fontes:** <arquivos do arsenal/>
-
+⚔️ Ataque × Defesa
 | 🔴 Lado do ataque | 🔵 Lado da defesa |
-|---|---|
-| Como funciona (conceitual) | Como detectar (logs, sinais) |
-| O que o atacante precisa | Como prevenir |
-| Sinais que ele deixa | Como responder |
+|-------------------|-------------------|
+| Como funciona     | Como detectar     |
+| O que precisa     | Como prevenir     |
+| Sinais que deixa  | Como responder    |
 
-**Severidade:** <matriz de security-basics.md>
-**Melhorias prioritárias:** 1) … 2) … 3) …
-**Como validar no laboratório:** <teste simples para confirmar que a defesa funciona>
+🛠️ Melhorias prioritárias
+1. …
+2. …
+
+🧪 Como validar no laboratório
+<teste simples para confirmar que a defesa funciona>
+```
+
+```
+👉 O que você quer fazer agora?
+1. 🧪 Montar o exercício de laboratório passo a passo
+2. 🔵 Aprofundar a defesa (modo Blue)
+3. 💾 Salvar em arsenal/casos/
+4. 📚 Estudar mais sobre esta técnica
 ```
 
 **No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.

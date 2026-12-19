@@ -141,23 +141,46 @@ O `analise.md` explica e aponta linhas; ele **não** copia o código inteiro (o 
 
 ## Formato da resposta
 
-Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```
-## Triagem de código
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 TRIAGEM — <arquivo(s)>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚖️ Veredito ......... 🟢 Provavelmente seguro | 🟡 Suspeito | 🔴 Malicioso
+📶 Confiança ........ <alta / média / baixa> — <por quê>
+🧬 Tipo / variante .. <ex.: keylogger · parecido com quarentena/keylogger/variante-01>
+🧭 Via de entrada ... <mais provável primeiro>
+🎯 MITRE ATT&CK ..... <IDs — nomes>
+🔑 SHA-256 .......... <hash>
 
-**Arquivo(s):** <nomes>
-**Veredito:** 🟢 Provavelmente seguro | 🟡 Suspeito | 🔴 Malicioso
-**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
-**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
-**Confiança:** <alta | média | baixa> — <por quê>
-**O que faz (resumo):** <2 a 4 frases>
-**Indicadores encontrados:**
-| Linha(s) | O que faz | Por que é suspeito | MITRE |
-|----------|-----------|--------------------|-------|
-**Dados ou endereços citados:** <e-mails, IPs, domínios — só listados, nunca acessados>
-**Limites desta análise:** <o que a análise estática não garante>
-**O que fazer agora (defesa):** <isolar a máquina, não executar, trocar senhas, checar persistência, avisar o responsável>
+🧠 O que faz (resumo)
+<2 a 4 frases>
+
+🔎 Linha a linha
+| Linha(s) | O que faz | Por que é suspeito |
+|----------|-----------|--------------------|
+
+🌐 Endereços e dados citados (só listados, nunca acessados)
+- …
+
+🔍 Validação de falso positivo
+| Verificação | Resultado |
+|-------------|-----------|
+
+⚠️ Limites desta análise
+<o que a análise estática não garante>
+
+🛡️ O que fazer agora (defesa)
+1. …
+```
+
+```
+👉 O que você quer fazer agora?
+1. 🗂️ Guardar a amostra como evidência (cópia .txt + hash) na pasta da variante
+2. 🔵 Ver o plano de resposta completo (modo Blue)
+3. 💾 Salvar o caso em arsenal/casos/
+4. 📚 Estudar este tipo de ameaça
 ```
 
 ## Lembre-se

@@ -39,6 +39,39 @@ Traduza a descrição original (em inglês) para o português simples. Mostre a 
 4. **Cite a fonte** e a data da biblioteca. Se o CVE não estiver na biblioteca, diga isso e use a skill `skills/web-search/SKILL.md` para buscar na fonte oficial (nvd.nist.gov, cve.org, cisa.gov).
 5. **Ligue com o caso:** se a pergunta veio de uma análise, sugira registrar a referência no relatório do caso (`skills/case-library/SKILL.md`).
 
+## Formato da resposta
+
+Comece com **"Em palavras simples:"** e o caminho da busca 🔎. Depois:
+
+```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌐 INTELIGÊNCIA — <CVE ou produto>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🆔 CVE .............. <ID> · CWE: <tipo da falha>
+📊 Gravidade ........ <nota CVSS> (<crítica/alta/…>)
+🚨 Explorada agora? . <Sim — está no CISA KEV desde AAAA-MM-DD / Não consta>
+🏢 Quem é afetado ... <fabricante, produto, versões>
+🧭 Tipo de ataque ... <categoria> · Via de entrada: <via>
+🎯 MITRE ATT&CK ..... <ID — nome, se houver>
+
+🧠 O que é (traduzido e simplificado)
+<2 a 4 frases>
+
+🛡️ O que fazer
+1. <ação recomendada pela fonte, traduzida>
+
+📚 Fontes
+- <NVD / CISA / fabricante> · biblioteca de AAAA-MM-DD
+```
+
+```
+👉 O que você quer fazer agora?
+1. 📚 Aula completa sobre esta vulnerabilidade
+2. 🔍 Verificar se um sistema meu (de laboratório) está afetado
+3. 🔄 Atualizar a biblioteca
+4. 💾 Anexar ao relatório de um trabalho
+```
+
 ## Sem internet
 
 Se o CVE não estiver na biblioteca e não houver internet: registre no `progresso.md` do trabalho (se houver) que ficou pendente, diga o que já se sabe, e sugira: *"Minha biblioteca está limitada para este caso. Quando estiver em uma rede segura, rode a atualização e retome pela opção 8 do menu."*

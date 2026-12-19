@@ -71,22 +71,48 @@ O log pode vir colado na conversa ou estar em `arsenal/logs/`.
 
 ## Formato da resposta
 
-Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```
-## Resposta Blue Team
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔵 RESPOSTA BLUE TEAM — <caso>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👀 O que foi observado ... <fatos>
+💡 Hipótese .............. <o que provavelmente está acontecendo>
+🧭 Tipo de ataque ........ <categoria> · Via de entrada: <via mais provável>
+🎯 MITRE ATT&CK .......... <ID — nome>
+📊 Severidade ............ <Crítica/Alta/Média/Baixa> (impacto × probabilidade)
+📚 Fontes ................ <arquivos do arsenal/, casos, biblioteca de ameaças>
 
-**O que foi observado:** <fatos>
-**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
-**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
-**Hipótese:** <o que provavelmente está acontecendo> — MITRE ATT&CK <ID, se tiver certeza>
-**Severidade:** <Crítica | Alta | Média | Baixa> (impacto <…> × probabilidade <…>)
-**Fonte:** <arquivo(s) em arsenal/>
-**Contenção imediata:** <passos>
-**Evidências a preservar:** <o quê>
-**Como bloquear / corrigir:** <passos>
-**Como monitorar depois:** <alertas, logs>
-**Mensagem para o time:** <2 a 3 frases>
+🚨 Contenção imediata
+1. …
+
+🗂️ Evidências a preservar
+- …
+
+🔍 Validação (antes de remover qualquer coisa)
+| Verificação | Resultado |
+|-------------|-----------|
+
+🧹 Como bloquear / corrigir (feito por você)
+1. …
+
+📡 Como monitorar depois
+- …
+
+🛡️ Como evitar que aconteça de novo
+- <via de entrada + orientação ao usuário + medida técnica>
+
+📝 Mensagem para o time
+<2 a 3 frases>
+```
+
+```
+👉 O que você quer fazer agora?
+1. 📜 Analisar um log ou arquivo relacionado
+2. 🧪 Fazer a triagem de um arquivo suspeito
+3. 📝 Gerar o relatório para o cliente
+4. 💾 Salvar este caso em arsenal/casos/
 ```
 
 ## Lembre-se

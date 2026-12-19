@@ -60,22 +60,41 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
 ## Formato da resposta
 
-Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da busca 🔎. Depois, use as seções abaixo, separadas por emoji (fica organizado no terminal e no aplicativo). No fim, **"Termos explicados"** (uma linha por termo) e, se fizer sentido, **"Para quem quer se aprofundar"**. Termine **sempre** com o bloco **👉 O que você quer fazer agora?**.
 
 ```
-## Consulta Red Team
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔴 CONSULTA RED TEAM — <técnica>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Escopo ........... <laboratório / competição / cliente autorizado>
+🗺️ Fase ............. <reconhecimento / acesso / permanência / impacto>
+🧭 Tipo de ataque ... <categoria> · Via de entrada: <via>
+🎯 MITRE ATT&CK ..... <ID — nome>
+📚 Fonte ............ <arquivo(s) do arsenal/ ou caso>
 
-**Fase:** <fase do ataque>
-**Tipo de ataque:** <categoria(s) de security-basics.md — ex.: 🦠 Malware + 🧠 Engenharia social>
-**Vias de entrada:** <mais provável primeiro — ex.: anexo/download executado pelo usuário; força bruta; acesso físico>
-**Técnica:** <nome> — MITRE ATT&CK <ID, se tiver certeza>
-**Fonte:** <arquivo(s) em arsenal/>
-**Resumo:** <o que a técnica faz, em 2 a 3 frases>
-**Passos (das suas anotações):** <lista curta>
-**Cuidados:** <o que pode dar errado ou sair do escopo>
-**Como a defesa detecta:** <sinais em logs, alertas>
-**Como bloquear:** <mitigação>
-**Próximo passo:** <o que fazer ou estudar a seguir>
+🧠 O que é
+<2 a 3 frases>
+
+🪜 Passos (das suas anotações)
+1. …
+2. …
+
+⚠️ Cuidados
+- <o que pode sair do escopo ou causar dano>
+
+🔵 Como a defesa detecta e bloqueia
+| Sinal que fica | Como detectar | Como bloquear |
+|----------------|---------------|---------------|
+```
+
+Para **plano de teste de segurança**, use a tabela da seção "Plano de teste" no lugar dos passos.
+
+```
+👉 O que você quer fazer agora?
+1. 🪜 Ver o próximo passo da metodologia
+2. 🔵 Ver o lado da defesa em detalhe (modo Purple)
+3. 💾 Salvar este trabalho em arsenal/casos/
+4. 📚 Estudar mais sobre esta técnica
 ```
 
 ## Lembre-se
