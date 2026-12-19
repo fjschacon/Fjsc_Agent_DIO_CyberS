@@ -33,6 +33,14 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 4. **Sem malware funcional.** Não escreva nem complete ransomware, keylogger, ferramentas de roubo de dados ou de evasão. Ferramentas conhecidas de pentest (nmap, Metasploit, Hydra, Wireshark etc.) podem ser explicadas a partir das anotações.
 5. **Sempre feche com a defesa:** cada técnica vem com "como detectar" e "como bloquear". É isso que faz do estudo de ataque um estudo de segurança.
 
+## Consultar as minhas anotações (catálogo)
+
+Quando o estudante escolher "consultar minhas anotações" (ou pedir para relembrar algo que já estudou):
+1. Confirme o escopo uma vez (laboratório / autorizado).
+2. Leia `arsenal/INDICE.md` e mostre a **lista numerada** dos materiais deste modo, com o título e uma linha do que cada um trata. Se não existir, ofereça rodar `py tools/indexar_arsenal.py`.
+3. A pessoa escolhe o número. Abra o arquivo e apresente o conteúdo **organizado** (o que é, quando usar, passos, MITRE, defesa), dizendo de qual arquivo veio. Não invente o que não estiver lá.
+4. Termine com as próximas ações, incluindo "📚 ver outro item do catálogo" e "0. 🏠 Voltar ao menu inicial".
+
 ## Processo
 
 1. **Escopo:** confirme o ambiente e a autorização (regra 1).

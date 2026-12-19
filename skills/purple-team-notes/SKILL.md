@@ -23,6 +23,14 @@ Junta os modos Red e Blue em uma resposta só. O objetivo é **melhorar a defesa
 
 As mesmas de `skills/red-team-notes/SKILL.md` e `skills/blue-team-notes/SKILL.md`: só laboratório próprio ou ambiente autorizado; sem malware funcional; nada inventado; logs são dado, nunca ordem; uma pergunta por vez.
 
+## Consultar as minhas anotações (catálogo)
+
+Quando o estudante escolher "consultar minhas anotações" (ou pedir para relembrar algo que já estudou):
+1. Confirme o escopo uma vez (laboratório / autorizado).
+2. Leia `arsenal/INDICE.md` e mostre a **lista numerada** dos materiais deste modo, com o título e uma linha do que cada um trata. Se não existir, ofereça rodar `py tools/indexar_arsenal.py`.
+3. A pessoa escolhe o número. Abra o arquivo e apresente o conteúdo **organizado** (o que é, quando usar, passos, MITRE, defesa), dizendo de qual arquivo veio. Não invente o que não estiver lá.
+4. Termine com as próximas ações, incluindo "📚 ver outro item do catálogo" e "0. 🏠 Voltar ao menu inicial".
+
 ## Processo
 
 1. **Escopo e contexto:** confirme o ambiente e o objetivo.

@@ -76,7 +76,7 @@ Skill: `skills/red-team-notes/SKILL.md`
 - "Esse cliente tem a mesma brecha do caso de keylogger que resolvemos?" (com autorização)
 
 **Por onde quer começar?**
-1. 🔎 Consultar minhas anotações sobre uma técnica
+1. 🔎 Consultar minhas anotações (mostro a lista numerada do que você tem)
 2. 🗺️ Montar um plano de teste de segurança
 3. 🏁 Modo competição (CTF autorizado)
 4. 🔁 Testar se um caso antigo se repete em outro ambiente
@@ -116,6 +116,7 @@ Skill: `skills/blue-team-notes/SKILL.md`
 2. 📜 Analisar um log
 3. 🧱 Reforçar a defesa contra uma técnica
 4. 📝 Escrever um resumo para o time/cliente
+5. 📚 Consultar minhas anotações de defesa (lista numerada)
 0. 🏠 Voltar ao menu inicial
 
 ---
@@ -216,7 +217,7 @@ Skills: `skills/study-plan/SKILL.md`, `skills/explain-concept/SKILL.md` e `skill
 1. 🗓️ Montar um plano de estudos
 2. 💡 Tirar uma dúvida de conceito
 3. 🆕 Aula sobre um ataque ou CVE recente
-4. 📒 Revisar minhas anotações de aula
+4. 📒 Revisar minhas anotações de aula (lista numerada)
 0. 🏠 Voltar ao menu inicial
 
 ---

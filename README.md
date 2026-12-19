@@ -35,6 +35,7 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/code-triage/SKILL.md`](skills/code-triage/SKILL.md) | **Criado** | Triagem de código suspeito: diz se é malicioso e explica como funciona, sem executar nem alterar. |
 | [`skills/case-library/SKILL.md`](skills/case-library/SKILL.md) | **Criado** | Biblioteca de casos: busca casos parecidos antes de analisar e registra relatórios anonimizados depois. |
 | [`skills/threat-intel/SKILL.md`](skills/threat-intel/SKILL.md) | **Criado** | Consulta CVEs, o catálogo CISA KEV e o MITRE ATT&CK na biblioteca local. |
+| [`tools/indexar_arsenal.py`](tools/indexar_arsenal.py) | **Criado** | Gera o catálogo numerado do arsenal (`arsenal/INDICE.md`): o estudante escolhe o número e o agente traz a anotação. |
 | [`tools/atualizar_inteligencia.py`](tools/atualizar_inteligencia.py) | **Criado** | Baixa e atualiza a biblioteca de inteligência (só as novidades). |
 | [`quarentena/`](quarentena/) | **Criado** | Pasta de varredura para códigos suspeitos (privada). |
 | [`arsenal/`](arsenal/) | **Criado** | Biblioteca única de materiais (aulas, red, blue, purple, logs), privada por padrão. |
