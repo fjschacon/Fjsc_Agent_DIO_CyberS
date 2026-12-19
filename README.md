@@ -146,6 +146,28 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 ![Abertura parte 1](images/02-abertura-menu-parte1.png)
 ![Abertura parte 2](images/02-abertura-menu-parte2.png)
 
+### Parte 2 — Opção 1: Analisar o `examples/app.py`
+
+**03a — Abertura do modo Analisar** (o que é, como trabalha, por onde começar):
+
+![Modo Analisar](images/03a-modo-analisar.png)
+
+**03b — Busca e pergunta de contexto antes de analisar** (não executa nada e confirma que é laboratório):
+
+![Pergunta de contexto](images/03b-pergunta-de-contexto.png)
+
+**03c — Achado 1: SQL Injection (CWE-89)**, com o risco no laboratório × num sistema real e o MITRE ATT&CK (T1190):
+
+![Achado 1](images/03c-achado1-sql-injection.png)
+
+**03d — Achados 2 e 3:** senhas sem hash (CWE-256) e senha visível ao digitar (CWE-200):
+
+![Achados 2 e 3](images/03d-achados-2-e-3.png)
+
+**03e — O que mudou, resumo e próximas ações**, com o agente pedindo o "sim" antes de alterar os arquivos:
+
+![Resumo](images/03e-resumo-e-proximas-acoes.png)
+
 
 ## 👋 Abertura com menu
 
