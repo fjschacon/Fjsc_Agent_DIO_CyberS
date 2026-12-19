@@ -16,6 +16,10 @@ Pasta **única** onde ficam todos os seus materiais. Os três modos (🔴 Red, �
 
 Pode também deixar arquivos soltos na raiz do `arsenal/` e criar outras subpastas. O agente procura em tudo.
 
+## Prints e imagens
+
+Você pode guardar prints junto com o material, numa subpasta `evidencias/` (ex.: `arsenal/red-team/evidencias/01-medusa-ftp.png`). Use número + descrição no nome. O catálogo lista as imagens, e o agente consegue abrir e explicar o que cada uma mostra. Cuidado com dados pessoais, senhas e IPs reais nos prints.
+
 ## Que formatos o agente consegue ler
 
 | Formato | Leitura |

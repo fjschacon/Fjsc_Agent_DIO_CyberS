@@ -52,6 +52,7 @@ Todo trabalho (análise, incidente, teste) ganha **uma pasta própria**, criada 
 ```
 arsenal/casos/AAAA-MM-DD-<tipo>-<resumo>/
 ├── progresso.md      ← onde paramos e o que falta (atualizado a cada etapa)
+├── evidencias/       ← prints numerados (01-nmap-portas.png, 02-login-medusa.png…)
 ├── relatorio.md      ← relatório interno completo (modelo abaixo)
 └── relatorio-cliente.md   ← opcional, sem código
 quarentena/<tipo>/variante-NN-<diferença>/       ← amostra preservada (.txt) + analise.md
@@ -79,6 +80,23 @@ Ao abrir a pasta do trabalho, o estudante autoriza o agente a **atualizar o `pro
 
 ## Pendências / bloqueios
 - <ex.: biblioteca de inteligência desatualizada — atualizar em rede segura>
+```
+
+## Imagens e prints (evidências visuais)
+
+O estudante pode guardar prints do que fez (telas do Kali, resultados de ferramentas, alertas, passo a passo):
+1. **Como salvar:** o estudante salva o print na pasta `evidencias/` do trabalho (no Windows: Win + Shift + S, depois salvar). Se o harness permitir que você salve a imagem colada no chat, ofereça salvar você mesmo, com o "sim".
+2. **Nome:** proponha renomear com número e descrição curta, na ordem dos passos: `01-nmap-portas-abertas.png`, `02-medusa-senha-encontrada.png`.
+3. **Descrição:** olhe a imagem e escreva no `relatorio.md` uma linha do que ela mostra, para a pessoa lembrar depois.
+4. **Privacidade:** se o print mostrar dados pessoais, senhas, IPs reais ou nome de cliente, avise e sugira cobrir antes de guardar ou compartilhar.
+5. **Ao retomar ou consultar:** liste as imagens numeradas com o link relativo (`evidencias/01-….png`), que abre com um clique no VS Code e no Claude Code; no terminal, mostre o caminho. Se o harness permitir, abra e comente a imagem quando a pessoa escolher o número.
+
+No `relatorio.md`, use a seção:
+
+```
+## Evidências em imagem
+1. [01-nmap-portas-abertas.png](evidencias/01-nmap-portas-abertas.png) — portas 21, 22 e 80 abertas no alvo de laboratório
+2. [02-medusa-senha-encontrada.png](evidencias/02-medusa-senha-encontrada.png) — Medusa encontrou a senha fraca do usuário de teste
 ```
 
 ## Retomar um trabalho

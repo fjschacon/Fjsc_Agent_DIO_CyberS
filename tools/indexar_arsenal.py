@@ -21,6 +21,7 @@ ARSENAL = RAIZ / "arsenal"
 QUARENTENA = RAIZ / "quarentena"
 SAIDA = ARSENAL / "INDICE.md"
 TEXTO = {".md", ".txt", ".log", ".csv", ".json"}
+IMAGENS = {".png", ".jpg", ".jpeg", ".gif", ".webp"}
 
 GRUPOS = [
     ("🔴 Red Team (ataque)", ARSENAL / "red-team"),
@@ -97,6 +98,9 @@ def main():
     soltos = sorted(p for p in ARSENAL.glob("*") if p.is_file() and p.suffix.lower() in TEXTO
                     and p.name not in {"README.md", "INDICE.md"})
     secao("📄 Outros materiais", [(p, *titulo_e_resumo(p)) for p in soltos])
+
+    imagens = sorted(p for p in ARSENAL.rglob("*") if p.is_file() and p.suffix.lower() in IMAGENS)
+    secao("🖼️ Prints e imagens", [(p, p.stem.replace("-", " ").replace("_", " "), "") for p in imagens])
 
     casos = []
     pasta_casos = ARSENAL / "casos"

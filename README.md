@@ -329,6 +329,10 @@ O agente sempre diz de qual fonte veio cada informação.
 
 Cada análise, incidente ou teste vira **uma pasta** em `arsenal/casos/`, com `progresso.md` (onde paramos, o que falta) e `relatorio.md`. Ao abrir uma conversa, o agente avisa: *"Você tem trabalhos em andamento. Quer retomar?"* Também dá para escolher **8 Retomar** no menu. Ideal para quem começa um atendimento no cliente e termina a análise em casa.
 
+## 🖼️ Prints guardados junto com o material
+
+Prints do passo a passo (telas do Kali, resultados de ferramentas, alertas) podem ficar numa pasta `evidencias/` dentro de cada trabalho ou material, com número e descrição no nome (`01-nmap-portas-abertas.png`). O agente lista as imagens no catálogo, escreve no relatório o que cada uma mostra e coloca links que abrem com um clique no VS Code e no Claude Code (no terminal, aparece o caminho).
+
 ## 🧭 Tipo de ataque e vias de entrada
 
 Em qualquer modo, a análise começa dizendo **que tipo de ataque é** (🌐 web, 🖧 rede, 🔑 credenciais, 🧠 engenharia social, 🦠 malware, 🖥️ configuração, 🚪 físico) e **por onde ele pode entrar** (anexo baixado, força bruta, serviço exposto, pendrive…), com a mais provável primeiro. Assim o resultado já serve de alerta. Tabelas em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md).
