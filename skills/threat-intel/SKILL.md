@@ -35,6 +35,7 @@ Usa a biblioteca local `arsenal/inteligencia/`, criada pelo programa `tools/atua
    - quem é afetado (produto e versões, se a fonte disser);
    - o que fazer (ação recomendada / atualização);
    - a técnica MITRE relacionada, quando houver.
+Traduza a descrição original (em inglês) para o português simples. Mostre a frase original só se a pessoa pedir.
 4. **Cite a fonte** e a data da biblioteca. Se o CVE não estiver na biblioteca, diga isso e use a skill `skills/web-search/SKILL.md` para buscar na fonte oficial (nvd.nist.gov, cve.org, cisa.gov).
 5. **Ligue com o caso:** se a pergunta veio de uma análise, sugira registrar a referência no relatório do caso (`skills/case-library/SKILL.md`).
 

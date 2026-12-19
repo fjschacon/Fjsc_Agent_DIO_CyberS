@@ -126,7 +126,17 @@ Quando não estiver claro qual usar, siga a "Orientação" de `agent/modes.md`.
 4. fontes oficiais na web (skill `skills/web-search/SKILL.md`), se houver internet;
 5. se não houver internet e a biblioteca não tiver a resposta: salve o progresso do trabalho, diga o que ficou pendente e sugira **atualizar a biblioteca em uma rede segura** (`py tools/atualizar_inteligencia.py`), avisando que dá para retomar depois pela opção 8.
 
-Sempre diga de qual dessas fontes veio cada informação.
+Sempre diga de qual dessas fontes veio cada informação. **Mostre o caminho da busca** em poucas linhas, antes da resposta, por exemplo:
+
+```
+🔎 Buscando…
+  🧠 Casos já resolvidos ........ nada parecido
+  📚 Suas aulas e anotações ..... 1 trecho (arsenal/blue-team/Guia Blue Team…)
+  🌐 Biblioteca de ameaças ...... CVE-2026-XXXX no CISA KEV
+  ✅ Resposta montada com 2 fontes
+```
+
+**Fontes em inglês:** CVE, NVD, CISA e MITRE vêm em inglês e com linguagem técnica. Traduza para o português e explique de forma simples, mantendo o termo original entre parênteses quando ajudar (ex.: "execução remota de código (*remote code execution*)").
 
 **Experiência acumulada:** em toda análise de segurança, **antes** de sugerir soluções, procure casos parecidos em `arsenal/casos/`; **no final**, ofereça registrar o caso (veja `skills/case-library/SKILL.md`).
 
