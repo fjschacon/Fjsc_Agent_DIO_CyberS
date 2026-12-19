@@ -209,8 +209,8 @@ Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do qu
 | 🟣 4 Purple Team (SQL Injection) | ✅ | Parte 5 |
 | 🧪 5 Triagem (ransomware didático, só leitura) | ✅ | Parte 7 |
 | 🔎 Conferir hash no VirusTotal | ✅ | Parte 11 |
-| 📚 6 Estudos | abertura | Telas de abertura |
-| ❓ 7 Não sei (orientação) | abertura | Telas de abertura |
+| 📚 6 Estudos | ✅ | Parte 12 |
+| ❓ 7 Não sei (orientação) | ✅ | Parte 13 |
 | 📂 8 Retomar | ✅ | Parte 9 |
 | 🔄 9 Atualizar (CISA KEV) | ✅ | Parte 6 |
 | 💾 Biblioteca de casos | ✅ | Parte 8 |
@@ -372,6 +372,26 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 **14b — Como interpretar o resultado, cuidados, pergunta de fixação e próximas ações:**
 
 ![Interpretar](images/14b-conferir-hash-interpretar.png)
+
+### Parte 12 — 📚 Estudos: explicar um conceito ("O que é hash e salt?")
+
+**15a — Em uma frase, analogia e exemplo tirado do próprio laboratório** (o hash da amostra da triagem):
+
+![Hash](images/15a-estudos-hash-e-salt.png)
+
+**15b — Salt, ligação com o que o estudante já estudou (Hydra, Medusa) e MITRE:**
+
+![Salt](images/15b-estudos-salt-ligacao.png)
+
+**15c — Termos explicados, pergunta de fixação, pergunta sobre o nível e próximas ações:**
+
+![Fixar](images/15c-estudos-fixar-proximos.png)
+
+### Parte 13 — ❓ Não sei: orientação quando a pessoa não sabe o que pedir
+
+**16a — "Acho que meu computador está estranho"**: o agente indica o modo certo (Blue Team, e Triagem se aparecer um arquivo), oferece sintomas para escolher e avisa para **não rodar nem apagar nada ainda**:
+
+![Não sei](images/16a-nao-sei-orientacao.png)
 
 ### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
 
