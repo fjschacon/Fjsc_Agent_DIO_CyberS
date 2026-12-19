@@ -85,7 +85,7 @@ As anotações pessoais ficam **só no computador** (o `.gitignore` não as envi
 
 ## ▶️ Como rodar
 
-1. Instale um harness. Usei o **Hermes** (documentação oficial: https://hermes-agent.nousresearch.com/docs). O Claude Code também funciona.
+1. Instale um harness. Testei no **Hermes** (terminal e desktop) e no **Claude Code**. Usei o **Hermes** (documentação oficial: https://hermes-agent.nousresearch.com/docs). O Claude Code também funciona.
 2. Baixe este repositório:
    ```bash
    git clone https://github.com/fjschacon/Fjsc_Agent_DIO_CyberS.git
@@ -191,6 +191,30 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Blue Team](images/07a-blue-team-keylogger.jpg)
 ![Blue Team próximas ações](images/07b-blue-team-proximas-acoes.jpg)
+
+### Parte 5 — Modo 🟣 Purple Team (no **Claude Code**)
+
+> Este teste foi feito no **Claude Code** (aplicativo do Claude, modelo Sonnet 5.5), com a mesma pasta do projeto. O `CLAUDE.md` aponta para o `AGENTS.md`, então o agente é o mesmo. Ou seja: o FJSC Security funcionou em **três harnesses** (Hermes no terminal, Hermes Desktop e Claude Code).
+
+**08a — Abertura do modo Purple Team:**
+
+![Purple abertura](images/08a-purple-team-abertura.png)
+
+**08b — Caminho da busca e confirmação do ambiente antes de responder** (o agente avisa que não há anotações do estudante sobre o tema):
+
+![Purple busca](images/08b-purple-busca-e-ambiente.png)
+
+**08c — Compara a versão antiga (vulnerável) com a corrigida**, com tipo de ataque, MITRE e severidade:
+
+![Purple antes e depois](images/08c-purple-antes-e-depois.png)
+
+**08d — Tabela 🔴 ataque × 🔵 defesa:**
+
+![Ataque x defesa](images/08d-purple-ataque-x-defesa.png)
+
+**08e — Melhorias prioritárias, como validar, termos explicados e próximas ações:**
+
+![Melhorias](images/08e-purple-melhorias.png)
 
 
 ## 👋 Abertura com menu
