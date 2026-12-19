@@ -258,6 +258,20 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Confirmação](images/10d-triagem-pede-confirmacao.png)
 
+**10e — Depois do "sim":** cópia `.txt` na pasta da variante, `analise.md`, ficha do tipo e **conferência do hash** (cópia idêntica ao original, que não foi alterado):
+
+![Amostra guardada](images/10e-triagem-amostra-guardada.png)
+
+### Parte 8 — 💾 Biblioteca de casos (experiência acumulada)
+
+**11a — O agente monta o caso e mostra antes de gravar:** pasta do trabalho com `progresso.md` (para retomar depois) e `relatorio.md`:
+
+![Progresso](images/11a-caso-progresso.png)
+
+**11b — Relatório interno do caso:** evidências com hash, trechos que mostram o comportamento, indicadores, MITRE, validação de falso positivo, defesa, como testar outro ambiente com autorização e lições aprendidas. O código **não** vai dentro do relatório:
+
+![Relatório](images/11b-caso-relatorio.png)
+
 
 ## 👋 Abertura com menu
 
