@@ -238,6 +238,26 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![O que significa](images/09b-atualizar-o-que-significa.png)
 
+### Parte 7 — Opção 🧪 Triagem de código suspeito (no Claude Code)
+
+> Amostra: o ransomware **didático** do Desafio 2 do bootcamp, analisado **somente por leitura** (nada foi executado). O código da amostra **não** está neste repositório.
+
+**10a — Caminho da busca em todas as camadas, veredito 🔴, confiança, tipo/variante e hash SHA-256:**
+
+![Veredito](images/10a-triagem-veredito.png)
+
+**10b — Explicação linha a linha, vias de entrada e técnicas MITRE ATT&CK (T1486, T1083):**
+
+![Linha a linha](images/10b-triagem-linha-a-linha-mitre.png)
+
+**10c — Limites da análise, como se defender e termos explicados:**
+
+![Defesa](images/10c-triagem-defesa.png)
+
+**10d — Antes de guardar a amostra, o agente mostra o plano e pede confirmação** (cópia `.txt` na pasta da variante, original intocado):
+
+![Confirmação](images/10d-triagem-pede-confirmacao.png)
+
 
 ## 👋 Abertura com menu
 
