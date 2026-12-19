@@ -30,7 +30,8 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`AGENTS.md`](AGENTS.md) | **Alterado** | Linha da skill na tabela, o novo arquivo de conhecimento e um limite de segurança. |
 | [`skills/red-team-notes/SKILL.md`](skills/red-team-notes/SKILL.md) | **Criado** | Modo Red Team: consulta e organiza as anotações de ataque. |
 | [`skills/blue-team-notes/SKILL.md`](skills/blue-team-notes/SKILL.md) | **Criado** | Modo Blue Team: triagem, severidade e plano de resposta a incidentes. |
-| [`agent/knowledge/red-team/`](agent/knowledge/red-team/) e [`agent/knowledge/blue-team/`](agent/knowledge/blue-team/) | **Criado** | Pastas onde ficam as anotações de ataque e de defesa (privadas por padrão). |
+| [`skills/purple-team-notes/SKILL.md`](skills/purple-team-notes/SKILL.md) | **Criado** | Modo Purple Team: ataque e defesa lado a lado, com melhorias. |
+| [`arsenal/`](arsenal/) | **Criado** | Biblioteca única de materiais (aulas, red, blue, purple, logs), privada por padrão. |
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
 | [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
@@ -49,15 +50,17 @@ Toda análise termina em um bloco padronizado, para que casos diferentes possam 
 
 A severidade sai de uma **matriz impacto × probabilidade** definida em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md). Assim o resultado não depende do "humor" do modelo.
 
-## 🔴🔵 Extra: modos Red Team e Blue Team
+## 🔴🔵🟣 Extra: modos Red, Blue e Purple Team
 
-Além da análise de vulnerabilidades, o agente ganhou **duas personalidades de trabalho**, com o mesmo peso:
+Além da análise de vulnerabilidades, o agente ganhou **três modos de trabalho**, que consultam a **mesma pasta** de materiais, o [`arsenal/`](arsenal/):
 
 | | 🔴 Red Team | 🔵 Blue Team |
 |---|---|---|
 | Quando | Competição autorizada ou laboratório próprio | Incidente, alerta, análise de logs |
 | O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
-| Fonte | `agent/knowledge/red-team/` | `agent/knowledge/blue-team/` |
+| Fonte | `arsenal/` (começa por `red-team/`) | `arsenal/` (começa por `blue-team/` e `logs/`) |
+
+O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra um pequeno **painel em arte de texto** com o nome do modo.
 
 Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
 

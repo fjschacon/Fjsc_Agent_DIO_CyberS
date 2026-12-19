@@ -10,7 +10,7 @@ Guia rápido de frases para usar no Hermes (ou em outro harness). Não precisa d
 4. O `SKILL.md` é o roteiro: ele segue as etapas e responde no formato definido ali.
 5. A **persona** (`agent/persona.md`) decide o tom de voz. Ela muda o estilo, nunca as regras.
 
-**Dica:** começar com `modo red:` ou `modo blue:` é o jeito mais certeiro de escolher o modo. Citar o arquivo ou a pasta (`examples/app.py`, `logs/auth.log`) ajuda ele a achar a fonte.
+**Dica:** começar com `modo red:` ou `modo blue:` é o jeito mais certeiro de escolher o modo. Citar o arquivo ou a pasta (`examples/app.py`, `arsenal/logs/auth.log`) ajuda ele a achar a fonte.
 
 ## 🛡️ Análise de vulnerabilidades (AppSec)
 
@@ -36,12 +36,25 @@ Guia rápido de frases para usar no Hermes (ou em outro harness). Não precisa d
 | Quero... | Peça assim |
 |---|---|
 | Defesa contra uma técnica | `modo blue: qual a melhor forma de defesa contra keylogger?` |
-| Ler um log | `modo blue: leia o log logs/auth.log e me diga o que está acontecendo.` |
+| Ler um log | `modo blue: leia o log arsenal/logs/auth.log e me diga o que está acontecendo.` |
 | Responder a um incidente | `modo blue: apareceram muitas tentativas de login SSH falhas no servidor de laboratório. O que faço?` |
 | Checar se está protegido | `modo blue: como eu verifico se meu servidor de laboratório está protegido contra força bruta?` |
 | Resumo para o time | `modo blue: escreva um resumo curto desse incidente para eu passar para o time.` |
 
-## 🟣 Juntando os dois
+## 🟣 Modo Purple Team
+
+| Quero... | Peça assim |
+|---|---|
+| Ataque e defesa juntos | `modo purple: SQL Injection — como atacam e como eu defendo?` |
+| De onde vem um alerta | `modo purple: esse alerta de falhas de login SSH vem de qual técnica, e o que eu melhoro?` |
+| Exercício de laboratório | `modo purple: monte um exercício para testar minha defesa contra força bruta.` |
+| Ver o painel do modo | `mostra o painel` |
+
+## Onde ficam os materiais
+
+Tudo o que o agente consulta fica em `arsenal/` (veja `arsenal/README.md`). Para ele usar um arquivo específico, cite o nome: `modo blue: use o arquivo arsenal/aulas/aula-03-wireshark.md`.
+
+## Juntando os modos
 
 - `Explique a técnica de SQL Injection no modo red e depois no modo blue.`
 - `modo red: teste o meu cenário; depois modo blue: como eu corrijo cada achado?`

@@ -1,11 +1,11 @@
 ---
 name: red-team-notes
-description: Use no modo Red Team, quando o estudante (em laboratório próprio ou competição autorizada) pedir técnicas, comandos ou passos de ataque já estudados. Busca e organiza o material das pastas agent/knowledge/red-team/ e devolve um resumo prático, com fase do ataque, técnica MITRE e a defesa correspondente.
+description: Use no modo Red Team, quando o estudante (em laboratório próprio ou competição autorizada) pedir técnicas, comandos ou passos de ataque já estudados. Busca e organiza o material das pastas arsenal/ (comece por arsenal/red-team/ e arsenal/aulas/) e devolve um resumo prático, com fase do ataque, técnica MITRE e a defesa correspondente.
 ---
 
 # Skill: Consulta Red Team (anotações de ataque)
 
-Transforma as anotações de ataque do estudante em respostas rápidas e organizadas. A fonte principal é **o material que o próprio estudante guardou** em `agent/knowledge/red-team/`.
+Transforma as anotações de ataque do estudante em respostas rápidas e organizadas. A fonte principal é **o material que o próprio estudante guardou** em `arsenal/`.
 
 Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
@@ -37,7 +37,7 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
 1. **Escopo:** confirme o ambiente e a autorização (regra 1).
 2. **Entenda o pedido:** em que fase o estudante está? (reconhecimento, acesso inicial, escalada de privilégio, movimentação lateral, persistência, coleta, impacto). Faça uma pergunta só, se não estiver claro.
-3. **Busque:** liste os arquivos de `agent/knowledge/red-team/` e leia os que combinam com o pedido (nome do arquivo, ferramenta, técnica).
+3. **Busque:** liste os arquivos de `arsenal/` e leia os que combinam com o pedido (nome do arquivo, ferramenta, técnica).
 4. **Organize** no formato abaixo.
 5. **Sugira o próximo passo** da metodologia e o que anotar depois do teste.
 
@@ -45,7 +45,7 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
 1. Confirme o escopo: qual sistema, que é do estudante (ou autorizado), e o que **não** pode ser tocado.
 2. Pergunte o que se sabe do alvo (sistema operacional, serviços, aplicação web, rede).
-3. Monte a lista de testes **por fase**, usando as anotações da pasta `agent/knowledge/red-team/` (diga de qual arquivo saiu cada item).
+3. Monte a lista de testes **por fase**, usando as anotações da pasta `arsenal/` (diga de qual arquivo saiu cada item).
 4. Para cada teste: o que verificar, o que seria um resultado "vulnerável", e a correção sugerida.
 5. Feche lembrando de registrar evidências (prints, logs) para o relatório.
 
@@ -64,7 +64,7 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
 **Fase:** <fase do ataque>
 **Técnica:** <nome> — MITRE ATT&CK <ID, se tiver certeza>
-**Fonte:** <arquivo(s) em agent/knowledge/red-team/>
+**Fonte:** <arquivo(s) em arsenal/>
 **Resumo:** <o que a técnica faz, em 2 a 3 frases>
 **Passos (das suas anotações):** <lista curta>
 **Cuidados:** <o que pode dar errado ou sair do escopo>

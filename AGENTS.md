@@ -21,8 +21,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
 - `agent/knowledge/security-basics.md`: fundamentos de segurança (vulnerabilidade, ameaça, risco, tríade confidencialidade, integridade e disponibilidade, matriz de severidade e boas práticas). Use sempre que a conversa for sobre segurança.
-- `agent/knowledge/red-team/`: anotações de ataque do estudante (usadas pela skill Consulta Red Team).
-- `agent/knowledge/blue-team/`: anotações e experiências de defesa do estudante (usadas pela skill Consulta Blue Team).
+- `arsenal/`: a biblioteca pessoal do estudante (aulas, Red Team, Blue Team, Purple Team e logs de laboratório). Os modos Red, Blue e Purple consultam esta pasta. Leia o `arsenal/README.md` para saber como ela está organizada.
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
@@ -41,6 +40,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Análise de vulnerabilidades | pede uma revisão de segurança de um código ou configuração, ou descreve um cenário de risco (ex.: servidor de laboratório exposto) | `skills/vulnerability-analysis/SKILL.md` |
 | Consulta Red Team | está no modo Red Team (laboratório próprio ou competição autorizada) e quer achar uma técnica ou um passo de ataque nas suas anotações | `skills/red-team-notes/SKILL.md` |
 | Consulta Blue Team | está no modo Blue Team, analisando incidente, logs ou alertas, e precisa de um plano de contenção e bloqueio | `skills/blue-team-notes/SKILL.md` |
+| Consulta Purple Team | quer ver ataque e defesa juntos sobre a mesma técnica, alerta ou sistema de laboratório | `skills/purple-team-notes/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
