@@ -68,7 +68,7 @@ Além da análise de vulnerabilidades, o agente ganhou **três modos de trabalho
 
 O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra a **abertura do modo** em arte de texto (veja `agent/modes.md`).
 
-Cada modo abre com um **ícone pontilhado** e uma **bolinha de cor** (🛡️ 🔴 🔵 🟣 🧪 📚 ❓ 📂 🔄), uma explicação simples do que faz e uma pergunta para guiar. Serve para quem está começando e para profissionais ("modo técnico"). Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
+Cada modo abre com uma **caixa com o nome e o emoji** (🛡️ 🔴 🔵 🟣 🧪 📚 ❓ 📂 🔄), uma introdução (o que é, como trabalha, exemplos do que pedir) e sugestões numeradas de "por onde começar". Serve para quem está começando e para profissionais ("modo técnico"). Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
 
 📖 **Guia completo de como pedir:** [`docs/como-pedir.md`](docs/como-pedir.md)
 
