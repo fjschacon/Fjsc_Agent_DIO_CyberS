@@ -9,9 +9,22 @@ Coloque aqui códigos **suspeitos** que você quer que o agente analise com a sk
 - Para scripts, acrescente `.txt` no fim do nome (ex.: `suspeito.py.txt`). Assim nem você nem o Windows executam por engano.
 - O antivírus pode apagar o arquivo: isso é ele fazendo o trabalho dele. Não desative o antivírus do computador do trabalho.
 
-## Evidências de casos
+## Organização: uma pasta por tipo de ameaça
 
-A subpasta `casos/` guarda as **amostras preservadas** de cada caso registrado (renomeadas com `.txt`, com o hash anotado no relatório em `arsenal/casos/`).
+```
+quarentena/
+├── keylogger/
+│   ├── keylogger.py.txt     ← amostras, sempre com .txt no fim
+│   └── analise.md           ← o que é, como funciona, linha a linha, como se defender
+├── ransomware/
+│   ├── ransoware.py.txt
+│   └── analise.md
+└── <outro-tipo>/
+```
+
+- Cada amostra nova vai para a pasta do **tipo** dela (keylogger, ransomware, trojan, phishing…). Se o tipo ainda não existir, o agente cria a pasta, com o seu "sim".
+- O `analise.md` de cada pasta é o **arquivo de consulta** daquele tipo: o agente atualiza a cada nova amostra analisada (com hash, data e explicação linha a linha).
+- O relatório de cada **trabalho** (cliente, data, o que foi feito, progresso) fica em `arsenal/casos/` e aponta para cá.
 
 ## Como pedir
 

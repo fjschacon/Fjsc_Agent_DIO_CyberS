@@ -37,6 +37,31 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
 7. **Tipo e vias de entrada:** diga a categoria do ataque e por onde esse código costuma chegar à máquina (ex.: anexo baixado, força bruta, pendrive), usando as tabelas de `agent/knowledge/security-basics.md`.
 8. **Veredito e próximos passos defensivos.**
 
+## Organização da quarentena e o `analise.md`
+
+As amostras ficam em **uma pasta por tipo de ameaça**: `quarentena/keylogger/`, `quarentena/ransomware/` etc. Se o estudante deixar um arquivo solto na raiz de `quarentena/`, depois da triagem **sugira** movê-lo para a pasta do tipo identificado (com `.txt` no fim do nome), e só faça com o "sim".
+
+Depois de cada triagem confirmada, ofereça criar ou atualizar o `quarentena/<tipo>/analise.md`:
+
+```
+# <Tipo de ameaça> — análise das amostras
+
+## O que é (em palavras simples)
+## Como chega à máquina (vias de entrada)
+## Técnicas MITRE ATT&CK
+## Como se defender e detectar
+
+## Amostras analisadas
+### <arquivo>.txt
+- **Analisado em:** AAAA-MM-DD · **SHA-256:** <hash> · **Veredito:** 🔴 / 🟡 / 🟢
+- **Origem:** <laboratório / trabalho em arsenal/casos/<pasta>>
+- **O que faz (resumo):** …
+| Linha(s) | O que faz | Por que é perigoso |
+|----------|-----------|--------------------|
+```
+
+O `analise.md` explica e aponta linhas; ele **não** copia o código inteiro da amostra (o código fica no próprio `.txt`).
+
 ## Formato da resposta
 
 Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
