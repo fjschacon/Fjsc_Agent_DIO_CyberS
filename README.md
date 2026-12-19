@@ -128,7 +128,7 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente se apresenta como **FJSC Security** e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente entra no modo certo. Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente entra no modo certo. Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧭 Tipo de ataque e vias de entrada
 
