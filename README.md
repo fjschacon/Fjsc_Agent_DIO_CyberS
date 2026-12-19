@@ -26,8 +26,11 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/vulnerability-analysis/SKILL.md`](skills/vulnerability-analysis/SKILL.md) | **Criado** | Roteiro que o agente segue: regras defensivas, 9 etapas e o formato padrão do resultado. |
 | [`skills/vulnerability-analysis/README.md`](skills/vulnerability-analysis/README.md) | **Criado** | Explica a skill para pessoas. |
 | [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md) | **Criado** | Vulnerabilidade, ameaça, risco, tríade CIA, matriz de severidade e boas práticas. |
-| [`agent/persona.md`](agent/persona.md) | **Alterado** | Nova seção "Modo especialista em segurança (AppSec)". |
+| [`agent/persona.md`](agent/persona.md) | **Alterado** | Modo especialista em AppSec e os dois modos de atuação: 🔴 Red Team e 🔵 Blue Team. |
 | [`AGENTS.md`](AGENTS.md) | **Alterado** | Linha da skill na tabela, o novo arquivo de conhecimento e um limite de segurança. |
+| [`skills/red-team-notes/SKILL.md`](skills/red-team-notes/SKILL.md) | **Criado** | Modo Red Team: consulta e organiza as anotações de ataque. |
+| [`skills/blue-team-notes/SKILL.md`](skills/blue-team-notes/SKILL.md) | **Criado** | Modo Blue Team: triagem, severidade e plano de resposta a incidentes. |
+| [`agent/knowledge/red-team/`](agent/knowledge/red-team/) e [`agent/knowledge/blue-team/`](agent/knowledge/blue-team/) | **Criado** | Pastas onde ficam as anotações de ataque e de defesa (privadas por padrão). |
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
 | [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
@@ -44,6 +47,18 @@ Toda análise termina em um bloco padronizado, para que casos diferentes possam 
 ```
 
 A severidade sai de uma **matriz impacto × probabilidade** definida em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md). Assim o resultado não depende do "humor" do modelo.
+
+## 🔴🔵 Extra: modos Red Team e Blue Team
+
+Além da análise de vulnerabilidades, o agente ganhou **duas personalidades de trabalho**, com o mesmo peso:
+
+| | 🔴 Red Team | 🔵 Blue Team |
+|---|---|---|
+| Quando | Competição autorizada ou laboratório próprio | Incidente, alerta, análise de logs |
+| O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
+| Fonte | `agent/knowledge/red-team/` | `agent/knowledge/blue-team/` |
+
+As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, basta dizer "modo red" ou "modo blue".
 
 ## ▶️ Como rodar
 
@@ -85,6 +100,8 @@ Esperado: SQL Injection (CWE-89), técnica T1190, severidade alta/crítica, corr
 Tenho um servidor Ubuntu de laboratório exposto na internet. O que devo fazer para protegê-lo?
 ```
 Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
+
+**Teste 5 (extra) — modos Red e Blue**: `modo blue: apareceram muitas tentativas de login SSH falhas no meu servidor de laboratório. O que faço?`
 
 ## 📸 Evidências
 

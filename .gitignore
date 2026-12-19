@@ -19,3 +19,9 @@ Thumbs.db
 # Banco de testes do laboratorio
 *.db
 __pycache__/
+
+# Anotacoes pessoais de Red/Blue Team ficam so no computador
+agent/knowledge/red-team/*
+!agent/knowledge/red-team/README.md
+agent/knowledge/blue-team/*
+!agent/knowledge/blue-team/README.md
