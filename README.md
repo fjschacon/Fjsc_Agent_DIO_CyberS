@@ -34,6 +34,8 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/purple-team-notes/SKILL.md`](skills/purple-team-notes/SKILL.md) | **Criado** | Modo Purple Team: ataque e defesa lado a lado, com melhorias. |
 | [`skills/code-triage/SKILL.md`](skills/code-triage/SKILL.md) | **Criado** | Triagem de código suspeito: diz se é malicioso e explica como funciona, sem executar nem alterar. |
 | [`skills/case-library/SKILL.md`](skills/case-library/SKILL.md) | **Criado** | Biblioteca de casos: busca casos parecidos antes de analisar e registra relatórios anonimizados depois. |
+| [`skills/threat-intel/SKILL.md`](skills/threat-intel/SKILL.md) | **Criado** | Consulta CVEs, o catálogo CISA KEV e o MITRE ATT&CK na biblioteca local. |
+| [`tools/atualizar_inteligencia.py`](tools/atualizar_inteligencia.py) | **Criado** | Baixa e atualiza a biblioteca de inteligência (só as novidades). |
 | [`quarentena/`](quarentena/) | **Criado** | Pasta de varredura para códigos suspeitos (privada). |
 | [`arsenal/`](arsenal/) | **Criado** | Biblioteca única de materiais (aulas, red, blue, purple, logs), privada por padrão. |
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
@@ -135,6 +137,23 @@ Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC 
 ## 🧠 Experiência acumulada (biblioteca de casos)
 
 O agente não "aprende" sozinho, mas **lembra pelo que fica escrito**. A cada análise, ele oferece salvar um **relatório de caso anonimizado** em `arsenal/casos/`: como foi o ataque, os indicadores, a técnica MITRE, como foi resolvido e como testar se outro ambiente tem o mesmo problema. Antes de cada nova análise, ele procura casos parecidos e mostra o que funcionou da última vez.
+
+## 🌐 Inteligência de ameaças sempre atualizada
+
+O agente tem uma biblioteca local, em `arsenal/inteligencia/`, com fontes oficiais:
+
+| Fonte | O que traz |
+|-------|-----------|
+| **CISA KEV** (governo dos EUA) | Vulnerabilidades que **estão sendo exploradas de verdade** e a ação recomendada |
+| **NVD / NIST** | CVEs publicados nos últimos dias, gravidade alta ou crítica |
+| **MITRE ATT&CK** | Todas as técnicas de ataque, com ID e táticas |
+
+Para atualizar (só baixa dados públicos, sem chave):
+```bash
+python tools/atualizar_inteligencia.py            # KEV + CVEs dos últimos 7 dias
+python tools/atualizar_inteligencia.py --mitre    # inclui o MITRE ATT&CK
+```
+O programa guarda **só as novidades** desde a última vez em `novidades.md`. O agente avisa quando a biblioteca passa de 7 dias e pergunta antes de rodar a atualização. Por ser grande e mudar sempre, essa pasta fica fora do GitHub.
 
 ## 🧭 Tipo de ataque e vias de entrada
 
