@@ -52,7 +52,7 @@ Diga `oi` e o agente mostra o menu. Escolha pelo número ou pelo nome: `1 analis
 | Ataque e defesa juntos | `modo purple: SQL Injection — como atacam e como eu defendo?` |
 | De onde vem um alerta | `modo purple: esse alerta de falhas de login SSH vem de qual técnica, e o que eu melhoro?` |
 | Exercício de laboratório | `modo purple: monte um exercício para testar minha defesa contra força bruta.` |
-| Ver o painel do modo | `mostra o painel` |
+| Ver o menu de novo | `menu` |
 
 ## 🧪 Triagem de código suspeito (só leitura)
 

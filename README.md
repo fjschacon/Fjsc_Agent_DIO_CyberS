@@ -63,7 +63,7 @@ Além da análise de vulnerabilidades, o agente ganhou **três modos de trabalho
 | O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
 | Fonte | `arsenal/` (começa por `red-team/`) | `arsenal/` (começa por `blue-team/` e `logs/`) |
 
-O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra um pequeno **painel em arte de texto** com o nome do modo.
+O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra a **abertura do modo** em arte de texto (veja `agent/modes.md`).
 
 Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
 
