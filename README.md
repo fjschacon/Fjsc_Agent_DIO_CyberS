@@ -272,6 +272,20 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Relatório](images/11b-caso-relatorio.png)
 
+**11c — Caso salvo** em `arsenal/casos/2026-12-19-triagem-ransomware-criptografia-simples/`:
+
+![Caso salvo](images/11c-caso-salvo.png)
+
+### Parte 9 — 🏠 Voltar ao menu e 📂 Retomar
+
+**12a — Opção 0 volta ao menu inicial** (versão curta, sem o desenho grande):
+
+![Voltar ao menu](images/12a-voltar-ao-menu.png)
+
+**12b — Retomar lista os trabalhos salvos:** o caso do ransomware aparece como ✅ concluído, com as pendências opcionais anotadas:
+
+![Retomar](images/12b-retomar-lista-casos.png)
+
 
 ## 👋 Abertura com menu
 
