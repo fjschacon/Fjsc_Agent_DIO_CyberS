@@ -181,13 +181,15 @@ Skill: `skills/code-triage/SKILL.md`
 - "Analise a pasta `quarentena/` e me diga se tem algo malicioso."
 - "O arquivo `quarentena/suspeito.py.txt` é malicioso? Para que serve?"
 - "Explique linha a linha o que esse código faz."
+- "Conferir hashes" (passo a passo para checar no VirusTotal sem enviar o arquivo)
 
 **Por onde quer começar?**
 1. 📁 Varrer uma pasta
 2. 📄 Analisar um arquivo específico
 3. 📋 Colar um trecho de código aqui
 4. 🔁 Comparar com uma amostra que já analisamos
-5. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
+5. 🔎 Conferir o hash no VirusTotal (só a "impressão digital", nunca o arquivo)
+6. 🔄 Atualizar meu material (refaz o catálogo do arsenal)
 0. 🏠 Voltar ao menu inicial
 
 ---

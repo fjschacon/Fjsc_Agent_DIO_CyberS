@@ -183,8 +183,23 @@ Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da 
 2. 🔵 Ver o plano de resposta completo (modo Blue)
 3. 💾 Salvar o caso em arsenal/casos/
 4. 📚 Estudar este tipo de ameaça
+5. 🔎 Conferir o hash no VirusTotal
 0. 🏠 Voltar ao menu inicial
 ```
+
+## 🔎 Conferir o hash no VirusTotal (opção do menu)
+
+Quando o estudante escolher esta opção ou disser "conferir hash(es)":
+
+1. Liste o **SHA-256** de cada amostra (do `analise.md` ou do relatório do caso). Se ainda não houver, mostre o comando para ele calcular: `Get-FileHash <arquivo>` (Windows) ou `sha256sum <arquivo>` (Linux). Explique e peça o "sim" antes de rodar.
+2. Passo a passo: abrir **virustotal.com** → aba **Search** → colar o hash → Enter. **Nunca usar a aba "File"/Upload**: ela envia o arquivo e pode expor dados.
+3. Como interpretar:
+   - **Nada encontrado:** ninguém registrou aquele hash. Isso **não prova que é seguro**.
+   - **Registro com detecções:** ameaça conhecida. Anote o nome que os antivírus deram.
+   - **Registro sem detecções:** arquivo conhecido e sem alerta. Ainda assim, confira o comportamento no código.
+4. Outras fontes para o mesmo hash: **MalwareBazaar** (abuse.ch) e **Hybrid Analysis**.
+5. O agente não consulta o site sozinho. O estudante conta o resultado e, com o "sim" dele, o agente registra na seção **Validação** do relatório.
+6. Termine com uma pergunta de fixação e com o bloco "👉 O que você quer fazer agora?".
 
 ## Lembre-se
 

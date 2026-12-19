@@ -84,6 +84,10 @@ No modo Red, o **plano de teste** sempre termina em "como corrigir": o objetivo 
 
 As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, basta dizer "modo red" ou "modo blue".
 
+## 🔎 Conferir hash no VirusTotal
+
+Na **Triagem**, a opção **🔎 Conferir o hash no VirusTotal** ensina a checar a "impressão digital" (SHA-256) da amostra **sem enviar o arquivo**. Ela também explica como ler o resultado: "nada encontrado" não quer dizer seguro. Fontes extras: MalwareBazaar e Hybrid Analysis. O resultado vai para a seção Validação do relatório.
+
 ## 👋 Abertura com menu
 
 Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
@@ -204,6 +208,7 @@ Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do qu
 | 🔵 3 Blue Team (defesa contra keylogger) | ✅ | Parte 4 |
 | 🟣 4 Purple Team (SQL Injection) | ✅ | Parte 5 |
 | 🧪 5 Triagem (ransomware didático, só leitura) | ✅ | Parte 7 |
+| 🔎 Conferir hash no VirusTotal | ✅ | Parte 11 |
 | 📚 6 Estudos | abertura | Telas de abertura |
 | ❓ 7 Não sei (orientação) | abertura | Telas de abertura |
 | 📂 8 Retomar | ✅ | Parte 9 |
@@ -357,6 +362,16 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 **12b — Retomar lista os trabalhos salvos:** o caso do ransomware aparece como ✅ concluído, com as pendências opcionais anotadas:
 
 ![Retomar](images/12b-retomar-lista-casos.png)
+
+### Parte 11 — 🔎 Conferir hash no VirusTotal (validação sem enviar o arquivo)
+
+**14a — Os 3 hashes das amostras e o passo a passo** (aba Search, nunca Upload):
+
+![Hashes](images/14a-conferir-hash-virustotal.png)
+
+**14b — Como interpretar o resultado, cuidados, pergunta de fixação e próximas ações:**
+
+![Interpretar](images/14b-conferir-hash-interpretar.png)
 
 ### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
 
