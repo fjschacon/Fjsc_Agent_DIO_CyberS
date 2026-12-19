@@ -143,20 +143,17 @@ Todas as respostas vêm em camadas: **uma frase simples → passo a passo → te
 
 ## ▶️ Como rodar
 
-1. Instale um harness. Testei no **Hermes** (terminal e desktop; documentação: https://hermes-agent.nousresearch.com/docs) e no **Claude Code** (o `CLAUDE.md` aponta para o `AGENTS.md`, então basta abrir a pasta do projeto).
-2. Baixe este repositório:
+1. Baixe este repositório:
    ```bash
    git clone https://github.com/fjschacon/Fjsc_Agent_DIO_CyberS.git
    ```
-3. Abra **a pasta do projeto** (a que tem o `AGENTS.md`) no VS Code, abra o terminal e rode:
-   ```bash
-   hermes
-   ```
-   ⚠️ Rode o `hermes` com o terminal **dentro da pasta do projeto**. Em outra pasta, ele não encontra os arquivos.
-4. Prepare o laboratório (no Windows use `py`; no Linux/Mac, `python3`):
+2. Abra **a pasta do projeto** (a que tem o `AGENTS.md`) no **Claude Code**. O `CLAUDE.md` aponta para o `AGENTS.md`, e o agente carrega sozinho.
+   - Também funciona em outros harnesses compatíveis com `AGENTS.md`, como o **Hermes** (documentação: https://hermes-agent.nousresearch.com/docs): abra o terminal **dentro da pasta do projeto** e rode `hermes`.
+3. Prepare o laboratório (no Windows use `py`; no Linux/Mac, `python3`):
    ```bash
    py examples/criar_banco.py
    ```
+4. Mande `Oi, tudo bem?` e escolha uma opção do menu.
 
 ## 🧪 Roteiro de testes
 
@@ -185,235 +182,268 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 **Teste 5 (extra) — demais opções do menu**: Red, Blue, Purple, Triagem, Estudos, Não sei, Retomar e Atualizar. O passo a passo está em [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md), e o resultado de cada um, na seção Evidências.
 
-## 🖼️ Telas de abertura de cada modo (Claude Code)
+## 📸 Evidências (testes no Claude Code)
 
-Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do que pedir e "Por onde quer começar?", sempre com a opção **0. 🏠 Voltar ao menu inicial**.
+Todos os testes foram feitos no **Claude Code** (aplicativo do Claude), com a pasta do projeto aberta. O `CLAUDE.md` aponta para o `AGENTS.md`, então o agente é o mesmo em qualquer harness compatível (também funciona no Hermes).
 
-| | |
-|---|---|
-| **Menu principal** ![Menu](images/modos/00-menu-principal.png) | **🛡️ Analisar** ![Analisar](images/modos/01-analisar.png) |
-| **🔴 Red Team** ![Red](images/modos/02-red-team.png) | **🔵 Blue Team** ![Blue](images/modos/03-blue-team.png) |
-| **🟣 Purple Team** ![Purple](images/modos/04-purple-team.png) | **🧪 Triagem** ![Triagem](images/modos/05-triagem.png) |
-| **📚 Estudos** ![Estudos](images/modos/06-estudos.png) | **❓ Orientação** ![Orientação](images/modos/07-orientacao.png) |
-| **📂 Retomar** ![Retomar](images/modos/08-retomar.png) | **🔄 Atualizar** ![Atualizar](images/modos/09-atualizar.png) |
+Cada opção do menu aparece abaixo na ordem: **tela inicial do modo** e depois o **passo a passo** do teste.
 
-## 📸 Evidências
+### 🏠 Menu principal
 
-### ✅ Resumo dos testes
+Na primeira mensagem, o agente mostra o desenho **FJSC Security**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra as 9 opções. A pessoa digita o número. Em qualquer lista, **0** volta para cá, e `menu` mostra as opções de novo.
 
-| Opção do menu | Testado | Onde ver |
-|---|---|---|
-| 🛡️ 1 Analisar (`app.py`, correção, servidor Ubuntu) | ✅ | Partes 2 e 3 |
-| 🔴 2 Red Team (catálogo do arsenal, Medusa) | ✅ | Parte 10 |
-| 🔵 3 Blue Team (defesa contra keylogger) | ✅ | Parte 4 |
-| 🟣 4 Purple Team (SQL Injection) | ✅ | Parte 5 |
-| 🧪 5 Triagem (ransomware didático, só leitura) | ✅ | Parte 7 |
-| 🔎 Conferir hash no VirusTotal | ✅ | Parte 11 |
-| 📚 6 Estudos | ✅ | Parte 12 |
-| ❓ 7 Não sei (orientação) | ✅ | Parte 13 |
-| 📂 8 Retomar | ✅ | Parte 9 |
-| 🔄 9 Atualizar (CISA KEV) | ✅ | Parte 6 |
-| 💾 Biblioteca de casos | ✅ | Parte 8 |
-| 🏠 0 Voltar ao menu | ✅ | Parte 9 |
+![Menu principal](images/modos/00-menu-principal.png)
 
-Harnesses usados: **Hermes** (terminal e desktop) e **Claude Code**.
-
-Os prints dos testes ficam na pasta [`images/`](images/).
-
-### Parte 1 — Funcionamento e menu
-
-**Projeto aberto no VS Code**, com as pastas `agent/`, `arsenal/`, `quarentena/`, `skills/` e `tools/`:
-
-![Projeto aberto no VS Code](images/00-projeto-aberto-no-vscode.png)
-
-**01 — Hermes iniciando na pasta do projeto** (o caminho aparece na barra de baixo):
-
-![Hermes iniciando](images/01-hermes-iniciando.png)
-
-**02 — Abertura do FJSC Security** ao receber "oi, tudo bem?": o agente leu `persona.md`, `estado.json` e `casos/` e mostrou o desenho e o menu:
-
-![Abertura parte 1](images/02-abertura-menu-parte1.png)
-![Abertura parte 2](images/02-abertura-menu-parte2.png)
-
-### Parte 2 — Opção 1: Analisar o `examples/app.py`
-
-**03a — Abertura do modo Analisar** (o que é, como trabalha, por onde começar):
-
-![Modo Analisar](images/03a-modo-analisar.png)
-
-**03b — Busca e pergunta de contexto antes de analisar** (não executa nada e confirma que é laboratório):
-
-![Pergunta de contexto](images/03b-pergunta-de-contexto.png)
-
-**03c — Achado 1: SQL Injection (CWE-89)**, com o risco no laboratório × num sistema real e o MITRE ATT&CK (T1190):
-
-![Achado 1](images/03c-achado1-sql-injection.png)
-
-**03d — Achados 2 e 3:** senhas sem hash (CWE-256) e senha visível ao digitar (CWE-200):
-
-![Achados 2 e 3](images/03d-achados-2-e-3.png)
-
-**03e — O que mudou, resumo e próximas ações**, com o agente pedindo o "sim" antes de alterar os arquivos:
-
-![Resumo](images/03e-resumo-e-proximas-acoes.png)
-
-> Os testes seguintes foram feitos no **Hermes Desktop**, com a mesma pasta do projeto como pasta de trabalho (aparece no rodapé: `Fjsc_Agent_DIO_CyberS`). É o mesmo agente: funciona no terminal e no aplicativo.
-
-**04 — Correção aplicada** (opção 1): consulta parametrizada, hash com salt e senha oculta, com verificação de sintaxe:
-
-![Correção aplicada](images/04-correcao-aplicada-desktop.jpg)
-
-### Parte 3 — Cenário real: servidor Ubuntu exposto na internet
-
-**05 — Perguntas de contexto ANTES de qualquer comando** (o comportamento principal pedido no desafio):
-
-![Perguntas de contexto](images/05-ubuntu-perguntas-de-contexto.jpg)
-
-**06 — Raciocínio guiado depois das respostas:** "o que já sabemos", "o que ainda precisamos descobrir" e as primeiras verificações defensivas, **sem passar comandos ainda**:
-
-![O que sabemos](images/06a-ubuntu-o-que-sabemos.jpg)
-![Verificações defensivas](images/06b-ubuntu-verificacoes-defensivas.jpg)
-
-### Parte 4 — Modo 🔵 Blue Team
-
-**07 — Defesa contra keylogger:** o agente busca nos casos e no **arsenal do estudante** (relatório do Desafio 2 e guia Blue Team), cita o MITRE (T1056.001) e termina com as próximas ações:
-
-![Blue Team](images/07a-blue-team-keylogger.jpg)
-![Blue Team próximas ações](images/07b-blue-team-proximas-acoes.jpg)
-
-### Parte 5 — Modo 🟣 Purple Team (no **Claude Code**)
-
-> Este teste foi feito no **Claude Code** (aplicativo do Claude, modelo Sonnet 5.5), com a mesma pasta do projeto. O `CLAUDE.md` aponta para o `AGENTS.md`, então o agente é o mesmo. Ou seja: o FJSC Security funcionou em **três harnesses** (Hermes no terminal, Hermes Desktop e Claude Code).
-
-**08a — Abertura do modo Purple Team:**
-
-![Purple abertura](images/08a-purple-team-abertura.png)
-
-**08b — Caminho da busca:** nenhum caso anterior, nenhuma anotação do estudante sobre o tema, e **5 CVEs reais de SQL Injection no CISA KEV** (biblioteca local). Ele percebe que o `app.py` já foi corrigido e compara o antes (commit) com o depois (disco):
-
-![Purple busca](images/08b-purple-busca.png)
-
-**08c — 🔴 Lado do ataque**, com exemplo didático no laboratório e os sinais que o ataque deixa:
-
-![Lado do ataque](images/08c-purple-lado-do-ataque.png)
-
-**08d — 🔵 Lado da defesa** (prevenir, detectar, responder) e **melhorias prioritárias**:
-
-![Lado da defesa](images/08d-purple-lado-da-defesa.png)
-
-**08e — Como validar no laboratório** (sem executar nada sozinho), termos explicados e próximas ações:
-
-![Validar](images/08e-purple-validar-e-proximas-acoes.png)
-
-### Parte 6 — Opção 🔄 Atualizar (biblioteca de inteligência, no Claude Code)
-
-**09a — Data da última atualização e as 5 vulnerabilidades mais recentes do CISA KEV**, traduzidas para o português simples (sem rodar a atualização):
-
-![Atualizar](images/09a-atualizar-novidades.png)
-
-**09b — O que isso significa para o estudante** (está sendo explorada agora = corrigir primeiro) e próximas ações:
-
-![O que significa](images/09b-atualizar-o-que-significa.png)
-
-### Parte 7 — Opção 🧪 Triagem de código suspeito (no Claude Code)
-
-> Amostra: o ransomware **didático** do Desafio 2 do bootcamp, analisado **somente por leitura** (nada foi executado). O código da amostra **não** está neste repositório.
-
-**10a — Caminho da busca em todas as camadas, veredito 🔴, confiança, tipo/variante e hash SHA-256:**
-
-![Veredito](images/10a-triagem-veredito.png)
-
-**10b — Explicação linha a linha, vias de entrada e técnicas MITRE ATT&CK (T1486, T1083):**
-
-![Linha a linha](images/10b-triagem-linha-a-linha-mitre.png)
-
-**10c — Limites da análise, como se defender e termos explicados:**
-
-![Defesa](images/10c-triagem-defesa.png)
-
-**10d — Antes de guardar a amostra, o agente mostra o plano e pede confirmação** (cópia `.txt` na pasta da variante, original intocado):
-
-![Confirmação](images/10d-triagem-pede-confirmacao.png)
-
-**10e — Depois do "sim":** cópia `.txt` na pasta da variante, `analise.md`, ficha do tipo e **conferência do hash** (cópia idêntica ao original, que não foi alterado):
-
-![Amostra guardada](images/10e-triagem-amostra-guardada.png)
-
-### Parte 8 — 💾 Biblioteca de casos (experiência acumulada)
-
-**11a — O agente monta o caso e mostra antes de gravar:** pasta do trabalho com `progresso.md` (para retomar depois) e `relatorio.md`:
-
-![Progresso](images/11a-caso-progresso.png)
-
-**11b — Relatório interno do caso:** evidências com hash, trechos que mostram o comportamento, indicadores, MITRE, validação de falso positivo, defesa, como testar outro ambiente com autorização e lições aprendidas. O código **não** vai dentro do relatório:
-
-![Relatório](images/11b-caso-relatorio.png)
-
-**11c — Caso salvo** em `arsenal/casos/2026-12-19-triagem-ransomware-criptografia-simples/`:
-
-![Caso salvo](images/11c-caso-salvo.png)
-
-### Parte 9 — 🏠 Voltar ao menu e 📂 Retomar
-
-**12a — Opção 0 volta ao menu inicial** (versão curta, sem o desenho grande):
+**Voltar ao menu (opção 0):** mostra a versão curta, sem o desenho grande.
 
 ![Voltar ao menu](images/12a-voltar-ao-menu.png)
 
-**12b — Retomar lista os trabalhos salvos:** o caso do ransomware aparece como ✅ concluído, com as pendências opcionais anotadas:
+---
 
-![Retomar](images/12b-retomar-lista-casos.png)
+### 1 · 🛡️ Analisar (análise de vulnerabilidades)
 
-### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
+Revisa código e configuração como um profissional de AppSec: **pergunta o contexto antes**, lista todos os achados, avalia o risco, cita CWE e MITRE ATT&CK, mostra a correção e **só altera com o "sim"**.
 
-**13a — Abertura do Red Team**, já mostrando quanto material existe no arsenal e a opção 🔄 Atualizar meu material:
+**Tela inicial:**
 
-![Red abertura](images/13a-red-team-abertura.png)
+![Analisar](images/modos/01-analisar.png)
 
-**13b — Catálogo agrupado por tema** (gerado por `tools/indexar_arsenal.py`), com "✍️ Outra dúvida" e "0. Voltar":
+**Passo a passo:**
 
-![Catálogo por tema](images/13b-red-team-catalogo-por-tema.png)
+1. Pergunta de contexto antes de analisar o `examples/app.py`:
 
-**13c — Itens do tema 🔑 Credenciais e força bruta**, cada um com o arquivo de origem:
+![Contexto](images/03b-pergunta-de-contexto.png)
+
+2. Achado 1: **SQL Injection (CWE-89)**, risco no laboratório × num sistema real e MITRE **T1190**:
+
+![SQL Injection](images/03c-achado1-sql-injection.png)
+
+3. Achados 2 e 3: senha sem hash (CWE-256) e senha visível ao digitar (CWE-200):
+
+![Achados 2 e 3](images/03d-achados-2-e-3.png)
+
+4. Resumo e próximas ações, pedindo o "sim" antes de alterar:
+
+![Resumo](images/03e-resumo-e-proximas-acoes.png)
+
+5. Correção aplicada (consulta parametrizada, hash com salt, senha oculta) e nova varredura:
+
+![Correção](images/04-correcao-aplicada-desktop.jpg)
+
+6. Cenário real: **servidor Ubuntu exposto na internet**. Primeiro as perguntas de contexto, sem nenhum comando:
+
+![Ubuntu perguntas](images/05-ubuntu-perguntas-de-contexto.jpg)
+
+7. Depois das respostas: "o que já sabemos", "o que falta descobrir" e as primeiras verificações defensivas:
+
+![O que sabemos](images/06a-ubuntu-o-que-sabemos.jpg)
+![Verificações](images/06b-ubuntu-verificacoes-defensivas.jpg)
+
+---
+
+### 2 · 🔴 Red Team (ataque ético com as anotações do estudante)
+
+Consulta as anotações de ataque do estudante, em laboratório ou ambiente autorizado. Mostra um **catálogo numerado por tema**, organiza a técnica escolhida, liga ao MITRE e termina sempre com **como a defesa detecta e bloqueia**.
+
+**Tela inicial:**
+
+![Red Team](images/modos/02-red-team.png)
+
+**Passo a passo:**
+
+1. Catálogo agrupado por tema, com "✍️ Outra dúvida" e "0. Voltar":
+
+![Catálogo](images/13b-red-team-catalogo-por-tema.png)
+
+2. Itens do tema 🔑 Credenciais e força bruta, com o arquivo de origem:
 
 ![Itens](images/13c-red-team-itens-credenciais.png)
 
-**13d — A anotação do estudante sobre o Medusa, organizada:** em uma frase, onde entra no fluxo do ataque e as opções mais usadas, ligadas ao que ele fez no Desafio 1:
+3. A anotação sobre o **Medusa**, organizada: em uma frase, onde entra no fluxo do ataque e as opções mais usadas:
 
 ![Medusa](images/13d-red-team-anotacao-medusa.png)
 
-**13e — MITRE (T1110), 🔵 como a defesa detecta e bloqueia, lembrete ético, pergunta de fixação e próximas ações:**
+4. MITRE **T1110**, 🔵 como a defesa detecta e bloqueia, lembrete ético e próximas ações:
 
 ![MITRE e defesa](images/13e-red-team-mitre-defesa.png)
 
-### Parte 11 — 🔎 Conferir hash no VirusTotal (validação sem enviar o arquivo)
+---
 
-**14a — Os 3 hashes das amostras e o passo a passo** (aba Search, nunca Upload):
+### 3 · 🔵 Blue Team (defesa e resposta a incidentes)
+
+Ajuda a entender o que está acontecendo, classificar a gravidade e montar o plano: **conter → guardar evidências → corrigir → monitorar**. Valida antes de recomendar qualquer remoção.
+
+**Tela inicial:**
+
+![Blue Team](images/modos/03-blue-team.png)
+
+**Passo a passo:**
+
+1. Defesa contra keylogger: busca nos casos e no arsenal do estudante, tipo de ataque, vias de entrada e MITRE **T1056.001**:
+
+![Keylogger](images/07a-blue-team-keylogger.jpg)
+
+2. Plano de defesa e próximas ações:
+
+![Próximas ações](images/07b-blue-team-proximas-acoes.jpg)
+
+---
+
+### 4 · 🟣 Purple Team (ataque e defesa juntos)
+
+Para a mesma técnica, mostra primeiro o 🔴 **ataque** e depois a 🔵 **defesa**, e termina com melhorias e um teste de validação.
+
+**Tela inicial:**
+
+![Purple Team](images/modos/04-purple-team.png)
+
+**Passo a passo (SQL Injection):**
+
+1. Caminho da busca: nenhum caso anterior e **5 CVEs reais de SQL Injection no CISA KEV** (biblioteca local):
+
+![Busca](images/08b-purple-busca.png)
+
+2. 🔴 Lado do ataque, com exemplo didático e os sinais que o ataque deixa:
+
+![Ataque](images/08c-purple-lado-do-ataque.png)
+
+3. 🔵 Lado da defesa (prevenir, detectar, responder) e melhorias prioritárias:
+
+![Defesa](images/08d-purple-lado-da-defesa.png)
+
+4. Como validar no laboratório, termos explicados e próximas ações:
+
+![Validar](images/08e-purple-validar-e-proximas-acoes.png)
+
+---
+
+### 5 · 🧪 Triagem (código suspeito, só leitura)
+
+Diz se um código é malicioso e explica como funciona, **sem executar nada**. Pesquisa em todas as camadas antes do veredito, guarda a amostra só como texto (`.txt`) com o hash e oferece salvar o caso.
+
+> Amostra: o ransomware **didático** do Desafio 2 do bootcamp. O código **não** está neste repositório.
+
+**Tela inicial:**
+
+![Triagem](images/modos/05-triagem.png)
+
+**Passo a passo:**
+
+1. Caminho da busca, veredito 🔴, confiança, tipo/variante e hash SHA-256:
+
+![Veredito](images/10a-triagem-veredito.png)
+
+2. Linha a linha, vias de entrada e MITRE (**T1486**, **T1083**):
+
+![Linha a linha](images/10b-triagem-linha-a-linha-mitre.png)
+
+3. Limites da análise, como se defender e termos explicados:
+
+![Defesa](images/10c-triagem-defesa.png)
+
+4. Antes de guardar a amostra, mostra o plano e pede confirmação:
+
+![Confirmação](images/10d-triagem-pede-confirmacao.png)
+
+5. Depois do "sim": cópia `.txt` na pasta da variante, `analise.md` e conferência do hash (original intocado):
+
+![Amostra guardada](images/10e-triagem-amostra-guardada.png)
+
+6. 💾 **Salvar o caso** (experiência acumulada): mostra antes de gravar a pasta com `progresso.md` e `relatorio.md`:
+
+![Progresso](images/11a-caso-progresso.png)
+
+7. Relatório interno: evidências com hash, indicadores, MITRE, validação de falso positivo, defesa e lições. O código **não** vai no relatório:
+
+![Relatório](images/11b-caso-relatorio.png)
+
+8. Caso salvo em `arsenal/casos/`:
+
+![Caso salvo](images/11c-caso-salvo.png)
+
+9. 🔎 **Conferir o hash no VirusTotal**, mandando só a "impressão digital", nunca o arquivo:
 
 ![Hashes](images/14a-conferir-hash-virustotal.png)
 
-**14b — Como interpretar o resultado, cuidados, pergunta de fixação e próximas ações:**
+10. Como interpretar o resultado ("nada encontrado" não quer dizer seguro) e próximas ações:
 
 ![Interpretar](images/14b-conferir-hash-interpretar.png)
 
-### Parte 12 — 📚 Estudos: explicar um conceito ("O que é hash e salt?")
+---
 
-**15a — Em uma frase, analogia e exemplo tirado do próprio laboratório** (o hash da amostra da triagem):
+### 6 · 📚 Estudos (dúvidas e plano de estudos)
+
+Explica conceitos em linguagem simples, com analogia e exemplos do próprio laboratório do estudante, e confirma se ficou claro.
+
+**Tela inicial:**
+
+![Estudos](images/modos/06-estudos.png)
+
+**Passo a passo ("O que é hash e salt?"):**
+
+1. Em uma frase, analogia e exemplo tirado do laboratório:
 
 ![Hash](images/15a-estudos-hash-e-salt.png)
 
-**15b — Salt, ligação com o que o estudante já estudou (Hydra, Medusa) e MITRE:**
+2. Salt e ligação com o que o estudante já estudou (Hydra, Medusa, MITRE):
 
 ![Salt](images/15b-estudos-salt-ligacao.png)
 
-**15c — Termos explicados, pergunta de fixação, pergunta sobre o nível e próximas ações:**
+3. Termos explicados, pergunta de fixação, pergunta sobre o nível e próximas ações:
 
 ![Fixar](images/15c-estudos-fixar-proximos.png)
 
-### Parte 13 — ❓ Não sei: orientação quando a pessoa não sabe o que pedir
+---
 
-**16a — "Acho que meu computador está estranho"**: o agente indica o modo certo (Blue Team, e Triagem se aparecer um arquivo), oferece sintomas para escolher e avisa para **não rodar nem apagar nada ainda**:
+### 7 · ❓ Não sei (orientação)
+
+Para quem não sabe qual opção escolher. O agente faz perguntas, uma por vez, para estreitar o problema e indica o modo certo, puxando para o lado defensivo.
+
+**Tela inicial:**
+
+![Orientação](images/modos/07-orientacao.png)
+
+**Passo a passo:**
+
+1. "Acho que meu computador está estranho": indica o Blue Team (e a Triagem se aparecer um arquivo), oferece sintomas para escolher e avisa para **não rodar nem apagar nada ainda**:
 
 ![Não sei](images/16a-nao-sei-orientacao.png)
+
+---
+
+### 8 · 📂 Retomar (trabalhos salvos)
+
+Lista os trabalhos de `arsenal/casos/` com o status e permite continuar de onde parou.
+
+**Tela inicial:**
+
+![Retomar](images/modos/08-retomar.png)
+
+**Passo a passo:**
+
+1. O caso do ransomware aparece como ✅ concluído, com as pendências opcionais:
+
+![Lista de casos](images/12b-retomar-lista-casos.png)
+
+---
+
+### 9 · 🔄 Atualizar (biblioteca de ameaças)
+
+Mostra a data da última atualização e as novidades do CISA KEV, do NVD e do MITRE ATT&CK, traduzidas para o português simples.
+
+**Tela inicial:**
+
+![Atualizar](images/modos/09-atualizar.png)
+
+**Passo a passo:**
+
+1. As 5 vulnerabilidades mais recentes do CISA KEV, explicadas:
+
+![Novidades](images/09a-atualizar-novidades.png)
+
+2. O que isso significa para o estudante ("está sendo explorada agora" = corrigir primeiro) e próximas ações:
+
+![O que significa](images/09b-atualizar-o-que-significa.png)
 
 ## 🔐 Cuidados de segurança
 

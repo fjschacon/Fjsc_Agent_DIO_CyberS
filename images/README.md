@@ -1,12 +1,8 @@
 # Evidências dos testes
 
-Prints dos testes do agente. A explicação de cada um está na seção **📸 Evidências** do [README principal](../README.md).
+Prints dos testes no Claude Code. A explicação de cada um está na seção **📸 Evidências** do [README principal](../README.md), organizada pelas opções do menu.
 
-- `00` a `02` — projeto aberto, Hermes iniciando e abertura com menu;
-- `03` a `04` — opção 1 Analisar (`examples/app.py`) e correção aplicada;
-- `05` a `06` — servidor Ubuntu: perguntas de contexto e raciocínio guiado;
-- `07` — Blue Team; `08` — Purple Team; `09` — Atualizar;
-- `10` — Triagem; `11` — biblioteca de casos; `12` — voltar ao menu e retomar;
-- `13` — Red Team (catálogo do arsenal); `14` — conferir hash no VirusTotal;
-- `15` — Estudos; `16` — Não sei (orientação);
-- `modos/` — tela de abertura de cada modo.
+- `modos/` — tela inicial de cada opção (00 = menu principal);
+- `03`–`06` — 1 Analisar; `13` — 2 Red Team; `07` — 3 Blue Team; `08` — 4 Purple Team;
+- `10`, `11`, `14` — 5 Triagem, caso salvo e hash no VirusTotal;
+- `15` — 6 Estudos; `16` — 7 Não sei; `12` — voltar ao menu e 8 Retomar; `09` — 9 Atualizar.
