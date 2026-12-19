@@ -11,6 +11,7 @@ Pasta **única** onde ficam todos os seus materiais. Os três modos (🔴 Red, �
 | `blue-team/` | Defesa, detecção, hardening, resposta a incidentes, lições aprendidas. |
 | `purple-team/` | Material que junta os dois lados (ataque × defesa). |
 | `logs/` | Logs **de laboratório** para análise no modo Blue. |
+| `casos/` | Relatórios de casos já analisados e resolvidos (a "experiência" do agente). Criados pela skill `case-library`, sempre anonimizados. |
 
 Pode também deixar arquivos soltos na raiz do `arsenal/` e criar outras subpastas. O agente procura em tudo.
 

@@ -21,6 +21,7 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
 ## Processo
 
 1. **Contexto:** pergunte de onde veio o arquivo e se está em ambiente controlado (máquina virtual, sem rede). Recomende a VM se não estiver.
+**Antes:** procure casos parecidos em `arsenal/casos/` (skill `case-library`) e mostre se houver.
 2. **Inventário:** liste os arquivos da pasta (nome, extensão, tamanho). Destaque extensões perigosas (`.exe`, `.dll`, `.ps1`, `.bat`, `.vbs`, `.js`, `.pyw`, `.scr`, macros de Office) e nomes que tentam se disfarçar (`foto.jpg.exe`).
 3. **Leitura:** leia cada arquivo de texto. Arquivos binários (`.exe`, `.dll`) não dá para ler como texto: diga isso e recomende ferramentas próprias (ex.: VirusTotal com o hash, nunca enviando dados sensíveis).
 4. **Indicadores:** procure e marque o que for suspeito:
@@ -61,3 +62,5 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 
 - Explicar como funciona é ótimo para aprender e defender. Melhorar o malware, nunca.
 - Se o código for de outra pessoa ou de um computador que não é seu, oriente a envolver o responsável pela máquina antes de qualquer ação.
+
+**No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.

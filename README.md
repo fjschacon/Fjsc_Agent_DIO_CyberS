@@ -33,6 +33,7 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/blue-team-notes/SKILL.md`](skills/blue-team-notes/SKILL.md) | **Criado** | Modo Blue Team: triagem, severidade e plano de resposta a incidentes. |
 | [`skills/purple-team-notes/SKILL.md`](skills/purple-team-notes/SKILL.md) | **Criado** | Modo Purple Team: ataque e defesa lado a lado, com melhorias. |
 | [`skills/code-triage/SKILL.md`](skills/code-triage/SKILL.md) | **Criado** | Triagem de código suspeito: diz se é malicioso e explica como funciona, sem executar nem alterar. |
+| [`skills/case-library/SKILL.md`](skills/case-library/SKILL.md) | **Criado** | Biblioteca de casos: busca casos parecidos antes de analisar e registra relatórios anonimizados depois. |
 | [`quarentena/`](quarentena/) | **Criado** | Pasta de varredura para códigos suspeitos (privada). |
 | [`arsenal/`](arsenal/) | **Criado** | Biblioteca única de materiais (aulas, red, blue, purple, logs), privada por padrão. |
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
@@ -130,6 +131,10 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 ## 👋 Abertura com menu
 
 Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos` e `7 Não sei`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+
+## 🧠 Experiência acumulada (biblioteca de casos)
+
+O agente não "aprende" sozinho, mas **lembra pelo que fica escrito**. A cada análise, ele oferece salvar um **relatório de caso anonimizado** em `arsenal/casos/`: como foi o ataque, os indicadores, a técnica MITRE, como foi resolvido e como testar se outro ambiente tem o mesmo problema. Antes de cada nova análise, ele procura casos parecidos e mostra o que funcionou da última vez.
 
 ## 🧭 Tipo de ataque e vias de entrada
 

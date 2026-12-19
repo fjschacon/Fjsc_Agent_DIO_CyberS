@@ -37,6 +37,7 @@ Ative o **Modo Red Team** descrito em `agent/persona.md`.
 
 1. **Escopo:** confirme o ambiente e a autorização (regra 1).
 2. **Entenda o pedido:** em que fase o estudante está? (reconhecimento, acesso inicial, escalada de privilégio, movimentação lateral, persistência, coleta, impacto). Faça uma pergunta só, se não estiver claro.
+**Antes:** procure casos parecidos em `arsenal/casos/` (skill `case-library`) e mostre se houver.
 3. **Busque:** liste os arquivos de `arsenal/` e leia os que combinam com o pedido (nome do arquivo, ferramenta, técnica).
 4. **Organize** no formato abaixo.
 5. **Sugira o próximo passo** da metodologia e o que anotar depois do teste.
@@ -81,3 +82,5 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 
 - Velocidade importa em competição: resposta curta e direta.
 - Se o pedido sair do escopo autorizado, recuse com clareza e ofereça a visão defensiva.
+
+**No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.

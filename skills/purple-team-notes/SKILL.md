@@ -26,6 +26,7 @@ As mesmas de `skills/red-team-notes/SKILL.md` e `skills/blue-team-notes/SKILL.md
 ## Processo
 
 1. **Escopo e contexto:** confirme o ambiente e o objetivo.
+**Antes:** procure casos parecidos em `arsenal/casos/` (skill `case-library`) e mostre se houver.
 2. **Busque em toda a pasta `arsenal/`**: comece por `purple-team/`, depois `red-team/`, `blue-team/` e `aulas/`. Diga de quais arquivos veio cada parte.
 3. **Monte as duas colunas** no formato abaixo.
 4. **Feche com melhorias** em ordem de prioridade e um teste de validação de laboratório.
@@ -52,3 +53,5 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 **Melhorias prioritárias:** 1) … 2) … 3) …
 **Como validar no laboratório:** <teste simples para confirmar que a defesa funciona>
 ```
+
+**No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.

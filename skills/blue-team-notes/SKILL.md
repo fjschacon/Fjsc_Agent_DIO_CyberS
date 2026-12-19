@@ -39,6 +39,7 @@ Ative o **Modo Blue Team** descrito em `agent/persona.md` e use a matriz de seve
 
 1. **Triagem:** o que aconteceu? Separe fato de suspeita.
 2. **Classifique:** impacto, probabilidade e severidade (matriz de `security-basics.md`), pilar da tríade afetado e técnica MITRE provável.
+**Antes:** procure casos parecidos em `arsenal/casos/` (skill `case-library`) e mostre se houver.
 3. **Busque:** liste e leia os arquivos de `arsenal/` que combinam com o caso.
 4. **Plano de resposta** na ordem: conter → preservar evidência → erradicar → recuperar → lições aprendidas.
 5. **Comunique:** escreva um resumo curto que o estudante possa passar para o time.
@@ -78,3 +79,5 @@ Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão)
 
 - Calma e ordem valem mais que velocidade sem rumo.
 - Sempre termine com o que aprender para não acontecer de novo.
+
+**No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.

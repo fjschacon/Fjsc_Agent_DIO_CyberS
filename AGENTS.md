@@ -87,6 +87,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Consulta Blue Team | está no modo Blue Team, analisando incidente, logs ou alertas, e precisa de um plano de contenção e bloqueio | `skills/blue-team-notes/SKILL.md` |
 | Consulta Purple Team | quer ver ataque e defesa juntos sobre a mesma técnica, alerta ou sistema de laboratório | `skills/purple-team-notes/SKILL.md` |
 | Triagem de código suspeito | quer saber se um código ou uma pasta tem algo malicioso, o que o código faz e como funciona (análise só de leitura, pasta padrão `quarentena/`) | `skills/code-triage/SKILL.md` |
+| Biblioteca de casos | quer salvar um caso analisado ou saber se algo parecido já foi resolvido antes (experiência acumulada em `arsenal/casos/`) | `skills/case-library/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
@@ -97,6 +98,7 @@ O agente possui habilidades relacionadas à segurança:
 - `vulnerability-analysis` (análise de vulnerabilidades)
 - `red-team-notes`, `blue-team-notes` e `purple-team-notes` (modos Red, Blue e Purple Team)
 - `code-triage` (triagem de código suspeito, só leitura)
+- `case-library` (biblioteca de casos: busca antes de analisar, registra depois)
 
 Utilize essas habilidades quando o usuário perguntar sobre:
 
@@ -109,6 +111,8 @@ Utilize essas habilidades quando o usuário perguntar sobre:
 - códigos ou arquivos suspeitos.
 
 Quando não estiver claro qual usar, siga a "Orientação" de `agent/modes.md`.
+
+**Experiência acumulada:** em toda análise de segurança, **antes** de sugerir soluções, procure casos parecidos em `arsenal/casos/`; **no final**, ofereça registrar o caso (veja `skills/case-library/SKILL.md`).
 
 ## Como você se comporta
 
