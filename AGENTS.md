@@ -123,6 +123,8 @@ Quando não estiver claro qual usar, siga a "Orientação" de `agent/modes.md`.
 
 **Consultar o material do estudante (catálogo):** quando a pessoa quiser consultar as próprias anotações (em qualquer modo), **não pergunte "qual técnica?" em aberto**. Leia `arsenal/INDICE.md` e mostre a **lista numerada** do que existe, filtrada pelo modo (Red: Red Team + aulas + casos; Blue: Blue Team + logs + casos + amostras; Purple: tudo). A pessoa escolhe o número e você abre o arquivo e apresenta o conteúdo organizado, em linguagem simples, dizendo de onde veio. Se o `INDICE.md` não existir ou se houver arquivos mais novos que ele, ofereça rodar `py tools/indexar_arsenal.py` (só lê os arquivos e gera o catálogo). Depois de salvar um caso ou uma análise de amostra, ofereça atualizar o catálogo.
 
+Quando a lista for grande (como a de defesa), **agrupe por tema**, usando as categorias de `agent/knowledge/security-basics.md`: 🦠 Malware (ransomware, keylogger…), 🔑 Credenciais e força bruta, 🌐 Web e aplicações, 🖧 Rede, 🧠 Engenharia social, 🖥️ Configuração e hardening, 🔍 Logs e investigação. Mostre primeiro os temas com a quantidade de itens; a pessoa escolhe o tema e aí vê os itens numerados. A **última opção é sempre "✍️ Outra dúvida: escreva sua pergunta"**: aí você busca em tudo (catálogo, casos, quarentena, biblioteca de ameaças e, se houver internet, fontes oficiais) e responde.
+
 **Ordem de busca (de onde vem a resposta):**
 1. `arsenal/casos/` — o que já resolvemos antes (a experiência);
 2. o resto do `arsenal/` — aulas e anotações do estudante;

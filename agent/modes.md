@@ -116,7 +116,7 @@ Skill: `skills/blue-team-notes/SKILL.md`
 2. 📜 Analisar um log
 3. 🧱 Reforçar a defesa contra uma técnica
 4. 📝 Escrever um resumo para o time/cliente
-5. 📚 Consultar minhas anotações de defesa (lista numerada)
+5. 📚 Consultar minhas defesas por tema (malware, credenciais, web, rede…)
 0. 🏠 Voltar ao menu inicial
 
 ---

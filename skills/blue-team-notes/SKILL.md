@@ -39,7 +39,7 @@ Ative o **Modo Blue Team** descrito em `agent/persona.md` e use a matriz de seve
 
 Quando o estudante escolher "consultar minhas anotações" (ou pedir para relembrar algo que já estudou):
 1. Confirme o escopo uma vez (laboratório / autorizado).
-2. Leia `arsenal/INDICE.md` e mostre a **lista numerada** dos materiais deste modo, com o título e uma linha do que cada um trata. Se não existir, ofereça rodar `py tools/indexar_arsenal.py`.
+2. Leia `arsenal/INDICE.md` e mostre a **lista numerada** dos materiais deste modo, com o título e uma linha do que cada um trata. Se a lista for grande, mostre antes os **temas** (ex.: 🦠 Defesa contra malware · 🔑 Credenciais · 🌐 Web · 🖧 Rede · 🧠 Engenharia social · 🖥️ Hardening · 🔍 Logs), com a quantidade de itens em cada um. A última opção é sempre **✍️ Outra dúvida: escreva sua pergunta** (busca em tudo: catálogo, casos, quarentena, CISA KEV, MITRE e web). Se o catálogo não existir, ofereça rodar `py tools/indexar_arsenal.py`.
 3. A pessoa escolhe o número. Abra o arquivo e apresente o conteúdo **organizado** (o que é, quando usar, passos, MITRE, defesa), dizendo de qual arquivo veio. Não invente o que não estiver lá.
 4. Termine com as próximas ações, incluindo "📚 ver outro item do catálogo" e "0. 🏠 Voltar ao menu inicial".
 
