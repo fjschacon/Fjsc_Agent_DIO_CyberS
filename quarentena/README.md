@@ -9,6 +9,10 @@ Coloque aqui códigos **suspeitos** que você quer que o agente analise com a sk
 - Para scripts, acrescente `.txt` no fim do nome (ex.: `suspeito.py.txt`). Assim nem você nem o Windows executam por engano.
 - O antivírus pode apagar o arquivo: isso é ele fazendo o trabalho dele. Não desative o antivírus do computador do trabalho.
 
+## Evidências de casos
+
+A subpasta `casos/` guarda as **amostras preservadas** de cada caso registrado (renomeadas com `.txt`, com o hash anotado no relatório em `arsenal/casos/`).
+
 ## Como pedir
 
 - `analise a pasta quarentena/ e me diga se tem algo malicioso`

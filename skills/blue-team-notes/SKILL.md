@@ -44,6 +44,18 @@ Ative o **Modo Blue Team** descrito em `agent/persona.md` e use a matriz de seve
 4. **Plano de resposta** na ordem: conter → preservar evidência → erradicar → recuperar → lições aprendidas.
 5. **Comunique:** escreva um resumo curto que o estudante possa passar para o time.
 
+## Exemplo de condução: suspeita de keylogger
+
+Para mostrar o ritmo esperado (uma etapa por vez, sempre perguntando antes de agir):
+
+1. **Pedido:** "o cliente suspeita que alguém está vendo o que ele digita".
+2. **Hipótese inicial:** "Pode ser um keylogger (🦠 malware + 🧠 engenharia social). Quer seguir pelo 🔵 Blue Team?"
+3. **Perguntas de contexto:** há autorização para analisar a máquina? Desde quando? O que mudou (programa novo, anexo aberto)? A máquina está em rede?
+4. **Onde procurar (sem executar nada):** programas que iniciam com o sistema, pastas de inicialização, tarefas agendadas, processos com nomes estranhos, arquivos `.pyw`/`.vbs`/`.exe` recentes, conexões de saída incomuns.
+5. **Achou algo** (ex.: `github.pyw`): "Quer que eu analise esse arquivo?" → use `skills/code-triage/SKILL.md` (só leitura).
+6. **Confirmou:** explique o que o código faz e proponha os próximos passos: isolar a máquina da rede, **preservar a evidência** (cópia + hash), remover a persistência, trocar as senhas usadas nessa máquina, verificar envio de dados, monitorar.
+7. **Fechamento:** "Quer que eu salve este caso na biblioteca, com a amostra guardada como evidência?" → `skills/case-library/SKILL.md`.
+
 ## Análise de log
 
 O log pode vir colado na conversa ou estar em `arsenal/logs/`.

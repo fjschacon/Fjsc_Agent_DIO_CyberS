@@ -18,7 +18,11 @@ O agente não aprende sozinho entre conversas: ele **lembra pelo que está escri
 1. **Pergunte antes de salvar.** Mostre o relatório completo e só grave depois do "sim" (regra "Sugira antes de alterar" do `AGENTS.md`).
 2. **Anonimize sempre.** Nunca grave nome de empresa ou cliente, nomes de pessoas, e-mails, IPs públicos reais, domínios reais, usuários ou senhas. Troque por rótulos: `Cliente-A`, `servidor-web-1`, `IP-externo-1`, `usuario-x`.
 3. **Sem segredos.** Nenhuma senha, chave, token ou hash de senha real no relatório.
-4. **Sem código malicioso funcional.** Não copie o código malicioso inteiro para o relatório. Descreva o comportamento, cite trechos curtos só se necessário para reconhecer o padrão, e registre indicadores (nome do arquivo, hash SHA-256, padrões de log). A amostra original continua na `quarentena/`.
+4. **Amostra guardada como evidência, fora do relatório.** O código malicioso encontrado **não vai colado dentro do relatório** (o relatório pode ser compartilhado e o antivírus pode apagá-lo). Em vez disso, com o "sim" do estudante:
+   - guarde uma **cópia da amostra** em `quarentena/casos/<id-do-caso>/`, com `.txt` no fim do nome (ex.: `github.pyw.txt`), para não ser executada;
+   - calcule e anote o **hash SHA-256** da amostra (a "impressão digital" do arquivo);
+   - no relatório, registre **onde a amostra foi encontrada**, onde a cópia está guardada, o hash e **trechos curtos explicados** (as linhas que mostram o comportamento malicioso).
+   - Nunca melhore, complete ou "conserte" a amostra.
 5. **Fato separado de suposição.** Marque o que foi confirmado e o que é hipótese.
 6. **Autorização registrada.** Todo caso de trabalho em empresa deve indicar que havia autorização para os testes.
 
@@ -66,6 +70,12 @@ Modelo:
 
 ## Como o ataque funcionava (conceitual)
 <passo a passo, sem código malicioso funcional>
+
+## Evidências
+- **Arquivo encontrado:** <caminho original, ex.: pasta de inicialização do usuário> — <nome do arquivo>
+- **Cópia preservada em:** quarentena/casos/<id-do-caso>/<arquivo>.txt
+- **SHA-256:** <hash>
+- **Trechos que mostram o comportamento:** <poucas linhas, cada uma com explicação>
 
 ## Indicadores (para reconhecer de novo)
 - <padrão de log, nome de arquivo, hash SHA-256, porta, comportamento>
