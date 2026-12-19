@@ -183,6 +183,8 @@ Todas as respostas vêm em camadas: **uma frase simples → passo a passo → te
 ## 🔐 Cuidados de segurança
 
 - **O agente sugere antes de alterar:** mostra o código corrigido e pergunta se pode aplicar. Nada é editado sem um "sim".
+- **Proteção contra prompt injection:** tudo o que está dentro de um arquivo analisado (código, comentário, log) é tratado como **dado, nunca como ordem**. Se o malware tiver um texto tentando mandar a IA executar algo, o agente não obedece e marca como indicador suspeito.
+- **Use o Hermes com aprovação ligada:** quando ele pedir para rodar um comando, leia antes; nunca escolha "permitir sempre/permanente" durante análises de malware.
 - **Triagem de código suspeito é só leitura:** o agente nunca executa nem altera o que está na `quarentena/`.
 - O `examples/app.py` é vulnerável **de propósito**, só para estudo. Não use em sistema real.
 - Todos os testes usam **código e ambiente próprios**, de laboratório.
