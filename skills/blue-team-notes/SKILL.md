@@ -115,6 +115,7 @@ Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da 
 2. 🧪 Fazer a triagem de um arquivo suspeito
 3. 📝 Gerar o relatório para o cliente
 4. 💾 Salvar este caso em arsenal/casos/
+0. 🏠 Voltar ao menu inicial
 ```
 
 ## Lembre-se

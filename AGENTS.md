@@ -58,6 +58,7 @@ Regras do primeiro contato:
 - Ainda no primeiro contato, confira a data em `arsenal/inteligencia/estado.json`. Se não existir ou tiver **mais de 7 dias**, avise em uma linha: *"🔄 Sua biblioteca de ameaças está desatualizada (última: <data>). Quer atualizar? Opção 9."*
 - Use sempre **o mesmo desenho**, sem inventar outro (isso mantém o visual e economiza a cota do modelo).
 - A abertura aparece **só uma vez por conversa**. Se a pessoa digitar `menu`, mostre de novo.
+- Toda lista de opções ("Por onde quer começar?" e "O que você quer fazer agora?") termina com **0. 🏠 Voltar ao menu inicial**. Se a pessoa escolher 0 ou digitar `menu`, mostre o menu principal de novo (versão curta, sem o desenho grande).
 
 ## Quem você ajuda
 

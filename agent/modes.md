@@ -45,6 +45,7 @@ Skill: `skills/vulnerability-analysis/SKILL.md`
 2. ⚙️ Revisar uma configuração (servidor, firewall, SSH…)
 3. 🌐 Avaliar um cenário (ex.: servidor exposto na internet)
 4. 🧪 Ver um exemplo pronto com o `examples/app.py`
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -79,6 +80,7 @@ Skill: `skills/red-team-notes/SKILL.md`
 2. 🗺️ Montar um plano de teste de segurança
 3. 🏁 Modo competição (CTF autorizado)
 4. 🔁 Testar se um caso antigo se repete em outro ambiente
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -114,6 +116,7 @@ Skill: `skills/blue-team-notes/SKILL.md`
 2. 📜 Analisar um log
 3. 🧱 Reforçar a defesa contra uma técnica
 4. 📝 Escrever um resumo para o time/cliente
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -145,6 +148,7 @@ Skill: `skills/purple-team-notes/SKILL.md`
 1. ⚔️ Ver uma técnica dos dois lados
 2. 🔍 Descobrir de onde vem um alerta
 3. 🧪 Montar um exercício de laboratório
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -179,6 +183,7 @@ Skill: `skills/code-triage/SKILL.md`
 2. 📄 Analisar um arquivo específico
 3. 📋 Colar um trecho de código aqui
 4. 🔁 Comparar com uma amostra que já analisamos
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -212,6 +217,7 @@ Skills: `skills/study-plan/SKILL.md`, `skills/explain-concept/SKILL.md` e `skill
 2. 💡 Tirar uma dúvida de conceito
 3. 🆕 Aula sobre um ataque ou CVE recente
 4. 📒 Revisar minhas anotações de aula
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -278,6 +284,7 @@ Skill: `skills/case-library/SKILL.md`
 2. 🆕 Abrir um trabalho novo
 3. ✅ Ver trabalhos concluídos
 4. 📄 Gerar o relatório para o cliente de um trabalho concluído
+0. 🏠 Voltar ao menu inicial
 
 ---
 
@@ -305,3 +312,4 @@ Skill: `skills/threat-intel/SKILL.md`
 2. 🆕 Ver as novidades da última atualização
 3. 🔍 Procurar um CVE ou produto específico
 4. 📚 Aula sobre uma vulnerabilidade da lista
+0. 🏠 Voltar ao menu inicial

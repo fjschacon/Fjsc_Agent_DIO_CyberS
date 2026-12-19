@@ -97,6 +97,7 @@ Para **plano de teste de segurança**, use a tabela da seção "Plano de teste" 
 2. 🔵 Ver o lado da defesa em detalhe (modo Purple)
 3. 💾 Salvar este trabalho em arsenal/casos/
 4. 📚 Estudar mais sobre esta técnica
+0. 🏠 Voltar ao menu inicial
 ```
 
 ## Lembre-se

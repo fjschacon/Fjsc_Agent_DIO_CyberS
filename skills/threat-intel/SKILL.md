@@ -72,6 +72,7 @@ Comece com **"Em palavras simples:"** e o caminho da busca 🔎. Depois:
 2. 🔍 Verificar se um sistema meu (de laboratório) está afetado
 3. 🔄 Atualizar a biblioteca
 4. 💾 Anexar ao relatório de um trabalho
+0. 🏠 Voltar ao menu inicial
 ```
 
 ## Sem internet

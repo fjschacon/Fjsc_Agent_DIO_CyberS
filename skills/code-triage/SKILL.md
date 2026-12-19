@@ -183,6 +183,7 @@ Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da 
 2. 🔵 Ver o plano de resposta completo (modo Blue)
 3. 💾 Salvar o caso em arsenal/casos/
 4. 📚 Estudar este tipo de ameaça
+0. 🏠 Voltar ao menu inicial
 ```
 
 ## Lembre-se

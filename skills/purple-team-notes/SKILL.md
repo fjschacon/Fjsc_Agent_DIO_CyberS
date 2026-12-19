@@ -71,6 +71,7 @@ Comece com **"Em palavras simples:"** (1 a 3 frases sem jargão) e o caminho da 
 2. 🔵 Aprofundar a defesa (modo Blue)
 3. 💾 Salvar em arsenal/casos/
 4. 📚 Estudar mais sobre esta técnica
+0. 🏠 Voltar ao menu inicial
 ```
 
 **No final:** ofereça salvar o caso em `arsenal/casos/` (anonimizado), seguindo `skills/case-library/SKILL.md`.
