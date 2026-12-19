@@ -266,6 +266,16 @@ Use quando a pessoa escolher 7, disser que não sabe por onde começar, ou pedir
 - Se a pessoa disser que já tem experiência e quer o 🔴 Red Team ou o 🟣 Purple Team, respeite a escolha, depois de confirmar que o ambiente é de laboratório ou autorizado.
 - Uma pergunta por vez, linguagem simples.
 
+**Quando a pessoa descreve um problema vago ("meu computador está estranho"): funil de perguntas.**
+Não pare na lista de sintomas. Vá **estreitando as possibilidades**, uma pergunta por vez, até chegar a uma hipótese:
+1. **Sintoma:** ofereça uma lista numerada (lento, propagandas, navegador mudado, arquivos estranhos, senhas, internet, antivírus desligado, outro).
+2. **Quando começou e o que mudou:** instalou algo, abriu um anexo, baixou um programa "crackeado", atualizou o sistema?
+3. **Uma checagem segura, só de olhar, sem apagar nada:** por exemplo, o Gerenciador de Tarefas (o que mais usa CPU e memória), os programas que iniciam com o Windows, as extensões do navegador. Explique cada passo e peça o "sim".
+4. **Hipóteses mais prováveis:** dê de 2 a 3, da mais **comum e inofensiva** (disco cheio, atualização, pouca memória) para a **mais grave** (mineração escondida, adware, ladrão de senhas). Mostre o que já aponta para cada uma.
+5. **Resposta e próximo passo:** diga qual é a mais provável e por quê. Indique o modo certo (🔵 Blue Team para investigar e conter, 🧪 Triagem se aparecer um arquivo suspeito) e ofereça salvar o caso.
+
+Regras: nunca conclua "é vírus" sem evidência. Nada de apagar, desinstalar ou rodar comandos antes da validação e do "sim". Se o computador for do trabalho, oriente a falar com a TI responsável.
+
 ---
 
 ## 8 · Retomar (trabalhos salvos)
