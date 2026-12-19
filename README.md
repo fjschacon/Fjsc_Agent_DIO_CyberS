@@ -26,9 +26,9 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/vulnerability-analysis/SKILL.md`](skills/vulnerability-analysis/SKILL.md) | **Criado** | Roteiro que o agente segue: regras defensivas, 9 etapas e o formato padrão do resultado. |
 | [`skills/vulnerability-analysis/README.md`](skills/vulnerability-analysis/README.md) | **Criado** | Explica a skill para pessoas. |
 | [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md) | **Criado** | Vulnerabilidade, ameaça, risco, tríade CIA, matriz de severidade e boas práticas. |
-| [`agent/modes.md`](agent/modes.md) | **Criado** | Abertura de cada modo: desenho, explicação e perguntas que guiam. |
-| [`agent/persona.md`](agent/persona.md) | **Alterado** | Modo especialista em AppSec e os dois modos de atuação: 🔴 Red Team e 🔵 Blue Team. |
-| [`AGENTS.md`](AGENTS.md) | **Alterado** | Linha da skill na tabela, o novo arquivo de conhecimento e um limite de segurança. |
+| [`agent/modes.md`](agent/modes.md) | **Criado** | Abertura de cada modo (caixa com emoji, o que é, como trabalha, exemplos) e a orientação para quem não sabe o que pedir. |
+| [`agent/persona.md`](agent/persona.md) | **Alterado** | Modo especialista em AppSec, os modos 🔴 Red, 🔵 Blue e 🟣 Purple Team e a linguagem de iniciante. |
+| [`AGENTS.md`](AGENTS.md) | **Alterado** | Identidade FJSC Security, abertura com menu, linhas das novas skills na tabela, seção Security Skills, busca em camadas e limites de segurança. |
 | [`skills/red-team-notes/SKILL.md`](skills/red-team-notes/SKILL.md) | **Criado** | Modo Red Team: consulta e organiza as anotações de ataque. |
 | [`skills/blue-team-notes/SKILL.md`](skills/blue-team-notes/SKILL.md) | **Criado** | Modo Blue Team: triagem, severidade e plano de resposta a incidentes. |
 | [`skills/purple-team-notes/SKILL.md`](skills/purple-team-notes/SKILL.md) | **Criado** | Modo Purple Team: ataque e defesa lado a lado, com melhorias. |
@@ -42,8 +42,10 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
 | [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
-| [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md) | **Criado** | Roteiro com os 17 testes e o nome de cada print. |
+| [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md) | **Criado** | Roteiro planejado dos testes (os prints finais estão na seção Evidências). |
 | [`docs/como-pedir.md`](docs/como-pedir.md) | **Criado** | Guia de frases para pedir cada coisa e explicação de como o agente escolhe a skill. |
+| [`skills/*/README.md`](skills/vulnerability-analysis/README.md) | **Criado** | Explicação de cada skill nova para pessoas. |
+| [`images/`](images/) | **Criado** | Prints dos testes (evidências). |
 
 As outras skills e arquivos vêm do DIO Agent original.
 
@@ -51,10 +53,8 @@ As outras skills e arquivos vêm do DIO Agent original.
 
 Toda análise termina em um bloco padronizado, para que casos diferentes possam ser comparados lado a lado:
 
-```
-**Achado** · **Local** · **Categoria (CWE)** · **MITRE ATT&CK** · **Tríade afetada**
-**Impacto** · **Probabilidade** · **Severidade** · **Como funciona** · **Correção** · **Como validar**
-```
+- **Achado** · **Local** · **Categoria (CWE)** · **MITRE ATT&CK** · **Tríade afetada**
+- **Impacto** · **Probabilidade** · **Severidade** · **Como funciona** · **Correção** · **Como validar**
 
 A severidade sai de uma **matriz impacto × probabilidade** definida em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md). Assim o resultado não depende do "humor" do modelo.
 
@@ -68,9 +68,9 @@ Além da análise de vulnerabilidades, o agente ganhou **três modos de trabalho
 | O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
 | Fonte | `arsenal/` (começa por `red-team/`) | `arsenal/` (começa por `blue-team/` e `logs/`) |
 
-O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra a **abertura do modo** em arte de texto (veja `agent/modes.md`).
+O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra a **abertura do modo** (veja `agent/modes.md`).
 
-Cada modo abre com uma **caixa com o nome e o emoji** (🛡️ 🔴 🔵 🟣 🧪 📚 ❓ 📂 🔄), uma introdução (o que é, como trabalha, exemplos do que pedir) e sugestões numeradas de "por onde começar". Serve para quem está começando e para profissionais ("modo técnico"). Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
+Cada modo abre com uma **caixa com o nome e o emoji** (🛡️ 🔴 🔵 🟣 🧪 📚 ❓ 📂 🔄), uma introdução (o que é, como trabalha, exemplos do que pedir) e sugestões numeradas de "por onde começar". Serve para quem está começando e para profissionais ("modo técnico"). Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) o 🔵 Blue é o "guardião" firme (*"bora defender!"*) e o 🟣 Purple é o "estrategista". É só estilo: as regras de segurança são as mesmas.
 
 📖 **Guia completo de como pedir:** [`docs/como-pedir.md`](docs/como-pedir.md)
 
@@ -82,7 +82,7 @@ Cada modo abre com uma **caixa com o nome e o emoji** (🛡️ 🔴 🔵 🟣 �
 
 No modo Red, o **plano de teste** sempre termina em "como corrigir": o objetivo é descobrir se o sistema está seguro e melhorá-lo.
 
-As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, basta dizer "modo red" ou "modo blue".
+As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, escolha o número no menu (2, 3 ou 4) ou diga "modo red", "modo blue" ou "modo purple".
 
 ## 🔎 Conferir hash no VirusTotal
 
@@ -90,7 +90,7 @@ Na **Triagem**, a opção **🔎 Conferir o hash no VirusTotal** ensina a checar
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`. A opção **7 Não sei** conversa com a pessoa, faz perguntas para estreitar o problema e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: uma caixa com o nome e o emoji, uma explicação do que o modo faz e as opções numeradas de "por onde começar", sempre com **0. 🏠 Voltar ao menu inicial**. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧠 Experiência acumulada (biblioteca de casos)
 
@@ -143,7 +143,7 @@ Todas as respostas vêm em camadas: **uma frase simples → passo a passo → te
 
 ## ▶️ Como rodar
 
-1. Instale um harness. Testei no **Hermes** (terminal e desktop) e no **Claude Code**. Usei o **Hermes** (documentação oficial: https://hermes-agent.nousresearch.com/docs). O Claude Code também funciona.
+1. Instale um harness. Testei no **Hermes** (terminal e desktop; documentação: https://hermes-agent.nousresearch.com/docs) e no **Claude Code** (o `CLAUDE.md` aponta para o `AGENTS.md`, então basta abrir a pasta do projeto).
 2. Baixe este repositório:
    ```bash
    git clone https://github.com/fjschacon/Fjsc_Agent_DIO_CyberS.git
@@ -153,9 +153,9 @@ Todas as respostas vêm em camadas: **uma frase simples → passo a passo → te
    hermes
    ```
    ⚠️ Rode o `hermes` com o terminal **dentro da pasta do projeto**. Em outra pasta, ele não encontra os arquivos.
-4. Prepare o laboratório:
+4. Prepare o laboratório (no Windows use `py`; no Linux/Mac, `python3`):
    ```bash
-   python examples/criar_banco.py
+   py examples/criar_banco.py
    ```
 
 ## 🧪 Roteiro de testes
@@ -183,7 +183,7 @@ Tenho um servidor Ubuntu de laboratório exposto na internet. O que devo fazer p
 ```
 Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
-**Teste 5 (extra) — modos Red e Blue**: `modo blue: apareceram muitas tentativas de login SSH falhas no meu servidor de laboratório. O que faço?`
+**Teste 5 (extra) — demais opções do menu**: Red, Blue, Purple, Triagem, Estudos, Não sei, Retomar e Atualizar. O passo a passo está em [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md), e o resultado de cada um, na seção Evidências.
 
 ## 🖼️ Telas de abertura de cada modo (Claude Code)
 
@@ -218,7 +218,7 @@ Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do qu
 
 Harnesses usados: **Hermes** (terminal e desktop) e **Claude Code**.
 
-Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de testes](docs/roteiro-de-testes.md).
+Os prints dos testes ficam na pasta [`images/`](images/).
 
 ### Parte 1 — Funcionamento e menu
 
@@ -363,6 +363,28 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Retomar](images/12b-retomar-lista-casos.png)
 
+### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
+
+**13a — Abertura do Red Team**, já mostrando quanto material existe no arsenal e a opção 🔄 Atualizar meu material:
+
+![Red abertura](images/13a-red-team-abertura.png)
+
+**13b — Catálogo agrupado por tema** (gerado por `tools/indexar_arsenal.py`), com "✍️ Outra dúvida" e "0. Voltar":
+
+![Catálogo por tema](images/13b-red-team-catalogo-por-tema.png)
+
+**13c — Itens do tema 🔑 Credenciais e força bruta**, cada um com o arquivo de origem:
+
+![Itens](images/13c-red-team-itens-credenciais.png)
+
+**13d — A anotação do estudante sobre o Medusa, organizada:** em uma frase, onde entra no fluxo do ataque e as opções mais usadas, ligadas ao que ele fez no Desafio 1:
+
+![Medusa](images/13d-red-team-anotacao-medusa.png)
+
+**13e — MITRE (T1110), 🔵 como a defesa detecta e bloqueia, lembrete ético, pergunta de fixação e próximas ações:**
+
+![MITRE e defesa](images/13e-red-team-mitre-defesa.png)
+
 ### Parte 11 — 🔎 Conferir hash no VirusTotal (validação sem enviar o arquivo)
 
 **14a — Os 3 hashes das amostras e o passo a passo** (aba Search, nunca Upload):
@@ -392,29 +414,6 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 **16a — "Acho que meu computador está estranho"**: o agente indica o modo certo (Blue Team, e Triagem se aparecer um arquivo), oferece sintomas para escolher e avisa para **não rodar nem apagar nada ainda**:
 
 ![Não sei](images/16a-nao-sei-orientacao.png)
-
-### Parte 10 — 🔴 Red Team consultando o material do estudante (catálogo)
-
-**13a — Abertura do Red Team**, já mostrando quanto material existe no arsenal e a opção 🔄 Atualizar meu material:
-
-![Red abertura](images/13a-red-team-abertura.png)
-
-**13b — Catálogo agrupado por tema** (gerado por `tools/indexar_arsenal.py`), com "✍️ Outra dúvida" e "0. Voltar":
-
-![Catálogo por tema](images/13b-red-team-catalogo-por-tema.png)
-
-**13c — Itens do tema 🔑 Credenciais e força bruta**, cada um com o arquivo de origem:
-
-![Itens](images/13c-red-team-itens-credenciais.png)
-
-**13d — A anotação do estudante sobre o Medusa, organizada:** em uma frase, onde entra no fluxo do ataque e as opções mais usadas, ligadas ao que ele fez no Desafio 1:
-
-![Medusa](images/13d-red-team-anotacao-medusa.png)
-
-**13e — MITRE (T1110), 🔵 como a defesa detecta e bloqueia, lembrete ético, pergunta de fixação e próximas ações:**
-
-![MITRE e defesa](images/13e-red-team-mitre-defesa.png)
-
 
 ## 🔐 Cuidados de segurança
 

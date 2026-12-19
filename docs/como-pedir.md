@@ -61,6 +61,7 @@ Diga `oi` e o agente mostra o menu. Escolha pelo número ou pelo nome: `1 analis
 | Varrer uma pasta | `analise a pasta quarentena/ e me diga se tem algo malicioso` |
 | Entender um arquivo | `o arquivo quarentena/suspeito.py.txt é malicioso? para que serve?` |
 | Linha a linha | `explique linha a linha o que esse código faz` |
+| Conferir o hash no VirusTotal | `conferir hashes` |
 
 ## 📚 Meu material (catálogo)
 

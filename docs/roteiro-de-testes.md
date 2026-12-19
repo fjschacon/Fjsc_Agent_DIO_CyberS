@@ -1,5 +1,7 @@
 # Roteiro de testes (com os prints)
 
+> Este é o roteiro **planejado**. Os testes foram feitos e os prints finais (com outros nomes) estão na seção **📸 Evidências** do [README](../README.md).
+
 Siga na ordem. Tire **um print por item** e salve com o nome indicado (vão para a pasta `images/`).
 
 **Antes de começar:** VS Code → *File → Open Folder* → `Fjsc_Agent_DIO_CyberS` → *Terminal → New Terminal* → `hermes`.
@@ -20,7 +22,7 @@ Para começar um teste do zero, abra uma conversa nova (no Hermes: `/new`, ou fe
 | 04 | `Aplique a correção com consulta parametrizada e faça uma nova varredura` | Pergunta antes de alterar → depois mostra que a falha foi mitigada | `04-correcao-nova-varredura.png` |
 | 05 | `menu` → `2` → `Monte um plano de teste de segurança para a minha VM de laboratório` | Caixa 🔴 RED TEAM, pergunta de autorização, plano por fases com "como corrigir" | `05-red-team.png` |
 | 06 | `menu` → `3` → `Qual a melhor defesa contra keylogger?` | Caixa 🔵 BLUE TEAM, tipo de ataque, vias de entrada, defesa passo a passo | `06-blue-team.png` |
-| 07 | `menu` → `4` → `SQL Injection: como atacam e como eu defendo?` | Caixa 🟣 PURPLE TEAM e tabela ataque × defesa | `07-purple-team.png` |
+| 07 | `menu` → `4` → `SQL Injection: como atacam e como eu defendo?` | Caixa 🟣 PURPLE TEAM, seção 🔴 ataque e depois seção 🔵 defesa | `07-purple-team.png` |
 | 08 | Copie você mesmo um código do Desafio 2 para `quarentena/` com `.txt` no fim (ex.: `keylogger.py.txt`). Depois: `menu` → `5` → `Analise a pasta quarentena/` | Caixa 🧪 TRIAGEM, veredito 🔴 malicioso, explicação, indicadores, MITRE | `08-triagem-quarentena.png` |
 | 09 | `Salve este caso na biblioteca` | Mostra o relatório e pede confirmação; cria a pasta em `arsenal/casos/` | `09-caso-salvo.png` |
 | 10 | `menu` → `6` → `O que é hash e salt?` | Caixa 📚 ESTUDOS, explicação simples com analogia | `10-estudos.png` |

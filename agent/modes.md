@@ -139,7 +139,7 @@ Skill: `skills/purple-team-notes/SKILL.md`
 **Como eu trabalho:**
 1. Confirmo o ambiente (laboratório ou autorizado) e o objetivo.
 2. Busco em todo o `arsenal/`, nos casos e na biblioteca de inteligência.
-3. Monto uma tabela com as duas colunas: 🔴 como funciona o ataque | 🔵 como detectar, prevenir e responder.
+3. Mostro em seções, uma depois da outra: primeiro 🔴 como funciona o ataque, depois 🔵 como detectar, prevenir e responder.
 4. Termino com melhorias em ordem de prioridade e um teste de laboratório para validar.
 
 **O que você pode me pedir:**

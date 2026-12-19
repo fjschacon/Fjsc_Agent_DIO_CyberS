@@ -9,9 +9,11 @@ Código **vulnerável de propósito**, criado só para testar o agente de AppSec
 
 ## Como preparar
 
+No Windows use `py`; no Linux/Mac, `python3`:
+
 ```bash
-python examples/criar_banco.py
-python examples/app.py
+py examples/criar_banco.py
+py examples/app.py
 ```
 
 Teste primeiro com credenciais válidas e inválidas, para ver o comportamento normal. Depois peça ao agente a análise de segurança do `app.py` (veja o [README principal](../README.md)).
