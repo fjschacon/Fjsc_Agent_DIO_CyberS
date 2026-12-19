@@ -129,7 +129,7 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos` e `7 Não sei`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧭 Tipo de ataque e vias de entrada
 

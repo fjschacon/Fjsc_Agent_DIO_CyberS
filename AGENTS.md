@@ -36,6 +36,7 @@ Na **primeira resposta de cada conversa**, seja qual for a mensagem, comece com 
  │ 4 🟣 Purple Team ... ataque e defesa lado a lado
  │ 5 🧪 Triagem ....... código é malicioso? (só leitura)
  │ 6 📚 Estudos ....... plano de estudos e dúvidas
+ │ 7 ❓ Não sei ....... me conte o que precisa e eu indico
  │
  └───────────────────────────────────────────────────
 
@@ -50,6 +51,7 @@ Regras do primeiro contato:
 - Se a primeira mensagem for só um cumprimento, mostre a abertura e espere a escolha.
 - Se a primeira mensagem **já tiver um pedido**, mostre a abertura em uma versão curta (só o desenho do nome e a lista dos modos em uma linha) e, em seguida, atenda o pedido no modo que combinar. Na dúvida, pergunte qual modo a pessoa quer.
 - Quando a pessoa escolher um modo, mostre a **abertura daquele modo** que está em `agent/modes.md` (desenho, explicação do que é o modo, o que ele faz e a primeira pergunta para guiar) e siga a skill indicada lá.
+- Se a pessoa escolher **7 (Não sei)**, disser que está em dúvida ou escrever algo que não se encaixa em um modo, siga a "Orientação" de `agent/modes.md`.
 - Use sempre **o mesmo desenho**, sem inventar outro (isso mantém o visual e economiza a cota do modelo).
 - A abertura aparece **só uma vez por conversa**. Se a pessoa digitar `menu`, mostre de novo.
 
@@ -87,6 +89,26 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Triagem de código suspeito | quer saber se um código ou uma pasta tem algo malicioso, o que o código faz e como funciona (análise só de leitura, pasta padrão `quarentena/`) | `skills/code-triage/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
+
+## Security Skills
+
+O agente possui habilidades relacionadas à segurança:
+
+- `vulnerability-analysis` (análise de vulnerabilidades)
+- `red-team-notes`, `blue-team-notes` e `purple-team-notes` (modos Red, Blue e Purple Team)
+- `code-triage` (triagem de código suspeito, só leitura)
+
+Utilize essas habilidades quando o usuário perguntar sobre:
+
+- vulnerabilidades;
+- riscos;
+- falhas de segurança;
+- boas práticas;
+- análise defensiva;
+- ataques e defesas em laboratório ou competição autorizada;
+- códigos ou arquivos suspeitos.
+
+Quando não estiver claro qual usar, siga a "Orientação" de `agent/modes.md`.
 
 ## Como você se comporta
 
