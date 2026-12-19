@@ -127,6 +127,18 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 **Teste 5 (extra) — modos Red e Blue**: `modo blue: apareceram muitas tentativas de login SSH falhas no meu servidor de laboratório. O que faço?`
 
+## 🖼️ Telas de abertura de cada modo (Claude Code)
+
+Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do que pedir e "Por onde quer começar?", sempre com a opção **0. 🏠 Voltar ao menu inicial**.
+
+| | |
+|---|---|
+| **Menu principal** ![Menu](images/modos/00-menu-principal.png) | **🛡️ Analisar** ![Analisar](images/modos/01-analisar.png) |
+| **🔴 Red Team** ![Red](images/modos/02-red-team.png) | **🔵 Blue Team** ![Blue](images/modos/03-blue-team.png) |
+| **🟣 Purple Team** ![Purple](images/modos/04-purple-team.png) | **🧪 Triagem** ![Triagem](images/modos/05-triagem.png) |
+| **📚 Estudos** ![Estudos](images/modos/06-estudos.png) | **❓ Orientação** ![Orientação](images/modos/07-orientacao.png) |
+| **📂 Retomar** ![Retomar](images/modos/08-retomar.png) | **🔄 Atualizar** ![Atualizar](images/modos/09-atualizar.png) |
+
 ## 📸 Evidências
 
 Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de testes](docs/roteiro-de-testes.md).
