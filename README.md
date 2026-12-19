@@ -68,7 +68,7 @@ Além da análise de vulnerabilidades, o agente ganhou **três modos de trabalho
 
 O 🟣 **Purple Team** junta os dois: para a mesma técnica, mostra o ataque e a defesa lado a lado e termina com as melhorias. Ao entrar em um modo, o agente mostra a **abertura do modo** em arte de texto (veja `agent/modes.md`).
 
-Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
+Cada modo abre com um **ícone pontilhado** e uma **bolinha de cor** (🛡️ 🔴 🔵 🟣 🧪 📚 ❓ 📂 🔄), uma explicação simples do que faz e uma pergunta para guiar. Serve para quem está começando e para profissionais ("modo técnico"). Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
 
 📖 **Guia completo de como pedir:** [`docs/como-pedir.md`](docs/como-pedir.md)
 
@@ -132,7 +132,7 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei` e `8 Retomar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧠 Experiência acumulada (biblioteca de casos)
 

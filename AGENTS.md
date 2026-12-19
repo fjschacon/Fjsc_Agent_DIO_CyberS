@@ -38,6 +38,7 @@ Na **primeira resposta de cada conversa**, seja qual for a mensagem, comece com 
  │ 6 📚 Estudos ....... plano de estudos e dúvidas
  │ 7 ❓ Não sei ....... me conte o que precisa e eu indico
  │ 8 📂 Retomar ....... continuar um trabalho salvo
+ │ 9 🔄 Atualizar ..... CVEs e ataques mais recentes
  │
  └───────────────────────────────────────────────────
 
@@ -54,6 +55,7 @@ Regras do primeiro contato:
 - Quando a pessoa escolher um modo, mostre a **abertura daquele modo** que está em `agent/modes.md` (desenho, explicação do que é o modo, o que ele faz e a primeira pergunta para guiar) e siga a skill indicada lá.
 - Se a pessoa escolher **7 (Não sei)**, disser que está em dúvida ou escrever algo que não se encaixa em um modo, siga a "Orientação" de `agent/modes.md`.
 - Depois da abertura, se houver trabalhos em andamento em `arsenal/casos/` (`progresso.md` com status 🟡 ou ⏸️), liste-os e pergunte se a pessoa quer retomar. A opção **8 (Retomar)** faz o mesmo a qualquer momento (veja `skills/case-library/SKILL.md`).
+- Ainda no primeiro contato, confira a data em `arsenal/inteligencia/estado.json`. Se não existir ou tiver **mais de 7 dias**, avise em uma linha: *"🔄 Sua biblioteca de ameaças está desatualizada (última: <data>). Quer atualizar? Opção 9."*
 - Use sempre **o mesmo desenho**, sem inventar outro (isso mantém o visual e economiza a cota do modelo).
 - A abertura aparece **só uma vez por conversa**. Se a pessoa digitar `menu`, mostre de novo.
 
