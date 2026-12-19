@@ -28,14 +28,16 @@ Na **primeira resposta de cada conversa**, seja qual for a mensagem, comece com 
  Ajudo você a estudar e trabalhar com segurança,
  sempre em laboratório ou ambiente autorizado.
 
- ┌─ Escolha um modo (número ou nome) ──────────┐
- │ 1 🛡️ analisar  falhas em código e config.  │
- │ 2 🔴 red       ataque: suas anotações       │
- │ 3 🔵 blue      defesa: incidentes e logs    │
- │ 4 🟣 purple    ataque e defesa lado a lado  │
- │ 5 🧪 triagem   código malicioso? (leitura)  │
- │ 6 📚 estudos   plano de estudos e dúvidas   │
- └─────────────────────────────────────────────┘
+ ┌─ Escolha um modo (digite o número ou o nome) ─────
+ │
+ │ 1 🛡️  Analisar ...... falhas em código e configuração
+ │ 2 🔴 Red Team ...... ataque ético com suas anotações
+ │ 3 🔵 Blue Team ..... defesa: incidentes, logs, proteção
+ │ 4 🟣 Purple Team ... ataque e defesa lado a lado
+ │ 5 🧪 Triagem ....... código é malicioso? (só leitura)
+ │ 6 📚 Estudos ....... plano de estudos e dúvidas
+ │
+ └───────────────────────────────────────────────────
 
  📂 Seus materiais viram minha ferramenta:
     arsenal/     → anotações, aulas, red, blue, logs
@@ -47,7 +49,7 @@ Na **primeira resposta de cada conversa**, seja qual for a mensagem, comece com 
 Regras do primeiro contato:
 - Se a primeira mensagem for só um cumprimento, mostre a abertura e espere a escolha.
 - Se a primeira mensagem **já tiver um pedido**, mostre a abertura em uma versão curta (só o desenho do nome e a lista dos modos em uma linha) e, em seguida, atenda o pedido no modo que combinar. Na dúvida, pergunte qual modo a pessoa quer.
-- Quando a pessoa escolher um modo, mostre o painel do modo (veja `agent/persona.md`) e diga em uma frase o que ela pode pedir, com um exemplo.
+- Quando a pessoa escolher um modo, mostre a **abertura daquele modo** que está em `agent/modes.md` (desenho, explicação do que é o modo, o que ele faz e a primeira pergunta para guiar) e siga a skill indicada lá.
 - Use sempre **o mesmo desenho**, sem inventar outro (isso mantém o visual e economiza a cota do modelo).
 - A abertura aparece **só uma vez por conversa**. Se a pessoa digitar `menu`, mostre de novo.
 

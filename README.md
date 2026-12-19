@@ -26,6 +26,7 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`skills/vulnerability-analysis/SKILL.md`](skills/vulnerability-analysis/SKILL.md) | **Criado** | Roteiro que o agente segue: regras defensivas, 9 etapas e o formato padrão do resultado. |
 | [`skills/vulnerability-analysis/README.md`](skills/vulnerability-analysis/README.md) | **Criado** | Explica a skill para pessoas. |
 | [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md) | **Criado** | Vulnerabilidade, ameaça, risco, tríade CIA, matriz de severidade e boas práticas. |
+| [`agent/modes.md`](agent/modes.md) | **Criado** | Abertura de cada modo: desenho, explicação e perguntas que guiam. |
 | [`agent/persona.md`](agent/persona.md) | **Alterado** | Modo especialista em AppSec e os dois modos de atuação: 🔴 Red Team e 🔵 Blue Team. |
 | [`AGENTS.md`](AGENTS.md) | **Alterado** | Linha da skill na tabela, o novo arquivo de conhecimento e um limite de segurança. |
 | [`skills/red-team-notes/SKILL.md`](skills/red-team-notes/SKILL.md) | **Criado** | Modo Red Team: consulta e organiza as anotações de ataque. |
@@ -128,7 +129,7 @@ Os prints dos testes ficam na pasta [`images/`](images/).
 
 ## 👋 Abertura com menu
 
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente entra no modo certo. Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧭 Tipo de ataque e vias de entrada
 
