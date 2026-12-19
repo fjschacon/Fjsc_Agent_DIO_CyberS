@@ -19,8 +19,8 @@ O agente não aprende sozinho entre conversas: ele **lembra pelo que está escri
 2. **Anonimize sempre.** Nunca grave nome de empresa ou cliente, nomes de pessoas, e-mails, IPs públicos reais, domínios reais, usuários ou senhas. Troque por rótulos: `Cliente-A`, `servidor-web-1`, `IP-externo-1`, `usuario-x`.
 3. **Sem segredos.** Nenhuma senha, chave, token ou hash de senha real no relatório.
 4. **Amostra guardada como evidência, fora do relatório.** O código malicioso encontrado **não vai colado dentro do relatório** (o relatório pode ser compartilhado e o antivírus pode apagá-lo). Em vez disso, com o "sim" do estudante:
-   - guarde uma **cópia da amostra** na pasta do **tipo de ameaça** em `quarentena/<tipo>/` (ex.: `quarentena/keylogger/`, `quarentena/ransomware/`), com `.txt` no fim do nome (ex.: `github.pyw.txt`), para não ser executada. Se a pasta do tipo não existir, crie-a (com o "sim");
-   - atualize o `analise.md` daquela pasta (veja `skills/code-triage/SKILL.md`);
+   - guarde uma **cópia da amostra** em `quarentena/<tipo>/variante-NN-<diferença>/`, com `.txt` no fim do nome (ex.: `github.pyw.txt`), para não ser executada. Se for a mesma amostra de uma variante já existente (mesmo hash), não duplique: registre a ocorrência nela (veja `skills/code-triage/SKILL.md`);
+   - atualize o `analise.md` da variante e o `README.md` do tipo;
    - calcule e anote o **hash SHA-256** da amostra (a "impressão digital" do arquivo);
    - no relatório, registre **onde a amostra foi encontrada**, onde a cópia está guardada, o hash e **trechos curtos explicados** (as linhas que mostram o comportamento malicioso).
    - Nunca melhore, complete ou "conserte" a amostra.
@@ -54,7 +54,7 @@ arsenal/casos/AAAA-MM-DD-<tipo>-<resumo>/
 ├── progresso.md      ← onde paramos e o que falta (atualizado a cada etapa)
 ├── relatorio.md      ← relatório interno completo (modelo abaixo)
 └── relatorio-cliente.md   ← opcional, sem código
-quarentena/<tipo-de-ameaça>/                    ← amostras preservadas (.txt) + analise.md
+quarentena/<tipo>/variante-NN-<diferença>/       ← amostra preservada (.txt) + analise.md
 ```
 
 Ao abrir a pasta do trabalho, o estudante autoriza o agente a **atualizar o `progresso.md` daquele trabalho** ao fim de cada etapa, sem perguntar toda vez. Qualquer outro arquivo continua seguindo a regra "sugira antes de alterar".
@@ -118,7 +118,7 @@ Modelo:
 
 ## Evidências
 - **Arquivo encontrado:** <caminho original, ex.: pasta de inicialização do usuário> — <nome do arquivo>
-- **Cópia preservada em:** quarentena/<tipo>/<arquivo>.txt (explicação em quarentena/<tipo>/analise.md)
+- **Cópia preservada em:** quarentena/<tipo>/variante-NN-<diferença>/<arquivo>.txt (explicação no analise.md da mesma pasta)
 - **SHA-256:** <hash>
 - **Trechos que mostram o comportamento:** <poucas linhas, cada uma com explicação>
 

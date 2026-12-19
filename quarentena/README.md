@@ -9,22 +9,29 @@ Coloque aqui códigos **suspeitos** que você quer que o agente analise com a sk
 - Para scripts, acrescente `.txt` no fim do nome (ex.: `suspeito.py.txt`). Assim nem você nem o Windows executam por engano.
 - O antivírus pode apagar o arquivo: isso é ele fazendo o trabalho dele. Não desative o antivírus do computador do trabalho.
 
-## Organização: uma pasta por tipo de ameaça
+## Organização: tipo de ameaça → variantes
 
 ```
 quarentena/
 ├── keylogger/
-│   ├── keylogger.py.txt     ← amostras, sempre com .txt no fim
-│   └── analise.md           ← o que é, como funciona, linha a linha, como se defender
-├── ransomware/
-│   ├── ransoware.py.txt
-│   └── analise.md
-└── <outro-tipo>/
+│   ├── README.md                        ← visão geral do tipo + tabela comparando as variantes
+│   ├── variante-01-captura-local/
+│   │   ├── keylogger.py.txt             ← amostra (sempre .txt)
+│   │   └── analise.md                   ← linha a linha, defesa específica
+│   └── variante-02-envio-por-email/
+│       ├── keylogger_email.py.txt
+│       └── analise.md                   ← destaca o que ela faz A MAIS que as outras
+└── ransomware/
+    ├── README.md
+    └── variante-01-criptografia-local/
+        ├── ransoware.py.txt
+        └── analise.md
 ```
 
-- Cada amostra nova vai para a pasta do **tipo** dela (keylogger, ransomware, trojan, phishing…). Se o tipo ainda não existir, o agente cria a pasta, com o seu "sim".
-- O `analise.md` de cada pasta é o **arquivo de consulta** daquele tipo: o agente atualiza a cada nova amostra analisada (com hash, data e explicação linha a linha).
-- O relatório de cada **trabalho** (cliente, data, o que foi feito, progresso) fica em `arsenal/casos/` e aponta para cá.
+- **Uma pasta por tipo** (keylogger, ransomware, trojan, phishing…), sem repetir pastas.
+- **Uma subpasta por variante** (`variante-NN-<o-que-a-diferencia>`): cada código diferente que aparecer vira uma variante nova.
+- O `README.md` do tipo resume todas as variantes numa tabela e diz **o que muda de uma para outra** e **qual defesa cobre cada diferença**.
+- O relatório de cada **trabalho** (cliente, data, progresso) fica em `arsenal/casos/` e aponta para a variante.
 
 ## Como pedir
 

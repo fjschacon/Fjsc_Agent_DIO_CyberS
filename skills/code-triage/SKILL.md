@@ -37,30 +37,59 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
 7. **Tipo e vias de entrada:** diga a categoria do ataque e por onde esse código costuma chegar à máquina (ex.: anexo baixado, força bruta, pendrive), usando as tabelas de `agent/knowledge/security-basics.md`.
 8. **Veredito e próximos passos defensivos.**
 
-## Organização da quarentena e o `analise.md`
+## Organização da quarentena: tipo → variantes
 
-As amostras ficam em **uma pasta por tipo de ameaça**: `quarentena/keylogger/`, `quarentena/ransomware/` etc. Se o estudante deixar um arquivo solto na raiz de `quarentena/`, depois da triagem **sugira** movê-lo para a pasta do tipo identificado (com `.txt` no fim do nome), e só faça com o "sim".
+As amostras ficam em `quarentena/<tipo>/variante-NN-<diferença>/` (ex.: `quarentena/keylogger/variante-02-envio-por-email/`). Arquivos sempre com `.txt` no fim.
 
-Depois de cada triagem confirmada, ofereça criar ou atualizar o `quarentena/<tipo>/analise.md`:
+**Ao analisar uma amostra nova** (tudo com o "sim" do estudante antes de criar ou mover):
+1. Identifique o **tipo** (keylogger, ransomware…). Se a pasta do tipo não existir, proponha criar.
+2. **Compare com as variantes que já existem** naquele tipo (leia os `analise.md` e os `.txt`; compare o hash SHA-256):
+   - **Hash igual:** é a mesma amostra → não crie nada novo; diga qual variante é e registre a nova ocorrência no `analise.md` dela.
+   - **Código parecido, com diferenças:** é uma **variante nova** → crie `variante-NN-<o que muda>/` e, no `analise.md`, destaque **o que ela faz a mais ou de diferente** (linha a linha) e **a defesa para essa diferença**.
+   - **Nada parecido:** variante 01 de um tipo novo.
+3. Atualize o `README.md` do tipo com a tabela de variantes.
+
+**Modelo do `README.md` do tipo:**
 
 ```
-# <Tipo de ameaça> — análise das amostras
+# <Tipo de ameaça>
 
 ## O que é (em palavras simples)
 ## Como chega à máquina (vias de entrada)
 ## Técnicas MITRE ATT&CK
-## Como se defender e detectar
+## Defesa geral (vale para todas as variantes)
 
-## Amostras analisadas
-### <arquivo>.txt
-- **Analisado em:** AAAA-MM-DD · **SHA-256:** <hash> · **Veredito:** 🔴 / 🟡 / 🟢
-- **Origem:** <laboratório / trabalho em arsenal/casos/<pasta>>
-- **O que faz (resumo):** …
-| Linha(s) | O que faz | Por que é perigoso |
-|----------|-----------|--------------------|
+## Variantes conhecidas
+| Variante | O que faz | O que tem de diferente | Defesa específica | Visto em |
+|----------|-----------|------------------------|-------------------|----------|
+| 01 — captura local | grava as teclas num arquivo | — (modelo base) | antivírus, bloquear .pyw | 2026-12-19 |
+| 02 — envio por e-mail | igual à 01 + envia o arquivo a cada 60 s | **exfiltração por SMTP** | bloquear saída SMTP (porta 587/465), monitorar tráfego | 2026-12-19 |
 ```
 
-O `analise.md` explica e aponta linhas; ele **não** copia o código inteiro da amostra (o código fica no próprio `.txt`).
+**Modelo do `analise.md` da variante:**
+
+```
+# <Tipo> — variante NN: <nome curto>
+
+- **Arquivo:** <nome>.txt · **SHA-256:** <hash> · **Analisado em:** AAAA-MM-DD
+- **Veredito:** 🔴 / 🟡 / 🟢 · **Origem:** <laboratório / arsenal/casos/<pasta>>
+- **Parecida com:** <variante base> · **Diferença principal:** <resumo>
+
+## O que faz (em palavras simples)
+
+## Linha a linha
+| Linha(s) | O que faz | Por que é perigoso |
+|----------|-----------|--------------------|
+
+## O que esta variante faz A MAIS (comparada à <variante base>)
+| Linha(s) | Comportamento novo | Defesa específica |
+|----------|--------------------|-------------------|
+
+## Como detectar e como bloquear
+## Ocorrências (onde já apareceu)
+```
+
+O `analise.md` explica e aponta linhas; ele **não** copia o código inteiro (o código fica no próprio `.txt`).
 
 ## Formato da resposta
 
