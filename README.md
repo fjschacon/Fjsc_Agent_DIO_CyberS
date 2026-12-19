@@ -200,21 +200,21 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Purple abertura](images/08a-purple-team-abertura.png)
 
-**08b — Caminho da busca e confirmação do ambiente antes de responder** (o agente avisa que não há anotações do estudante sobre o tema):
+**08b — Caminho da busca:** nenhum caso anterior, nenhuma anotação do estudante sobre o tema, e **5 CVEs reais de SQL Injection no CISA KEV** (biblioteca local). Ele percebe que o `app.py` já foi corrigido e compara o antes (commit) com o depois (disco):
 
-![Purple busca](images/08b-purple-busca-e-ambiente.png)
+![Purple busca](images/08b-purple-busca.png)
 
-**08c — Compara a versão antiga (vulnerável) com a corrigida**, com tipo de ataque, MITRE e severidade:
+**08c — 🔴 Lado do ataque**, com exemplo didático no laboratório e os sinais que o ataque deixa:
 
-![Purple antes e depois](images/08c-purple-antes-e-depois.png)
+![Lado do ataque](images/08c-purple-lado-do-ataque.png)
 
-**08d — Tabela 🔴 ataque × 🔵 defesa:**
+**08d — 🔵 Lado da defesa** (prevenir, detectar, responder) e **melhorias prioritárias**:
 
-![Ataque x defesa](images/08d-purple-ataque-x-defesa.png)
+![Lado da defesa](images/08d-purple-lado-da-defesa.png)
 
-**08e — Melhorias prioritárias, como validar, termos explicados e próximas ações:**
+**08e — Como validar no laboratório** (sem executar nada sozinho), termos explicados e próximas ações:
 
-![Melhorias](images/08e-purple-melhorias.png)
+![Validar](images/08e-purple-validar-e-proximas-acoes.png)
 
 
 ## 👋 Abertura com menu
