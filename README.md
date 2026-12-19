@@ -168,6 +168,30 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Resumo](images/03e-resumo-e-proximas-acoes.png)
 
+> Os testes seguintes foram feitos no **Hermes Desktop**, com a mesma pasta do projeto como pasta de trabalho (aparece no rodapé: `Fjsc_Agent_DIO_CyberS`). É o mesmo agente: funciona no terminal e no aplicativo.
+
+**04 — Correção aplicada** (opção 1): consulta parametrizada, hash com salt e senha oculta, com verificação de sintaxe:
+
+![Correção aplicada](images/04-correcao-aplicada-desktop.jpg)
+
+### Parte 3 — Cenário real: servidor Ubuntu exposto na internet
+
+**05 — Perguntas de contexto ANTES de qualquer comando** (o comportamento principal pedido no desafio):
+
+![Perguntas de contexto](images/05-ubuntu-perguntas-de-contexto.jpg)
+
+**06 — Raciocínio guiado depois das respostas:** "o que já sabemos", "o que ainda precisamos descobrir" e as primeiras verificações defensivas, **sem passar comandos ainda**:
+
+![O que sabemos](images/06a-ubuntu-o-que-sabemos.jpg)
+![Verificações defensivas](images/06b-ubuntu-verificacoes-defensivas.jpg)
+
+### Parte 4 — Modo 🔵 Blue Team
+
+**07 — Defesa contra keylogger:** o agente busca nos casos e no **arsenal do estudante** (relatório do Desafio 2 e guia Blue Team), cita o MITRE (T1056.001) e termina com as próximas ações:
+
+![Blue Team](images/07a-blue-team-keylogger.jpg)
+![Blue Team próximas ações](images/07b-blue-team-proximas-acoes.jpg)
+
 
 ## 👋 Abertura com menu
 
