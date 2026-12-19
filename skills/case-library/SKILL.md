@@ -133,6 +133,17 @@ Modelo:
 ## Técnicas MITRE ATT&CK
 - <ID — nome>
 
+## Validação (falso positivo descartado?)
+| Verificação | Resultado |
+|-------------|-----------|
+| Local do arquivo | |
+| Assinatura digital | |
+| Hash em fontes oficiais (VirusTotal etc.) | |
+| É ferramenta legítima do sistema? (LOLBAS/GTFOBins) | |
+| Origem e data | |
+| Comportamento no código | |
+**Conclusão:** <malicioso confirmado / dúvida / legítimo> · **Confirmado por:** <estudante/profissional>
+
 ## Como foi resolvido (Blue Team)
 1. Contenção: …
 2. Correção: …
@@ -148,6 +159,11 @@ Modelo:
 
 ## Para estudo
 - <conceitos que este caso ensina e onde aprofundar>
+
+## Como entrou e como evitar que aconteça de novo
+- **Via de entrada provável:** <ex.: anexo aceito por engenharia social>
+- **Orientação ao usuário:** <o que explicar>
+- **Medidas técnicas:** <bloqueio de tipo de arquivo, antivírus/EDR, conta sem admin, filtro de saída…>
 
 ## Lições aprendidas
 - <o que fazer diferente da próxima vez>

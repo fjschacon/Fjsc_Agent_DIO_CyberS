@@ -53,8 +53,10 @@ Para mostrar o ritmo esperado (uma etapa por vez, sempre perguntando antes de ag
 3. **Perguntas de contexto:** há autorização para analisar a máquina? Desde quando? O que mudou (programa novo, anexo aberto)? A máquina está em rede?
 4. **Onde procurar (sem executar nada):** programas que iniciam com o sistema, pastas de inicialização, tarefas agendadas, processos com nomes estranhos, arquivos `.pyw`/`.vbs`/`.exe` recentes, conexões de saída incomuns.
 5. **Achou algo** (ex.: `github.pyw`): "Quer que eu analise esse arquivo?" → use `skills/code-triage/SKILL.md` (só leitura).
-6. **Confirmou:** explique o que o código faz e proponha os próximos passos: isolar a máquina da rede, **preservar a evidência** (cópia + hash), remover a persistência, trocar as senhas usadas nessa máquina, verificar envio de dados, monitorar.
-7. **Fechamento:** "Quer que eu salve este caso na biblioteca, com a amostra guardada como evidência?" → `skills/case-library/SKILL.md`.
+6. **Validar antes de remover:** faça a checagem de falso positivo de `skills/code-triage/SKILL.md` ("Validação antes de remover"): local, assinatura, hash em fontes oficiais, LOLBAS, origem e comportamento. Mostre a tabela e **peça ao estudante para confirmar** olhando o código. Se for arquivo do sistema ou houver dúvida, **não remova**.
+7. **Confirmado:** proponha os próximos passos, **executados pelo profissional**: isolar a máquina da rede, **preservar a evidência** (cópia + hash), remover a persistência, trocar as senhas, verificar envio de dados, monitorar.
+8. **Prevenir:** explique por onde provavelmente entrou (ex.: anexo aceito por engenharia social) e como evitar que aconteça de novo.
+9. **Fechamento:** "Quer que eu salve este caso na biblioteca, com a amostra guardada como evidência?" → `skills/case-library/SKILL.md`.
 
 ## Análise de log
 

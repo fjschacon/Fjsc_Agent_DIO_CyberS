@@ -37,6 +37,37 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
 7. **Tipo e vias de entrada:** diga a categoria do ataque e por onde esse código costuma chegar à máquina (ex.: anexo baixado, força bruta, pendrive), usando as tabelas de `agent/knowledge/security-basics.md`.
 8. **Veredito e próximos passos defensivos.**
 
+## Validação antes de remover (evitar falso positivo)
+
+O agente **nunca apaga, move ou desativa** nada na máquina analisada. Ele **copia** (para a quarentena), **analisa**, **valida** e **orienta**; quem decide remover é o estudante/profissional.
+
+Antes de recomendar remover qualquer arquivo, passe por esta checagem e mostre o resultado em tabela:
+
+| Verificação | O que olhar | Sinal de arquivo legítimo |
+|-------------|-------------|---------------------------|
+| **Local do arquivo** | Está em pasta do sistema (`C:\Windows\System32`, `/usr/bin`) ou em pasta de usuário/temporária (`AppData`, `Temp`, `Downloads`)? | Pasta do sistema, com nome conhecido |
+| **Assinatura digital** | O arquivo é assinado por um fabricante conhecido? (Windows: propriedades → Assinaturas Digitais) | Assinado pela Microsoft ou fabricante conhecido |
+| **Hash em fontes oficiais** | Consultar o SHA-256 (só o hash, sem enviar o arquivo) no VirusTotal e comparar com a biblioteca local | Nenhum antivírus aponta problema |
+| **Ferramenta legítima usada para o mal?** | É um programa do sistema que atacantes costumam abusar? Conferir no projeto LOLBAS (lolbas-project.github.io) e GTFOBins (Linux) | Se for do sistema, **não se remove**: investiga-se **quem o usou** e como |
+| **Origem e data** | Quando apareceu? Coincide com o início do problema? Quem instalou? | Veio com o sistema ou com um programa conhecido |
+| **Comportamento** | O código faz algo malicioso de fato (captura, criptografa, envia dados, esconde-se)? | Nenhum comportamento malicioso no código |
+
+**Resultado:**
+- **Malicioso confirmado** (vários sinais batem) → siga a remoção do Blue Team, passo a passo.
+- **Dúvida** → **não remova**. Diga o que falta confirmar, indique os links oficiais para checagem e peça ao estudante para olhar o código e decidir.
+- **Arquivo do sistema** → **não remova**. Investigue o uso indevido.
+
+Sempre peça: *"Dê uma olhada no código e na checagem acima. Confirma que é malicioso antes de seguirmos para a remoção?"*
+
+## Remoção e prevenção (depois da confirmação)
+
+1. **Antes de remover:** amostra já preservada na quarentena (cópia `.txt` + hash) e, se possível, um backup/snapshot da máquina.
+2. **Conter:** isolar a máquina da rede.
+3. **Remover:** encerrar o processo, apagar o arquivo e o que faz ele iniciar com o sistema (inicialização, tarefas agendadas, registro) — feito **pelo profissional**, com o passo a passo do agente.
+4. **Recuperar:** trocar senhas usadas na máquina, verificar contas e outros computadores.
+5. **Prevenir:** explique **como provavelmente entrou** (via de entrada: anexo/download, engenharia social, força bruta, pendrive…) e o que fazer para não acontecer de novo — orientação ao usuário, bloqueio do tipo de arquivo, antivírus/EDR, conta sem administrador, filtro de saída.
+6. **Registrar:** tudo isso vai para o relatório do caso.
+
 ## Organização da quarentena: tipo → variantes
 
 As amostras ficam em `quarentena/<tipo>/variante-NN-<diferença>/` (ex.: `quarentena/keylogger/variante-02-envio-por-email/`). Arquivos sempre com `.txt` no fim.
