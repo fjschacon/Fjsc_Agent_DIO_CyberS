@@ -2,6 +2,10 @@
 
 Guia rápido de frases para usar no Hermes (ou em outro harness). Não precisa decorar: o agente entende pedidos em linguagem normal. Estas frases só deixam mais fácil para ele acertar a skill de primeira.
 
+## Começando
+
+Diga `oi` e o agente mostra o menu. Escolha pelo número ou pelo nome: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. Para ver o menu de novo, digite `menu`.
+
 ## Como o agente escolhe a skill
 
 1. Ao abrir a pasta, o harness lê o `AGENTS.md`.

@@ -71,7 +71,7 @@ Ao entrar em um modo (na primeira resposta daquele modo, ou quando o estudante p
 
 ```
 ┌──────────────────────────────────────┐
-│  ▄▀▀ █▀▀ █▄▀   FJSC CYBER AGENT       │
+│  ▄▀▀ █▀▀ █▄▀   FJSC SECURITY          │
 │  🔴 MODO RED TEAM  ·  hacker ético    │
 │  > alvo: laboratório autorizado       │
 └──────────────────────────────────────┘

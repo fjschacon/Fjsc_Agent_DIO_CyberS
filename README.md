@@ -1,4 +1,4 @@
-# 🛡️ Fjsc Agent DIO CyberS
+# 🛡️ Fjsc Agent DIO CyberS — FJSC Security
 
 > Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **segurança de aplicações (AppSec)**: um mentor que analisa vulnerabilidades em código do jeito que um profissional de segurança faria, **perguntando o contexto antes de agir**.
 
@@ -99,8 +99,9 @@ As anotações pessoais ficam **só no computador** (o `.gitignore` não as envi
 
 **Teste 1 — o agente carregou a especialização?**
 ```
-Quem é você e quais skills você tem?
+Oi, tudo bem?
 ```
+Esperado: a abertura do **FJSC Security** com o menu de modos. Depois, pergunte `Quem é você e quais skills você tem?`.
 
 **Teste 2 — análise do código vulnerável**
 ```
@@ -124,6 +125,10 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 ## 📸 Evidências
 
 Os prints dos testes ficam na pasta [`images/`](images/).
+
+## 👋 Abertura com menu
+
+Na primeira mensagem de cada conversa, o agente se apresenta como **FJSC Security** e mostra um menu simples: `1 analisar`, `2 red`, `3 blue`, `4 purple`, `5 triagem`, `6 estudos`. A pessoa escolhe e o agente entra no modo certo. Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
 
 ## 🧭 Tipo de ataque e vias de entrada
 
