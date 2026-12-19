@@ -131,6 +131,22 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de testes](docs/roteiro-de-testes.md).
 
+### Parte 1 — Funcionamento e menu
+
+**Projeto aberto no VS Code**, com as pastas `agent/`, `arsenal/`, `quarentena/`, `skills/` e `tools/`:
+
+![Projeto aberto no VS Code](images/00-projeto-aberto-no-vscode.png)
+
+**01 — Hermes iniciando na pasta do projeto** (o caminho aparece na barra de baixo):
+
+![Hermes iniciando](images/01-hermes-iniciando.png)
+
+**02 — Abertura do FJSC Security** ao receber "oi, tudo bem?": o agente leu `persona.md`, `estado.json` e `casos/` e mostrou o desenho e o menu:
+
+![Abertura parte 1](images/02-abertura-menu-parte1.png)
+![Abertura parte 2](images/02-abertura-menu-parte2.png)
+
+
 ## 👋 Abertura com menu
 
 Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
