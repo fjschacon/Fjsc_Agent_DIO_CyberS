@@ -41,6 +41,7 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
 | [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
+| [`docs/roteiro-de-testes.md`](docs/roteiro-de-testes.md) | **Criado** | Roteiro com os 17 testes e o nome de cada print. |
 | [`docs/como-pedir.md`](docs/como-pedir.md) | **Criado** | Guia de frases para pedir cada coisa e explicação de como o agente escolhe a skill. |
 
 As outras skills e arquivos vêm do DIO Agent original.
@@ -128,7 +129,7 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 ## 📸 Evidências
 
-Os prints dos testes ficam na pasta [`images/`](images/).
+Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de testes](docs/roteiro-de-testes.md).
 
 ## 👋 Abertura com menu
 
