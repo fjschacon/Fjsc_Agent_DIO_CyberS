@@ -37,6 +37,8 @@ A pasta padrão para isso é `quarentena/` (privada, fora do GitHub). O estudant
 
 ## Formato da resposta
 
+Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+
 ```
 ## Triagem de código
 

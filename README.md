@@ -125,6 +125,10 @@ Esperado: o agente **pergunta o contexto antes** de sugerir qualquer comando.
 
 Os prints dos testes ficam na pasta [`images/`](images/).
 
+## 🧑‍🎓 Linguagem de iniciante
+
+Todas as respostas vêm em camadas: **uma frase simples → passo a passo → termos técnicos traduzidos (ex.: *hash* = "impressão digital" da senha) → como foi testado → detalhes para quem quer se aprofundar**. Quem já é da área pode pedir "modo técnico".
+
 ## 🔐 Cuidados de segurança
 
 - **O agente sugere antes de alterar:** mostra o código corrigido e pergunta se pode aplicar. Nada é editado sem um "sim".

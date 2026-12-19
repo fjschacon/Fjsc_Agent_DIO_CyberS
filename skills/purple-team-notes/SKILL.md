@@ -32,6 +32,8 @@ As mesmas de `skills/red-team-notes/SKILL.md` e `skills/blue-team-notes/SKILL.md
 
 ## Formato da resposta
 
+Antes do bloco, comece com **"Em palavras simples:"** (1 a 3 frases sem jargão). Depois do bloco, se houver termos técnicos, acrescente **"Termos explicados:"** com uma linha para cada termo. Detalhes avançados vão no fim, em **"Para quem quer se aprofundar"**.
+
 ```
 ## Visão Purple — <técnica ou caso>
 
