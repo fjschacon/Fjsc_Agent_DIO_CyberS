@@ -216,6 +216,16 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![Validar](images/08e-purple-validar-e-proximas-acoes.png)
 
+### Parte 6 — Opção 🔄 Atualizar (biblioteca de inteligência, no Claude Code)
+
+**09a — Data da última atualização e as 5 vulnerabilidades mais recentes do CISA KEV**, traduzidas para o português simples (sem rodar a atualização):
+
+![Atualizar](images/09a-atualizar-novidades.png)
+
+**09b — O que isso significa para o estudante** (está sendo explorada agora = corrigir primeiro) e próximas ações:
+
+![O que significa](images/09b-atualizar-o-que-significa.png)
+
 
 ## 👋 Abertura com menu
 
