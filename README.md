@@ -84,6 +84,59 @@ No modo Red, o **plano de teste** sempre termina em "como corrigir": o objetivo 
 
 As anotações pessoais ficam **só no computador** (o `.gitignore` não as envia para o GitHub), porque o repositório é público. Para ativar, basta dizer "modo red" ou "modo blue".
 
+## 👋 Abertura com menu
+
+Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
+
+## 🧠 Experiência acumulada (biblioteca de casos)
+
+O agente não "aprende" sozinho, mas **lembra pelo que fica escrito**. A cada análise, ele oferece salvar um **relatório de caso anonimizado** em `arsenal/casos/`: como foi o ataque, os indicadores, a técnica MITRE, como foi resolvido e como testar se outro ambiente tem o mesmo problema. Antes de cada nova análise, ele procura casos parecidos e mostra o que funcionou da última vez.
+
+## 🌐 Inteligência de ameaças sempre atualizada
+
+O agente tem uma biblioteca local, em `arsenal/inteligencia/`, com fontes oficiais:
+
+| Fonte | O que traz |
+|-------|-----------|
+| **CISA KEV** (governo dos EUA) | Vulnerabilidades que **estão sendo exploradas de verdade** e a ação recomendada |
+| **NVD / NIST** | CVEs publicados nos últimos dias, gravidade alta ou crítica |
+| **MITRE ATT&CK** | Todas as técnicas de ataque, com ID e táticas |
+
+Para atualizar (só baixa dados públicos, sem chave):
+```bash
+py tools/atualizar_inteligencia.py            # KEV + CVEs dos últimos 7 dias
+py tools/atualizar_inteligencia.py --mitre    # inclui o MITRE ATT&CK
+```
+O programa guarda **só as novidades** desde a última vez em `novidades.md`. O agente avisa quando a biblioteca passa de 7 dias e pergunta antes de rodar a atualização. Por ser grande e mudar sempre, essa pasta fica fora do GitHub.
+
+## 🔎 De onde vem cada resposta (busca em camadas)
+
+Funciona como um **RAG simples, baseado em arquivos** (*RAG = a IA consulta uma biblioteca antes de responder, em vez de depender só da memória do modelo*):
+
+1. 🧠 **Casos já resolvidos** (`arsenal/casos/`) — a experiência acumulada;
+2. 📚 **Aulas e anotações** (`arsenal/`);
+3. 🌐 **Inteligência local** (`arsenal/inteligencia/`: CISA KEV, NVD, MITRE ATT&CK) — funciona offline;
+4. 🔗 **Fontes oficiais na web**, se houver internet;
+5. 📴 **Sem internet e sem resposta:** o agente salva o progresso e pede para atualizar a biblioteca em uma rede segura.
+
+O agente sempre diz de qual fonte veio cada informação.
+
+## 📂 Trabalhos que continuam depois (retomar de onde parou)
+
+Cada análise, incidente ou teste vira **uma pasta** em `arsenal/casos/`, com `progresso.md` (onde paramos, o que falta) e `relatorio.md`. Ao abrir uma conversa, o agente avisa: *"Você tem trabalhos em andamento. Quer retomar?"* Também dá para escolher **8 Retomar** no menu. Ideal para quem começa um atendimento no cliente e termina a análise em casa.
+
+## 🖼️ Prints guardados junto com o material
+
+Prints do passo a passo (telas do Kali, resultados de ferramentas, alertas) podem ficar numa pasta `evidencias/` dentro de cada trabalho ou material, com número e descrição no nome (`01-nmap-portas-abertas.png`). O agente lista as imagens no catálogo, escreve no relatório o que cada uma mostra e coloca links que abrem com um clique no VS Code e no Claude Code (no terminal, aparece o caminho).
+
+## 🧭 Tipo de ataque e vias de entrada
+
+Em qualquer modo, a análise começa dizendo **que tipo de ataque é** (🌐 web, 🖧 rede, 🔑 credenciais, 🧠 engenharia social, 🦠 malware, 🖥️ configuração, 🚪 físico) e **por onde ele pode entrar** (anexo baixado, força bruta, serviço exposto, pendrive…), com a mais provável primeiro. Assim o resultado já serve de alerta. Tabelas em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md).
+
+## 🧑‍🎓 Linguagem de iniciante
+
+Todas as respostas vêm em camadas: **uma frase simples → passo a passo → termos técnicos traduzidos (ex.: *hash* = "impressão digital" da senha) → como foi testado → detalhes para quem quer se aprofundar**. Quem já é da área pode pedir "modo técnico".
+
 ## ▶️ Como rodar
 
 1. Instale um harness. Testei no **Hermes** (terminal e desktop) e no **Claude Code**. Usei o **Hermes** (documentação oficial: https://hermes-agent.nousresearch.com/docs). O Claude Code também funciona.
@@ -141,6 +194,24 @@ Cada modo abre com uma caixa com o nome, o que é, como trabalha, exemplos do qu
 | **📂 Retomar** ![Retomar](images/modos/08-retomar.png) | **🔄 Atualizar** ![Atualizar](images/modos/09-atualizar.png) |
 
 ## 📸 Evidências
+
+### ✅ Resumo dos testes
+
+| Opção do menu | Testado | Onde ver |
+|---|---|---|
+| 🛡️ 1 Analisar (`app.py`, correção, servidor Ubuntu) | ✅ | Partes 2 e 3 |
+| 🔴 2 Red Team (catálogo do arsenal, Medusa) | ✅ | Parte 10 |
+| 🔵 3 Blue Team (defesa contra keylogger) | ✅ | Parte 4 |
+| 🟣 4 Purple Team (SQL Injection) | ✅ | Parte 5 |
+| 🧪 5 Triagem (ransomware didático, só leitura) | ✅ | Parte 7 |
+| 📚 6 Estudos | abertura | Telas de abertura |
+| ❓ 7 Não sei (orientação) | abertura | Telas de abertura |
+| 📂 8 Retomar | ✅ | Parte 9 |
+| 🔄 9 Atualizar (CISA KEV) | ✅ | Parte 6 |
+| 💾 Biblioteca de casos | ✅ | Parte 8 |
+| 🏠 0 Voltar ao menu | ✅ | Parte 9 |
+
+Harnesses usados: **Hermes** (terminal e desktop) e **Claude Code**.
 
 Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de testes](docs/roteiro-de-testes.md).
 
@@ -309,59 +380,6 @@ Os prints dos testes ficam na pasta [`images/`](images/), seguindo o [roteiro de
 
 ![MITRE e defesa](images/13e-red-team-mitre-defesa.png)
 
-
-## 👋 Abertura com menu
-
-Na primeira mensagem de cada conversa, o agente mostra o **desenho do nome FJSC Security em arte de texto**, se apresenta, explica onde colocar os materiais (`arsenal/` e `quarentena/`) e mostra um menu simples: `1 Analisar`, `2 Red Team`, `3 Blue Team`, `4 Purple Team`, `5 Triagem`, `6 Estudos`, `7 Não sei`, `8 Retomar` e `9 Atualizar`, que conversa com a pessoa e indica o modo certo, puxando os iniciantes para o lado defensivo. A pessoa escolhe e o agente mostra a **abertura do modo**: um desenho próprio (escudo, carinha do Red, anjinho do Blue, anjo e diabinho do Purple, lupa da triagem, livros dos estudos), uma explicação do que o modo faz e as primeiras perguntas para guiar. Tudo em [`agent/modes.md`](agent/modes.md). Se a primeira mensagem já tiver um pedido, ele mostra uma abertura curta e já responde. Digitar `menu` mostra as opções de novo.
-
-## 🧠 Experiência acumulada (biblioteca de casos)
-
-O agente não "aprende" sozinho, mas **lembra pelo que fica escrito**. A cada análise, ele oferece salvar um **relatório de caso anonimizado** em `arsenal/casos/`: como foi o ataque, os indicadores, a técnica MITRE, como foi resolvido e como testar se outro ambiente tem o mesmo problema. Antes de cada nova análise, ele procura casos parecidos e mostra o que funcionou da última vez.
-
-## 🌐 Inteligência de ameaças sempre atualizada
-
-O agente tem uma biblioteca local, em `arsenal/inteligencia/`, com fontes oficiais:
-
-| Fonte | O que traz |
-|-------|-----------|
-| **CISA KEV** (governo dos EUA) | Vulnerabilidades que **estão sendo exploradas de verdade** e a ação recomendada |
-| **NVD / NIST** | CVEs publicados nos últimos dias, gravidade alta ou crítica |
-| **MITRE ATT&CK** | Todas as técnicas de ataque, com ID e táticas |
-
-Para atualizar (só baixa dados públicos, sem chave):
-```bash
-py tools/atualizar_inteligencia.py            # KEV + CVEs dos últimos 7 dias
-py tools/atualizar_inteligencia.py --mitre    # inclui o MITRE ATT&CK
-```
-O programa guarda **só as novidades** desde a última vez em `novidades.md`. O agente avisa quando a biblioteca passa de 7 dias e pergunta antes de rodar a atualização. Por ser grande e mudar sempre, essa pasta fica fora do GitHub.
-
-## 🔎 De onde vem cada resposta (busca em camadas)
-
-Funciona como um **RAG simples, baseado em arquivos** (*RAG = a IA consulta uma biblioteca antes de responder, em vez de depender só da memória do modelo*):
-
-1. 🧠 **Casos já resolvidos** (`arsenal/casos/`) — a experiência acumulada;
-2. 📚 **Aulas e anotações** (`arsenal/`);
-3. 🌐 **Inteligência local** (`arsenal/inteligencia/`: CISA KEV, NVD, MITRE ATT&CK) — funciona offline;
-4. 🔗 **Fontes oficiais na web**, se houver internet;
-5. 📴 **Sem internet e sem resposta:** o agente salva o progresso e pede para atualizar a biblioteca em uma rede segura.
-
-O agente sempre diz de qual fonte veio cada informação.
-
-## 📂 Trabalhos que continuam depois (retomar de onde parou)
-
-Cada análise, incidente ou teste vira **uma pasta** em `arsenal/casos/`, com `progresso.md` (onde paramos, o que falta) e `relatorio.md`. Ao abrir uma conversa, o agente avisa: *"Você tem trabalhos em andamento. Quer retomar?"* Também dá para escolher **8 Retomar** no menu. Ideal para quem começa um atendimento no cliente e termina a análise em casa.
-
-## 🖼️ Prints guardados junto com o material
-
-Prints do passo a passo (telas do Kali, resultados de ferramentas, alertas) podem ficar numa pasta `evidencias/` dentro de cada trabalho ou material, com número e descrição no nome (`01-nmap-portas-abertas.png`). O agente lista as imagens no catálogo, escreve no relatório o que cada uma mostra e coloca links que abrem com um clique no VS Code e no Claude Code (no terminal, aparece o caminho).
-
-## 🧭 Tipo de ataque e vias de entrada
-
-Em qualquer modo, a análise começa dizendo **que tipo de ataque é** (🌐 web, 🖧 rede, 🔑 credenciais, 🧠 engenharia social, 🦠 malware, 🖥️ configuração, 🚪 físico) e **por onde ele pode entrar** (anexo baixado, força bruta, serviço exposto, pendrive…), com a mais provável primeiro. Assim o resultado já serve de alerta. Tabelas em [`agent/knowledge/security-basics.md`](agent/knowledge/security-basics.md).
-
-## 🧑‍🎓 Linguagem de iniciante
-
-Todas as respostas vêm em camadas: **uma frase simples → passo a passo → termos técnicos traduzidos (ex.: *hash* = "impressão digital" da senha) → como foi testado → detalhes para quem quer se aprofundar**. Quem já é da área pode pedir "modo técnico".
 
 ## 🔐 Cuidados de segurança
 
