@@ -34,6 +34,7 @@ O DIO Agent original é um mentor de estudos. Aqui ele ganhou um **modo especial
 | [`examples/app.py`](examples/app.py) | **Criado** | Login **vulnerável de propósito** (SQL montado juntando o que a pessoa digitou). |
 | [`examples/criar_banco.py`](examples/criar_banco.py) | **Criado** | Cria o banco de testes com usuários fictícios. |
 | [`docs/enunciado-oficial.md`](docs/enunciado-oficial.md) | **Criado** | Enunciado do desafio. |
+| [`docs/como-pedir.md`](docs/como-pedir.md) | **Criado** | Guia de frases para pedir cada coisa e explicação de como o agente escolhe a skill. |
 
 As outras skills e arquivos vêm do DIO Agent original.
 
@@ -57,6 +58,10 @@ Além da análise de vulnerabilidades, o agente ganhou **duas personalidades de 
 | Quando | Competição autorizada ou laboratório próprio | Incidente, alerta, análise de logs |
 | O que faz | Busca a técnica nas **minhas anotações de ataque** e devolve organizada (fase, MITRE, passos) e **como a defesa detecta** | Faz a triagem, classifica a severidade e monta o plano: conter, preservar evidência, corrigir, monitorar |
 | Fonte | `agent/knowledge/red-team/` | `agent/knowledge/blue-team/` |
+
+Cada modo tem um jeito próprio de falar: o 🔴 Red é o "hacker ético" confiante (*"bora ver onde essa porta range"*) e o 🔵 Blue é o "guardião" firme (*"bora defender!"*). É só estilo: as regras de segurança são as mesmas.
+
+📖 **Guia completo de como pedir:** [`docs/como-pedir.md`](docs/como-pedir.md)
 
 **Como pedir (exemplos):**
 - `modo red: com base nas minhas anotações, quais as melhores formas de testar o login da minha aplicação de laboratório?`
